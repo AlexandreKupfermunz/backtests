@@ -1,0 +1,7 @@
+why,market,variant,k,mode,side,setting,discovery trades,discovery mean R,discovery t,validation trades,validation mean R,validation t,validation total R,validation max DD R,reference,reference mean R,verdict
+info (top 3),NQ,V5_cassure_avec_force,-,suivre,short,1min|box|tpnone|flat_session,121,0.4411,1.7797,54,0.4428,1.2223,23.9128,-8.8079,V0 meme reglage,0.2892,A SURVEILLER (info)
+info (top 3),NQ,V7_depart_fort_Y,1.0,suivre,long,1min|atr2|tpnone|flat_early,56,1.1562,2.2303,38,0.6839,1.1686,25.9887,-11.2532,derive,0.4364,A SURVEILLER (info)
+info (top 3),NQ,V4_force_relative_0930,0.5,fader,short,5min|atr2|tp1|flat_session,52,0.3200,2.4295,41,0.1015,0.6440,4.1595,-5.2490,derive,-0.0219,REJETE (info)
+info (amendement 2),ES,V7_depart_fort_Y,1.0,suivre,long,5min|box_mid|tp2|flat_session,52,0.4405,2.1107,36,0.2559,1.0206,9.2134,-6.5000,derive,0.0542,A SURVEILLER (info)
+info (amendement 2),ES,V7_depart_fort_Y,1.0,suivre,short,5min|atr1|tpnone|flat_early,61,0.8205,1.5225,37,-0.6299,-1.2908,-23.3077,-23.7876,derive,-0.8722,REJETE (info)
+info (amendement 2),ES,V7_depart_fort_Y,1.5,suivre,short,5min|candle|tp2|flat_early,56,0.4722,2.3734,26,-0.1404,-0.5377,-3.6498,-12.2275,derive,-0.2870,REJETE (info)

@@ -1,0 +1,21 @@
+edge,risk NY = China longs,account,"pass within 1 month, 1st account","pass within 1 month, resets allowed",avg accounts bought in the month,avg cost $
+historical,250.0000,Tradeify Select,0.1597,0.1600,1.0677,122.8757
+historical,250.0000,Bulenox Option 2,0.1735,0.1735,1.0205,44.6469
+historical,300.0000,Tradeify Select,0.1928,0.1942,1.1192,128.4892
+historical,300.0000,Bulenox Option 2,0.2515,0.2523,1.0565,46.2219
+historical,350.0000,Tradeify Select,0.2505,0.2592,1.2003,137.3363
+historical,350.0000,Bulenox Option 2,0.3588,0.3620,1.0978,48.0302
+historical,400.0000,Tradeify Select,0.2708,0.2877,1.3432,152.9052
+historical,400.0000,Bulenox Option 2,0.4317,0.4458,1.1575,50.6406
+historical,500.0000,Tradeify Select,0.2722,0.3163,1.6068,181.6448
+historical,500.0000,Bulenox Option 2,0.5075,0.5697,1.3113,57.3708
+half,250.0000,Tradeify Select,0.1037,0.1043,1.1170,128.2530
+half,250.0000,Bulenox Option 2,0.1115,0.1117,1.0530,46.0688
+half,300.0000,Tradeify Select,0.1307,0.1323,1.2053,137.8813
+half,300.0000,Bulenox Option 2,0.1697,0.1705,1.0980,48.0375
+half,350.0000,Tradeify Select,0.1615,0.1688,1.3530,153.9770
+half,350.0000,Bulenox Option 2,0.2402,0.2448,1.1665,51.0344
+half,400.0000,Tradeify Select,0.1845,0.2127,1.5340,173.7060
+half,400.0000,Bulenox Option 2,0.3127,0.3315,1.2633,55.2708
+half,500.0000,Tradeify Select,0.2068,0.2467,1.8143,204.2623
+half,500.0000,Bulenox Option 2,0.3905,0.4852,1.5040,65.8000

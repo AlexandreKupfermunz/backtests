@@ -1,0 +1,13 @@
+account,criterion,NY risk $,China risk $,China side,pass 1st try (hist),pass 1st try (half),months to funded (hist),payout in 12 months (hist),EV (hist),EV (half),median (hist),median (half),chance to lose (hist),chance to lose (half)
+Tradeify Select 50K,"highest EV, historical edge",350.000,250.000,long,0.637,0.435,1.714,0.684,6987.554,2654.635,5725.275,-115.500,0.319,0.554
+Tradeify Select 50K,"highest EV, half the edge",250.000,250.000,long,0.734,0.559,2.095,0.759,6592.012,2980.021,6622.700,1189.772,0.243,0.367
+Tradeify Select 50K,"highest typical result (median), half the edge",250.000,250.000,long,0.734,0.559,2.095,0.759,6592.012,2980.021,6622.700,1189.772,0.243,0.367
+Tradeify Select 50K,"highest pass rate, 1st try (historical)",150.000,125.000,long,0.838,0.636,3.667,0.864,3105.496,1288.336,2639.288,453.036,0.137,0.356
+Bulenox 50K Option 1,"highest EV, historical edge",500.000,250.000,both,0.545,0.414,0.905,0.491,8074.159,2638.127,-96.250,-167.250,0.508,0.688
+Bulenox 50K Option 1,"highest EV, half the edge",350.000,250.000,long,0.714,0.511,1.571,0.731,7857.275,2881.651,4242.500,798.826,0.270,0.495
+Bulenox 50K Option 1,"highest typical result (median), half the edge",250.000,250.000,long,0.780,0.637,1.952,0.779,6695.365,2673.343,4236.500,1077.703,0.221,0.401
+Bulenox 50K Option 1,"highest pass rate, 1st try (historical)",150.000,125.000,long,0.884,0.695,3.714,0.711,2378.884,664.478,2216.750,-225.000,0.289,0.616
+Bulenox 50K Option 2,"highest EV, historical edge",500.000,250.000,both,0.607,0.483,0.952,0.555,8970.095,3094.927,1307.000,-191.750,0.445,0.621
+Bulenox 50K Option 2,"highest EV, half the edge",500.000,250.000,both,0.607,0.483,0.952,0.555,8970.095,3094.927,1307.000,-191.750,0.445,0.621
+Bulenox 50K Option 2,"highest typical result (median), half the edge",250.000,250.000,long,0.827,0.669,1.952,0.814,6844.685,2643.049,4197.000,1045.750,0.186,0.380
+Bulenox 50K Option 2,"highest pass rate, 1st try (historical)",150.000,125.000,long,0.900,0.737,3.667,0.715,2265.711,503.681,2091.125,-323.000,0.285,0.615

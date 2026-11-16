@@ -1,0 +1,265 @@
+{
+ "frozen_at": "2026-11-16T21:12:28",
+ "rules": "\nStep 8: final study on ALL the data, with a clean split for NEW ideas.\n\nData: merged file (range bars where available, 1 min bars for the gaps), 643 days.\nDISCOVERY  : 2024-01-02 -> 2025-12-11 (489 days). ALL the searching is done here.\nVALIDATION : 2025-12-12 -> 2026-11-13 (154 days). The new ideas (new filters, retest\n             entry, candle-size ensemble) were never looked at on these days.\n\nGrid on discovery = 12 signal variants (6 candle sizes x {market entry, retest entry})\nx 602 exits x 1432 filter sets (53 filters: none, each alone, every pair).\n\nFROZEN RULES (written before running, not changed after):\nA) Data-driven candidates: a config qualifies if, on discovery,\n     trades >= 100, t-stat >= 2.5, and mean R > 0 in EACH half-year\n     (2024H1, 2024H2, 2025H1, 2025H2).\n   Keep the best exit for each (signal variant, filter set), then the 20 best by t-stat.\nB) Pre-specified candidates (answer direct questions):\n     base shorts only, base both sides (5 min, market, box stop, 3R, fixed, flat 15:55),\n     same with retest entry (30 min), ensemble of the 6 candle sizes (shorts / both),\n     base shorts only + each NEW filter.\nThen every frozen candidate is measured on validation. Nothing is re-chosen after.\n\nAlso: null test on discovery (is the best better than luck?) and PBO (CSCV) on\ndiscovery for three families (how often does the in-sample winner lose out-of-sample?).\n\nOutputs in results/study/.\nRun:  python step8_study.py\n",
+ "candidates": [
+  {
+   "name": "data-driven: 3m_retest30 | gap & box_dir | sl15pts|tp1.0R|trail1.0R@0.0R|flat15:55",
+   "kind": "single",
+   "variant": "3m_retest30",
+   "set_id": 773,
+   "exit_id": 174
+  },
+  {
+   "name": "data-driven: 2m_market | strong_body & vol_regime_low | sl_box|tp3.0R|trail1.0R@0.0R|flat15:55",
+   "kind": "single",
+   "variant": "2m_market",
+   "set_id": 1118,
+   "exit_id": 34
+  },
+  {
+   "name": "data-driven: 3m_market | ext_large & gap_large | sl40pts|tp3.0R|trail1.0R@2.0R|flat12:00",
+   "kind": "single",
+   "variant": "3m_market",
+   "set_id": 1407,
+   "exit_id": 383
+  },
+  {
+   "name": "data-driven: 2m_market | vol_regime_low & breakout_by_0945 | sl_box|tp3.0R|trail1.0R@0.0R|flat15:55",
+   "kind": "single",
+   "variant": "2m_market",
+   "set_id": 1341,
+   "exit_id": 34
+  },
+  {
+   "name": "data-driven: 3m_retest30 | overnight_dir & box_dir | sl15pts|tp1.0R|trail1.0R@0.0R|flat15:55",
+   "kind": "single",
+   "variant": "3m_retest30",
+   "set_id": 907,
+   "exit_id": 174
+  },
+  {
+   "name": "data-driven: 2m_market | vwap_rth & vol_regime_low | sl_box|tp3.0R|trail1.0R@0.0R|flat15:55",
+   "kind": "single",
+   "variant": "2m_market",
+   "set_id": 752,
+   "exit_id": 34
+  },
+  {
+   "name": "data-driven: 3m_market | strong_body & vol_regime_low | sl3.0atr|tp3.0R|trail1.0R@2.0R|flat15:55",
+   "kind": "single",
+   "variant": "3m_market",
+   "set_id": 1118,
+   "exit_id": 554
+  },
+  {
+   "name": "data-driven: 3m_retest30 | close_vs_prev_close & box_dir | sl15pts|tp1.0R|trail1.0R@0.0R|flat15:55",
+   "kind": "single",
+   "variant": "3m_retest30",
+   "set_id": 968,
+   "exit_id": 174
+  },
+  {
+   "name": "data-driven: 15m_market | box_small & breakout_by_0945 | sl40pts|tp3.0R|fixed|flat12:00",
+   "kind": "single",
+   "variant": "15m_market",
+   "set_id": 1266,
+   "exit_id": 375
+  },
+  {
+   "name": "data-driven: 3m_market | vol_regime_low & breakout_by_0945 | sl_box|tp1.5R|trail1.0R@0.0R|flat15:55",
+   "kind": "single",
+   "variant": "3m_market",
+   "set_id": 1341,
+   "exit_id": 10
+  },
+  {
+   "name": "data-driven: 3m_market | delta_signal_candle & vol_regime_low | sl40pts|tp4.0R|step1.0R|flat15:55",
+   "kind": "single",
+   "variant": "3m_market",
+   "set_id": 557,
+   "exit_id": 398
+  },
+  {
+   "name": "data-driven: 15m_market | prev_day_against & strong_body | sl1.5atr|tp1.0R|step0.5R|flat15:55",
+   "kind": "single",
+   "variant": "15m_market",
+   "set_id": 878,
+   "exit_id": 434
+  },
+  {
+   "name": "data-driven: 15m_market | strong_body & vol_regime_low | sl3.0atr|tp2.0R|be@1.0R|flat15:55",
+   "kind": "single",
+   "variant": "15m_market",
+   "set_id": 1118,
+   "exit_id": 536
+  },
+  {
+   "name": "data-driven: 15m_market | box_rel_small & breakout_by_0945 | sl1.5atr|tp2.0R|fixed|flat15:55",
+   "kind": "single",
+   "variant": "15m_market",
+   "set_id": 1299,
+   "exit_id": 448
+  },
+  {
+   "name": "data-driven: 15m_market | delta_box & overnight_against | sl3.0atr|tp1.0R|fixed|flat15:55",
+   "kind": "single",
+   "variant": "15m_market",
+   "set_id": 580,
+   "exit_id": 516
+  },
+  {
+   "name": "data-driven: 10m_retest30 | ema20_50_5m & box_dir | sl15pts|tp1.0R|step0.5R|flat15:55",
+   "kind": "single",
+   "variant": "10m_retest30",
+   "set_id": 77,
+   "exit_id": 176
+  },
+  {
+   "name": "data-driven: 15m_market | box_small & box_rel_small | sl40pts|tp3.0R|fixed|flat12:00",
+   "kind": "single",
+   "variant": "15m_market",
+   "set_id": 1262,
+   "exit_id": 375
+  },
+  {
+   "name": "data-driven: 2m_market | delta_since_open & vol_regime_low | sl_box|tp3.0R|trail1.0R@0.0R|flat15:55",
+   "kind": "single",
+   "variant": "2m_market",
+   "set_id": 638,
+   "exit_id": 34
+  },
+  {
+   "name": "data-driven: 2m_market | vol_regime_low & breakout_by_1030 | sl_box|tp3.0R|trail1.0R@0.0R|flat15:55",
+   "kind": "single",
+   "variant": "2m_market",
+   "set_id": 1343,
+   "exit_id": 34
+  },
+  {
+   "name": "data-driven: 2m_market | vol_regime_low & volume_surge | sl_box|tp3.0R|trail1.0R@0.0R|flat15:55",
+   "kind": "single",
+   "variant": "2m_market",
+   "set_id": 1347,
+   "exit_id": 34
+  },
+  {
+   "name": "BASE shorts only (5m, box, 3R)",
+   "kind": "single",
+   "variant": "5m_market",
+   "set_id": 34,
+   "exit_id": 30
+  },
+  {
+   "name": "base both sides (5m, box, 3R)",
+   "kind": "single",
+   "variant": "5m_market",
+   "set_id": 0,
+   "exit_id": 30
+  },
+  {
+   "name": "retest 30 min, shorts only",
+   "kind": "single",
+   "variant": "5m_retest30",
+   "set_id": 34,
+   "exit_id": 30
+  },
+  {
+   "name": "ensemble 6 candle sizes, shorts only",
+   "kind": "ensemble",
+   "variants": [
+    "1m_market",
+    "2m_market",
+    "3m_market",
+    "5m_market",
+    "10m_market",
+    "15m_market"
+   ],
+   "set_id": 34,
+   "exit_id": 30
+  },
+  {
+   "name": "ensemble 6 candle sizes, both sides",
+   "kind": "ensemble",
+   "variants": [
+    "1m_market",
+    "2m_market",
+    "3m_market",
+    "5m_market",
+    "10m_market",
+    "15m_market"
+   ],
+   "set_id": 0,
+   "exit_id": 30
+  },
+  {
+   "name": "base shorts + NEW preopen_trend",
+   "kind": "single",
+   "variant": "5m_market",
+   "set_id": 1136,
+   "exit_id": 30
+  },
+  {
+   "name": "base shorts + NEW box_vs_on_mid",
+   "kind": "single",
+   "variant": "5m_market",
+   "set_id": 1159,
+   "exit_id": 30
+  },
+  {
+   "name": "base shorts + NEW daily_trend_sma20",
+   "kind": "single",
+   "variant": "5m_market",
+   "set_id": 1181,
+   "exit_id": 30
+  },
+  {
+   "name": "base shorts + NEW prev_close_strength",
+   "kind": "single",
+   "variant": "5m_market",
+   "set_id": 1202,
+   "exit_id": 30
+  },
+  {
+   "name": "base shorts + NEW news_0830",
+   "kind": "single",
+   "variant": "5m_market",
+   "set_id": 1255,
+   "exit_id": 30
+  },
+  {
+   "name": "base shorts + NEW no_news_0830",
+   "kind": "single",
+   "variant": "5m_market",
+   "set_id": 1256,
+   "exit_id": 30
+  },
+  {
+   "name": "base shorts + NEW gap_large",
+   "kind": "single",
+   "variant": "5m_market",
+   "set_id": 1257,
+   "exit_id": 30
+  },
+  {
+   "name": "base shorts + NEW gap_small",
+   "kind": "single",
+   "variant": "5m_market",
+   "set_id": 1258,
+   "exit_id": 30
+  },
+  {
+   "name": "base shorts + NEW on_range_small",
+   "kind": "single",
+   "variant": "5m_market",
+   "set_id": 1259,
+   "exit_id": 30
+  },
+  {
+   "name": "base shorts + NEW on_range_large",
+   "kind": "single",
+   "variant": "5m_market",
+   "set_id": 1260,
+   "exit_id": 30
+  }
+ ]
+}

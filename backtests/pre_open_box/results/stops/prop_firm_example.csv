@@ -1,0 +1,9 @@
+version,edge,pass,fail,median trades to pass
+today,historical,0.787,0.213,67.000
+today,half edge,0.532,0.468,74.000
+"step 1R, same target",historical,0.756,0.240,99.000
+"step 1R, same target",half edge,0.483,0.515,107.000
+"step 1R, no target",historical,0.742,0.256,95.000
+"step 1R, no target",half edge,0.472,0.525,97.000
+best on discovery,historical,0.797,0.203,62.000
+best on discovery,half edge,0.544,0.456,67.000

@@ -1,0 +1,48 @@
+{
+ "written_at": "2026-11-19T14:45:00",
+ "rule": "Ecrit AVANT tout resultat de cette grille. Ne rien changer apres. Toute nouvelle idee = amendement date, ecrit avant de la tester.",
+ "context": "Etude NQ/ES du meme jour (preregistration.json): la variante V3 (le meneur casse en premier) faisait deja partie de la grille et n'etait pas dans les 25 meilleures cellules de la decouverte (meilleur t < 1,66). Sa validation n'a jamais ete regardee. L'utilisateur demande si le fait que l'autre marche suive ~62 % du temps est tradable, en essayant des milliers de strategies.",
+ "signal": "Le meneur Y casse sa box en premier (premiere bougie, ancree a 09:30, qui cloture hors de la box 09:00-09:30). Le suiveur X n'a encore cloture aucune bougie hors de sa box. Entree sur X au marche a la cloture de la bougie de Y (premiere barre de X a partir de cet instant). Suivre = sens de Y. Fader = sens oppose.",
+ "pairs": ["NQ meneur -> trade ES (MES)", "ES meneur -> trade NQ (MNQ)"],
+ "candles_min": [1, 2, 3, 5],
+ "filters": {
+  "all": "aucun filtre",
+  "room_big": "distance du prix de X au bord de sa box, dans le sens du trade, >= 1/3 de la largeur de la box de X (X n'a pas encore suivi)",
+  "room_small": "cette distance < 1/3 (X a deja en partie suivi)",
+  "strong": "la bougie de Y cloture au-dela de sa box d'au moins 1/4 de la largeur de la box de Y",
+  "weak": "moins de 1/4",
+  "early": "entree avant 10:00 NY",
+  "late": "entree a 10:00 NY ou apres"
+ },
+ "stops": {
+  "box": "autre cote de la box de X",
+  "box_mid": "milieu de la box de X",
+  "half_box": "0,5 x largeur de la box de X, depuis le prix de remplissage",
+  "full_box": "1 x largeur de la box de X, depuis le prix de remplissage",
+  "atr1": "ATR(14) de X (bougies de la meme taille) x 1",
+  "atr2": "ATR(14) de X x 2"
+ },
+ "exit_modifier": {
+  "none": "rien",
+  "leader_fail": "sortie au marche des que le meneur Y cloture une bougie (meme taille) de nouveau DANS sa box"
+ },
+ "targets_R": [0.5, 1, 1.5, 2, 3, 5, "aucun"],
+ "flats": ["15:55 (13:10 demi-seances)", "12:00", "entree + 60 min"],
+ "cells": "cellule = paire x filtre x suivre/fader = 28 cellules. Longs et shorts ENSEMBLE (l'hypothese 'l'autre suit' est symetrique). Longs et shorts separes: info seulement, sur les reglages retenus.",
+ "configs": "1 008 par cellule (4 bougies x 6 stops x 2 sorties x 3 flats x 7 objectifs), 28 224 au total",
+ "calendar": {"discovery": ["2024-02-26", "2025-08-25"], "validation": ["2025-08-26", "2026-06-23"], "holdout": "2026-06-24 -> fin: ferme, ouvert une seule fois seulement pour un reglage CONFIRME"},
+ "costs": "1 tick de slippage par ordre au marche (entree, stop, sortie au temps ou leader_fail), pas sur l'objectif. 1,50 $ aller-retour par micro. Pas de trade si risque < 4 x (commission + 2 slippages).",
+ "statistics": {
+  "evaluable": "au moins 50 trades en decouverte",
+  "null_test": "2000 tirages: une piece par jour inverse le sens de tous les reglages ce jour-la. p de cellule = part des tirages ou le meilleur t de la cellule depasse le meilleur t reel. Benjamini-Hochberg sur les 28 cellules, q = 0,05. Test global: nombre de reglages t > 2 et meilleur t contre le hasard.",
+  "selection": "dans chaque cellule, meilleur t lisse (voisins bougie x objectif, meme stop, meme sortie, meme flat), choisi sur la decouverte",
+  "stability": "R moyen > 0 dans au moins 3 des 4 blocs de la decouverte"
+ },
+ "validation_rules": {
+  "who": "(a) cellules qui passent BH et la stabilite: officiel; (b) les 3 meilleures cellules (t lisse): info",
+  "CONFIRME": "R moyen > 0, t > 2, et bat les deux derives (toujours long et toujours short au meme moment, les memes jours)",
+  "A_SURVEILLER": "R moyen > 0, 1 < t <= 2, bat les deux derives",
+  "REJETE": "sinon"
+ },
+ "descriptive": "decouverte seulement: part des jours ou X touche le bord de sa box dans le sens du meneur avant l'autre bord; place restante a l'entree (fraction de box)"
+}

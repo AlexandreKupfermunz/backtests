@@ -1,0 +1,442 @@
+{
+ "written_at": "2026-11-17T22:10:05",
+ "rule": "Ecrit avant tout resultat de strategie (seuls les controles de donnees et de fuseau ont ete faits). Ne rien changer apres avoir vu un resultat: ajouter un amendement date.",
+ "data": {
+  "time_zones_checked_by": "multi/m01_timezones.py -> results/multi/test0_timezones.csv (reouverture CME 18:00 NY, semaines de decalage US/UE, saut de volume a l'ouverture)",
+  "markets": {
+   "NQ": {
+    "files": {
+     "NQ_4R": "Europe/Brussels",
+     "NQ_4R_test": "America/New_York",
+     "NQ_1min": "Europe/Brussels"
+    },
+    "tick": 0.25,
+    "point_value": 20.0,
+    "micro": "MNQ",
+    "micro_point_value": 2.0,
+    "micro_tick": 0.25,
+    "commission_micro_round_turn_usd": 1.5,
+    "slippage_ticks_of_data": 1,
+    "commission_in_data_ticks": 3.0,
+    "min_risk_ticks_grid": 20.0,
+    "range_bar_ticks": 4,
+    "sessions": [
+     "newyork",
+     "china",
+     "london"
+    ],
+    "status": "CONTROLE DU CODE SEULEMENT. Toutes les dates 2024-01 -> 2026-11 ont deja ete vues (steps 1-23). Pas de jours neufs telecharges (rien avant 2024, rien dans le trou 2026-04-10 -> 2026-08-02). Ses resultats ne comptent pas comme preuve.",
+    "independent_of_us_indices": false
+   },
+   "ES": {
+    "files": {
+     "ES_1R": "Europe/Brussels"
+    },
+    "tick": 0.25,
+    "point_value": 50.0,
+    "micro": "MES",
+    "micro_point_value": 5.0,
+    "micro_tick": 0.25,
+    "commission_micro_round_turn_usd": 1.5,
+    "slippage_ticks_of_data": 1,
+    "commission_in_data_ticks": 1.2,
+    "min_risk_ticks_grid": 12.8,
+    "range_bar_ticks": 1,
+    "sessions": [
+     "newyork",
+     "china",
+     "london"
+    ],
+    "status": "OK: 2024-02-21 -> 2026-11-17 (barres range 1 tick).",
+    "independent_of_us_indices": false
+   },
+   "RTY": {
+    "files": {
+     "RTY_1R": "Europe/Brussels"
+    },
+    "tick": 0.1,
+    "point_value": 50.0,
+    "micro": "M2K",
+    "micro_point_value": 5.0,
+    "micro_tick": 0.1,
+    "commission_micro_round_turn_usd": 1.5,
+    "slippage_ticks_of_data": 1,
+    "commission_in_data_ticks": 3.0,
+    "min_risk_ticks_grid": 20.0,
+    "range_bar_ticks": 1,
+    "sessions": [
+     "newyork",
+     "china"
+    ],
+    "status": "EN ATTENTE DE DONNEES: le fichier commence le 2026-09-13 (NY), entierement dans le hold-out. Idem CL.",
+    "independent_of_us_indices": false
+   },
+   "GC": {
+    "files": {
+     "GC_1R": "Europe/Brussels"
+    },
+    "tick": 0.1,
+    "point_value": 100.0,
+    "micro": "MGC",
+    "micro_point_value": 10.0,
+    "micro_tick": 0.1,
+    "commission_micro_round_turn_usd": 1.5,
+    "slippage_ticks_of_data": 1,
+    "commission_in_data_ticks": 1.5,
+    "min_risk_ticks_grid": 14.0,
+    "range_bar_ticks": 1,
+    "sessions": [
+     "newyork",
+     "china",
+     "london",
+     "comex"
+    ],
+    "status": "OK: 2024-02-21 -> 2026-11-17 (barres range 1 tick). Trou de donnees 2026-11-04 05:20 -> 2026-11-06 11:57 NY.",
+    "independent_of_us_indices": true
+   },
+   "CL": {
+    "files": {
+     "CL_1R": "Europe/Brussels"
+    },
+    "tick": 0.01,
+    "point_value": 1000.0,
+    "micro": "MCL",
+    "micro_point_value": 100.0,
+    "micro_tick": 0.01,
+    "commission_micro_round_turn_usd": 1.5,
+    "slippage_ticks_of_data": 1,
+    "commission_in_data_ticks": 1.5,
+    "min_risk_ticks_grid": 14.0,
+    "range_bar_ticks": 1,
+    "sessions": [
+     "london",
+     "nymex"
+    ],
+    "status": "EN ATTENTE DE DONNEES: le fichier commence le 2026-06-15 (NY). Presque tout tombe dans le hold-out: aucun resultat de strategie n'est calcule avant d'avoir les donnees depuis 2024.",
+    "independent_of_us_indices": true
+   },
+   "6E": {
+    "files": {
+     "6E_1R": "Europe/Brussels"
+    },
+    "tick": 5e-05,
+    "point_value": 125000.0,
+    "micro": "M6E",
+    "micro_point_value": 12500.0,
+    "micro_tick": 0.0001,
+    "commission_micro_round_turn_usd": 1.5,
+    "slippage_ticks_of_data": 2,
+    "commission_in_data_ticks": 2.4,
+    "min_risk_ticks_grid": 25.6,
+    "range_bar_ticks": 1,
+    "sessions": [
+     "london",
+     "ny0830"
+    ],
+    "status": "EN ATTENTE DE DONNEES: le fichier commence le 2026-06-11 (NY). Idem CL.",
+    "independent_of_us_indices": true
+   },
+   "BTC": {
+    "files": {
+     "BTC_1R": "Europe/Brussels"
+    },
+    "tick": 5.0,
+    "point_value": 5.0,
+    "micro": "MBT",
+    "micro_point_value": 0.1,
+    "micro_tick": 5.0,
+    "commission_micro_round_turn_usd": 3.5,
+    "slippage_ticks_of_data": 1,
+    "commission_in_data_ticks": 7.0,
+    "min_risk_ticks_grid": 36.0,
+    "range_bar_ticks": 1,
+    "sessions": [
+     "newyork",
+     "china",
+     "london"
+    ],
+    "status": "OK: 2024-02-21 -> 2026-11-17 (barres range 1 tick). Trade 24h/24 et 7j/7 depuis le 2026-05-30.",
+    "independent_of_us_indices": true
+   }
+  }
+ },
+ "calendar": {
+  "reference": "jours NYSE du 2024-02-22 au 2026-11-17 (688 jours): 55 % / 30 % / 15 %",
+  "discovery": [
+   "2024-02-22",
+   "2025-08-25"
+  ],
+  "validation": [
+   "2025-08-26",
+   "2026-06-23"
+  ],
+  "holdout": [
+   "2026-06-24",
+   "2026-11-17"
+  ],
+  "day_assignment": "par date LOCALE de la session (Chine: date de Pekin)",
+  "holdout_rule": "Ferme pour tout (y compris le test 1) jusqu'au test 9, ouvert une seule fois (results/multi/holdout_opened.json).",
+  "nq_note": "Pour le NQ, validation et hold-out ont deja ete vus: aucune valeur de preuve."
+ },
+ "sessions": {
+  "newyork": {
+   "name": "New York 09:30",
+   "time_zone": "America/New_York",
+   "box": "09:00-09:30",
+   "open": "09:30",
+   "last_signal": "15:00",
+   "flat": "15:55",
+   "flat_early": "12:00",
+   "us_calendar": true
+  },
+  "china": {
+   "name": "Chine 09:30 Pekin",
+   "time_zone": "Asia/Shanghai",
+   "box": "09:00-09:30",
+   "open": "09:30",
+   "last_signal": "14:00",
+   "flat": "14:55",
+   "flat_early": "12:00",
+   "us_calendar": false
+  },
+  "london": {
+   "name": "Londres 08:00",
+   "time_zone": "Europe/London",
+   "box": "07:30-08:00",
+   "open": "08:00",
+   "last_signal": "12:00",
+   "flat": "13:25",
+   "flat_early": "10:30",
+   "us_calendar": false
+  },
+  "comex": {
+   "name": "COMEX 08:20 NY",
+   "time_zone": "America/New_York",
+   "box": "07:50-08:20",
+   "open": "08:20",
+   "last_signal": "11:30",
+   "flat": "13:25",
+   "flat_early": "10:30",
+   "us_calendar": true
+  },
+  "nymex": {
+   "name": "NYMEX 09:00 NY",
+   "time_zone": "America/New_York",
+   "box": "08:30-09:00",
+   "open": "09:00",
+   "last_signal": "12:00",
+   "flat": "14:25",
+   "flat_early": "11:00",
+   "us_calendar": true
+  },
+  "ny0830": {
+   "name": "New York 08:30",
+   "time_zone": "America/New_York",
+   "box": "08:00-08:30",
+   "open": "08:30",
+   "last_signal": "10:30",
+   "flat": "15:55",
+   "flat_early": "11:30",
+   "us_calendar": true
+  }
+ },
+ "session_rules": {
+  "us_holidays_skipped": [
+   "2024-01-01",
+   "2024-01-15",
+   "2024-02-19",
+   "2024-03-29",
+   "2024-05-27",
+   "2024-06-19",
+   "2024-07-04",
+   "2024-09-02",
+   "2024-11-28",
+   "2024-12-25",
+   "2025-01-01",
+   "2025-01-09",
+   "2025-01-20",
+   "2025-02-17",
+   "2025-04-18",
+   "2025-05-26",
+   "2025-06-19",
+   "2025-07-04",
+   "2025-09-01",
+   "2025-11-27",
+   "2025-12-25",
+   "2026-01-01",
+   "2026-01-19",
+   "2026-02-16",
+   "2026-04-03",
+   "2026-05-25",
+   "2026-06-19",
+   "2026-07-03",
+   "2026-09-07",
+   "2026-11-26",
+   "2026-12-25"
+  ],
+  "us_early_closes": [
+   "2024-07-03",
+   "2024-11-29",
+   "2024-12-24",
+   "2025-07-03",
+   "2025-11-28",
+   "2025-12-24",
+   "2026-11-27",
+   "2026-12-24"
+  ],
+  "early_close_rule": "sessions US: signaux jusqu'a 13:00, flat 13:10 NY",
+  "day_kept_if": "box >= 5 barres, une barre a moins de 30 min du debut de la box, >= 10 barres dans les 30 premieres min, donnees jusqu'au flat, aucun trou > 60 min entre le debut de la box et le flat",
+  "candles": "ancrees a l'ouverture; une barre range appartient a la bougie ou elle commence"
+ },
+ "engine": {
+  "signal": "premiere bougie qui cloture hors de la box, une seule tentative par jour et par ouverture",
+  "entry": "au marche, ouverture de la barre suivante, + 1 tick micro de slippage; R mesure depuis le prix de remplissage",
+  "order_in_bar": "sortie au temps, puis stop, puis objectif; stop et objectif dans la meme barre = stop; barre qui ouvre au-dela du stop = remplie a l'ouverture",
+  "slippage": "1 tick du MICRO sur entree, stop, sortie au temps (6E: 1 tick M6E = 2 ticks 6E); pas de slippage sur l'objectif",
+  "commission": "commission d'un MICRO aller-retour (hypotheses, a verifier chez la prop firm): 1,50 $ (MNQ, MES, M2K, MGC, MCL, M6E), 3,50 $ (MBT)",
+  "r_unit": "R = (profit en ticks - commission en ticks) / risque en ticks"
+ },
+ "test1_transfer": {
+  "rules": [
+   "NY shorts: New York 09:30, bougie 5 min, stop box, objectif 3R, flat 15:55",
+   "Chine 2 min, stop box, 5R, flat 14:55 Pekin: longs, shorts, et les deux"
+  ],
+  "markets": "ES, GC, BTC (+ NQ comme controle du code; CL, 6E, RTY quand les donnees seront la)",
+  "hours": "memes heures d'horloge que le NQ pour tous les marches (NY 09:30 et Chine 09:30 Pekin)",
+  "days": "decouverte + validation (le hold-out reste ferme; ces regles y seront rapportees au test 9)",
+  "no_min_risk": "regles exactes: pas de risque minimum (le nombre de trades qu'il enleverait est rapporte)",
+  "criteria": {
+   "positive": "R moyen > 0",
+   "halves": "meme signe dans la premiere et la deuxieme moitie des jours (decouverte+validation coupes en 2)",
+   "drift": "la cassure fait mieux que 'toujours long' (longs) / 'toujours short' (shorts) / les deux (deux cotes), meme heure et meme risque",
+   "verdict": "t > 2 et les 3 criteres = ca marche; t entre 1 et 2 et les 3 criteres = a surveiller; sinon = ne se transfere pas"
+  }
+ },
+ "test2_grid": {
+  "cells": [
+   "NQ|newyork|long",
+   "NQ|newyork|short",
+   "NQ|china|long",
+   "NQ|china|short",
+   "NQ|london|long",
+   "NQ|london|short",
+   "ES|newyork|long",
+   "ES|newyork|short",
+   "ES|china|long",
+   "ES|china|short",
+   "ES|london|long",
+   "ES|london|short",
+   "RTY|newyork|long",
+   "RTY|newyork|short",
+   "RTY|china|long",
+   "RTY|china|short",
+   "GC|newyork|long",
+   "GC|newyork|short",
+   "GC|china|long",
+   "GC|china|short",
+   "GC|london|long",
+   "GC|london|short",
+   "GC|comex|long",
+   "GC|comex|short",
+   "CL|london|long",
+   "CL|london|short",
+   "CL|nymex|long",
+   "CL|nymex|short",
+   "6E|london|long",
+   "6E|london|short",
+   "6E|ny0830|long",
+   "6E|ny0830|short",
+   "BTC|newyork|long",
+   "BTC|newyork|short",
+   "BTC|china|long",
+   "BTC|china|short",
+   "BTC|london|long",
+   "BTC|london|short"
+  ],
+  "n_cells": 38,
+  "timeframes_min": [
+   1,
+   2,
+   3,
+   5,
+   10,
+   15
+  ],
+  "targets_r": [
+   "1",
+   "1.5",
+   "2",
+   "2.5",
+   "3",
+   "4",
+   "5",
+   "6",
+   "8",
+   "10",
+   "none"
+  ],
+  "stops": {
+   "box": "autre cote de la box",
+   "box_mid": "milieu de la box",
+   "candle": "extreme de la bougie signal",
+   "atr1": "ATR(14) x 1",
+   "atr2": "ATR(14) x 2",
+   "atr3": "ATR(14) x 3"
+  },
+  "atr": "ATR(14) de Wilder sur des bougies d'horloge de la taille de la bougie signal; valeur de la derniere bougie FERMEE au moment du signal",
+  "flats": "fin de session ou sortie courte (tableau des horaires)",
+  "configs_per_cell": 792,
+  "min_risk": "pas de trade si risque < 4 x (commission + 2 slippages), en ticks",
+  "evaluable_config": "au moins 100 trades en decouverte",
+  "per_cell_outputs": "part des reglages > 0, meilleur t, nombre de reglages t > 2, cartes bougie x R:R par stop",
+  "no_validation_look": true
+ },
+ "test3_overfitting": {
+  "null": "2000 tirages de direction au hasard (graine 7), meme piece pour tous les reglages d'un jour; p du meilleur t et p du nombre de t > 2",
+  "bh": "Benjamini-Hochberg q = 0.05 sur le p 'nombre de t > 2', famille de 38 cases (cases non testees: p = 1)",
+  "pbo": "CSCV 10 blocs (information)",
+  "drift_fade": "reglage choisi: cassure vs toujours du meme cote a la meme heure, et vs l'inverse (fade)",
+  "placebo": "meme regle avec la box et l'ouverture decalees de +90 et +210 min (information)",
+  "stability": "reglage choisi: R moyen par bloc (4 blocs egaux de la decouverte)",
+  "box_length": "box de 15 et 60 min avec le reglage choisi (information, pas pour choisir)"
+ },
+ "test4_decision": {
+  "retained_if_all": [
+   "au moins 100 trades en decouverte (reglage choisi)",
+   "au moins 70 % des 132 reglages 'stop box' evaluables avec R moyen > 0",
+   "nombre de reglages t > 2 bat le hasard apres Benjamini-Hochberg",
+   "la cassure bat la derive ET le fade (R moyen, reglage choisi)",
+   "au moins 3 blocs sur 4 positifs (reglage choisi)"
+  ],
+  "choice": "stop box; carte t de decouverte (bougie x objectif) lissee par la moyenne des voisins 3x3 (sans objectif = voisin de 10R), pour chaque flat; on prend le maximum de la carte lissee. Un autre stop remplace le stop box seulement si le maximum de sa carte lissee est plus haut ET s'il fait mieux trade par trade sur la validation (R moyen apparie > 0).",
+  "validation": "reglage gele: R moyen > 0 et t > 1 = confirme; t > 2 = fort; sinon case abandonnee"
+ },
+ "test5_rr_stability": "fenetres glissantes de 2, 3, 4 mois (pas d'un mois) sur decouverte+validation, comme step21; information: l'objectif gele n'est pas change avant le hold-out",
+ "test6_nq_ideas": "cases retenues seulement: breakeven 1R, escalier 1R, lock +1R a +2R, trailing par bougie, entree limite (3 niveaux), sortie partielle 2 contrats; adopte seulement si t apparie > 2 en decouverte ET difference > 0 en validation",
+ "test7_8_portfolio": "correlations des R journaliers; meme $ par trade, moitie du risque sur une case dont la correlation avec une autre case retenue depasse 0,5; gele avant le test 9",
+ "test9_holdout": "une seule fois (results/multi/holdout_opened.json), cases et portefeuille geles",
+ "test10_prop": "Tradeify Select 50K et Bulenox 50K Option 2, seulement les marches permis par chaque firme",
+ "test11_bot": "seulement pour les cases retenues",
+ "amendments": [
+  {
+   "written_at": "2026-11-17T22:11:10",
+   "change": "Avant tout resultat: (1) avec la sortie courte, pas de trade si la barre d'entree est a ou apres l'heure de sortie courte (sinon le trade sort a l'ouverture de sa propre barre d'entree, ce qui n'a pas de sens). (2) Le NQ du test 1 est aussi calcule avec les couts de l'ancienne etude (4,50 $ par NQ, 1 tick) pour le comparer trade par trade a results/final/final_rules_trades.csv (controle du code)."
+  },
+  {
+   "written_at": "2026-11-17T22:16:17",
+   "change": "Test 0, avant tout resultat de strategie: (1) ES_1R a deux trous (2025-06-02 -> 2025-09-12 et 2025-10-24 -> 2026-03-13). ES = ES_1R, puis ES_4R (barres 4 ticks, heure de New York, meme serie ajustee: difference de prix mediane 0 tick) pour les jours manquants ou incomplets. Regle de fusion (NQ et ES): chaque jour Globex vient du premier fichier de la liste ou il est complet (premiere barre avant 18:15 NY la veille, derniere barre apres 15:59 NY), sinon du premier fichier qui l'a. (2) Erreurs de donnees exclues: NQ 2024-12-16 09:00-16:00 NY (roll non ajuste dans NQ_1min a 15:15, saut de 296 points); NQ 2026-08-02 18:00 -> 2026-09-11 17:00 NY (NQ_4R_test est sur le contrat de decembre, peu liquide, avant le roll: 300 a 3000 contrats par seance au lieu de ~400 000). Une session dont la fenetre touche ces intervalles est retiree."
+  },
+  {
+   "written_at": "2026-11-17T22:20:38",
+   "change": "Apres le test 3, AVANT de regarder la validation: aucune case n'est retenue (regle 3, Benjamini-Hochberg sur 38 cases, ratee par toutes). Ajout: les cases qui ne ratent QUE la regle 3 sont regardees sur la validation a titre d'INFORMATION seulement (reglage gele de la decouverte, stop box, et meilleur autre stop en comparaison appariee). Cela ne change aucune decision: ces cases restent abandonnees par le protocole. Le hold-out reste ferme; une case ne pourra y etre testee que si son reglage exact est ecrit dans un amendement avant de l'ouvrir."
+  },
+  {
+   "written_at": "2026-11-17T22:31:23",
+   "change": "A la demande d'Alexandre (pas d'historique plus ancien disponible): CL, 6E et RTY sont testes sur toutes leurs donnees (CL 2026-06-16, 6E 2026-06-12, RTY 2026-09-14 -> 2026-11-17), qui tombent dans la periode du hold-out. Pour ces 3 marches le hold-out est donc consomme et les resultats sont EXPLORATOIRES (pas de decouverte, pas de validation separee). Tests faits: (1) regles NQ du test 1 sans changement (memes heures d'horloge); (2) grille complete sur leurs ouvertures du tableau 4.5, tous les jours, seuil 'reglage evaluable' abaisse a 30 trades (100 est impossible avec ~110 jours), test du hasard 2000 tirages. ES, GC, BTC et NQ: le hold-out reste ferme."
+  },
+  {
+   "written_at": "2026-11-19T11:03:02",
+   "change": "Nouvelle idee d'Alexandre (2026-11-19), apres avoir vu les tests 1 a 4: stop = fraction de la TAILLE de la box (0,25 / 0,5 / 0,75 / 1,0 x (haut - bas de la box)), mesuree depuis le prix d'entree; objectif = 1, 1,5, 2, 2,5, 3, 4, 5, 6, 8, 10 x ce stop ou sans objectif; bougies 1-15 min; 2 sorties au temps. 528 reglages par case. NQ et ES, New York / Chine / Londres, longs et shorts = 12 nouvelles cases. DECOUVERTE seulement, memes regles de decision que le test 4 (regle 2 = 70 % des 528 reglages > 0), test du hasard 2000 tirages, Benjamini-Hochberg sur une famille de 50 (38 + 12). Regle du risque minimum appliquee (version principale); la meme grille sans risque minimum est donnee en information. NQ: donnees deja vues, controle seulement. Validation regardee seulement pour les cases qui passent toutes les regles sauf la 3 (information). Hold-out de NQ et ES: reste ferme."
+  }
+ ]
+}

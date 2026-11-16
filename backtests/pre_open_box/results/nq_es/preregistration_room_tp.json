@@ -1,0 +1,30 @@
+{
+ "written_at": "2026-11-19T16:50:00",
+ "rule": "Ecrit AVANT tout resultat de cette regle. Ne rien changer apres.",
+ "question": "Quand le meneur casse sa box en premier, gagne-t-on en tradant le suiveur avec un objectif au bord de sa box et un stop a la meme distance (1:1) ?",
+ "honesty_note": "Pas une donnee neuve. Cette regle vient des chiffres descriptifs de la decouverte (leader_descriptive.csv). La validation a deja ete vue pour le MEME signal d'entree avec une autre sortie (stop box, sans objectif: leader_validation_info.csv, 'idee simple'). Decouverte et validation sont donc des tests faibles. Le hold-out (2026-06-24 ->) n'a jamais ete calcule.",
+ "signal": "identique a l'etude meneur (leader.Signal): le meneur Y casse en premier (premiere bougie qui cloture hors de sa box 09:00-09:30), le suiveur X n'a pas encore cloture hors de la sienne. Entree au marche sur X a la cloture de la bougie de Y, dans le sens de Y.",
+ "exit": {
+  "fill": "prix d'ouverture de la premiere barre de X + 1 tick dans le sens du trade",
+  "room": "distance entre le remplissage et le bord de la box de X dans le sens du trade (box high pour un long, box low pour un short). Pas de trade si room <= 0.",
+  "target": "le bord de la box de X (= 1R), ordre limite, pas de slippage",
+  "stop": "a la meme distance de l'autre cote du remplissage (risque = room), 1 tick de slippage, au prix d'ouverture si la barre ouvre au-dela",
+  "time": "flat 15:55 NY (13:10 demi-seances), 1 tick de slippage",
+  "same_bar": "si le stop et l'objectif sont touches dans la meme barre: le stop compte"
+ },
+ "costs": "1,50 $ aller-retour par micro (MES 1,2 tick, MNQ 3 ticks)",
+ "main_test": "NQ meneur -> trade ES, suivre, bougies 1 / 2 / 3 / 5 min, plancher de risque standard (4 x (commission + 2 slippages) = 12,8 ticks ES)",
+ "info_only": [
+  "sans plancher de risque (tous les trades)",
+  "objectif plus prudent: il faut que le prix depasse le bord d'1 tick pour etre rempli",
+  "ES meneur -> trade NQ",
+  "fader (sens oppose, objectif et stop a la meme distance)"
+ ],
+ "verdict": {
+  "periods": "decouverte et validation reportees separement",
+  "CONFIRME_sur_validation": "R moyen > 0 et t > 2 en validation pour une bougie, ET R moyen > 0 en decouverte pour la meme bougie. Avec 4 bougies testees, un seul t > 2 isole reste fragile.",
+  "then": "si CONFIRME: ouverture du hold-out une seule fois, pour cette bougie seulement",
+  "else": "REJETE, le hold-out reste ferme"
+ },
+ "break_even": "a 1:1, le taux de gain qui rend R moyen = 0 vaut environ (1 + couts en R) / 2, ou couts en R = couts en ticks / room"
+}

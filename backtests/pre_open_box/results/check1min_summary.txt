@@ -1,0 +1,31 @@
+1 min file: 2024-01-02 -> 2026-10-30
+Proxy period (= research):  2025-03-17 -> 2025-12-11 (188 days)
+Earlier period (unseen):    2024-01-02 -> 2025-03-14 (301 days)
+
+PART A - proxy check (1 min bars vs range bars, same days)
+  configs compared: 2541042
+  correlation of mean R  : 0.886
+  correlation of t-stat  : 0.884
+  correlation of mean R by stop type: sl1.5atr=0.89, sl15pts=0.87, sl25pts=0.9, sl3.0atr=0.89, sl40pts=0.89, sl_box=0.91, sl_box_mid=0.88
+
+PART B - earlier period, never seen by the grid
+  configs with results in both periods: 2548868
+  rank correlation research t vs earlier t (all configs): 0.166
+  all configs      : median earlier t = 0.39, share with earlier mean R > 0 = 0.65
+  research top    10: median earlier t = 0.41, share with earlier mean R > 0 = 1.0, median research t = 4.66
+  research top   100: median earlier t = 0.82, share with earlier mean R > 0 = 1.0, median research t = 3.92
+  research top  1000: median earlier t = 0.92, share with earlier mean R > 0 = 0.94, median research t = 3.36
+  research top 10000: median earlier t = 0.88, share with earlier mean R > 0 = 0.89, median research t = 2.75
+
+  Original idea (box stop, 3R, no filter):
+     tf  trades_research  mean_r_research  t_stat_research  trades_early  mean_r_early  t_stat_early
+      1              188         0.114091         0.920362           301      0.191914      1.889263
+      2              188         0.153721         1.240604           301      0.187606      1.897787
+      3              188         0.101089         0.837884           301      0.153990      1.590463
+      5              188         0.080227         0.683608           301      0.224268      2.301366
+     10              188         0.145865         1.310269           301      0.133657      1.484254
+     15              188         0.024042         0.232442           301      0.147129      1.679662
+
+  No filter, all exits x candle sizes: rank correlation research vs earlier = 0.366, share positive earlier = 0.71
+
+  Single filter effect (median change of mean R vs no filter), rank correlation research vs earlier = 0.349

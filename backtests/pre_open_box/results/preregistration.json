@@ -1,0 +1,26 @@
+{
+  "written_at": "2026-11-16T20:44:32",
+  "rule": "Decided before opening the hold-out. Run step7_holdout_test.py ONCE. Do not change these after seeing the hold-out.",
+  "holdout_range_bars": [
+    "2025-12-12",
+    "2026-03-13"
+  ],
+  "fresh_1min_after": "2026-03-13",
+  "fixed_configs": {
+    "original_both_sides": "5min|sl_box|tp3.0R|fixed|flat15:55|no_filter",
+    "original_shorts_only": "5min|sl_box|tp3.0R|fixed|flat15:55|short_only"
+  },
+  "walk_forward_primary": {
+    "train_days": 252,
+    "test_days": 21,
+    "top_k": 10,
+    "objective": "t_stat",
+    "shortlist": "pre_open/analysis/walk_forward.py build_shortlist() (288 configs)",
+    "data": "1 min bars, training uses only past days"
+  },
+  "success_rule": "Call it working if, on the hold-out + fresh 1 min data together, the config has a mean R per trade > 0 and the shorts-only version is not worse than both sides. A t-stat above 2 is not expected with ~220 days; the point is to see if the sign holds.",
+  "amendment_before_opening": {
+    "written_at": "2026-11-16T20:55:59",
+    "change": "Data only, strategy rules unchanged. New range bar file NQ_4R_test.txt (New York time, 2026-08-03 -> 2026-11-13) replaces the 1 min bars for those days. Parts: A = range bars hold-out 2025-12-12 -> 2026-03-13; B = 1 min bars 2026-03-16 -> 2026-07-31; C = NQ_4R_test.txt. Walk-forward comparison unchanged (1 min bars)."
+  }
+}

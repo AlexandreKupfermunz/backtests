@@ -1,0 +1,42 @@
+{
+ "versions": {
+  "newyork": [
+   [
+    "today",
+    "fixed stop | target 3R"
+   ],
+   [
+    "step 1R, same target",
+    "step every 1R | target 3R"
+   ],
+   [
+    "step 1R, no target",
+    "step every 1R | no target"
+   ],
+   [
+    "best on discovery",
+    "trail 3R after +2R | target 4R"
+   ]
+  ],
+  "china": [
+   [
+    "today",
+    "fixed stop | target 5R"
+   ],
+   [
+    "step 1R, same target",
+    "step every 1R | target 5R"
+   ],
+   [
+    "step 1R, no target",
+    "step every 1R | no target"
+   ],
+   [
+    "best on discovery",
+    "trail 4 ATR after +0R | no target"
+   ]
+  ]
+ },
+ "n_rules": 279,
+ "seconds": 10.10926103591919
+}

@@ -1,0 +1,9 @@
+China,NY risk $,China risk $,edge,pass 1st try,"months to pass (median, if passed)",EV 12 months $,median $,chance to lose money
+China both sides,250.0000,125.0000,historical,0.7071,1.9048,4834.3183,4065.5125,0.2337
+China both sides,250.0000,125.0000,half,0.5071,2.1429,1828.2911,270.9916,0.4472
+China both sides,250.0000,250.0000,historical,0.6114,1.1905,5790.3143,3339.5000,0.2930
+China both sides,250.0000,250.0000,half,0.3853,1.2857,1805.8180,-115.5000,0.5334
+China longs only,250.0000,125.0000,historical,0.7592,2.1429,4893.8154,4507.8000,0.2010
+China longs only,250.0000,125.0000,half,0.5546,2.4762,1836.1230,365.7902,0.4280
+China longs only,250.0000,250.0000,historical,0.7321,1.6667,6529.2656,5870.0188,0.2056
+China longs only,250.0000,250.0000,half,0.5014,1.8095,2250.2442,360.7105,0.4363

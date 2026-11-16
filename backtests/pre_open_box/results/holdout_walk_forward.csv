@@ -1,0 +1,5 @@
+name,total_r,mean_r_per_day,t_stat_daily,max_drawdown_r,months_positive,days
+walk-forward primary,16.8432,0.1465,1.6346,-5.4421,0.4545,115
+fixed original (1 min data),27.7227,0.2411,1.5758,-11.0164,0.3636,115
+fixed original shorts only (1 min data),28.9429,0.2517,2.1222,-5.7436,0.5455,115
+fixed average of the 288,13.5725,0.1180,1.9822,-3.2853,0.4545,115

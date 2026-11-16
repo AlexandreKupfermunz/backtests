@@ -1,0 +1,20 @@
+session,kind,candle,side,exit,D trades,D mean R,D t,V trades,V mean R,V t,V total R
+china,data-driven,2 min,long,sl_box|tp5.0R|fixed|flatsession,286,0.2950,3.2697,75,0.1833,1.0910,13.7469
+china,data-driven,2 min,long,sl_box|tp8.0R|fixed|flatsession,286,0.2887,3.2078,75,0.1835,1.0765,13.7630
+china,data-driven,2 min,long,sl_box|tp10.0R|fixed|flatsession,286,0.2867,3.2061,75,0.1835,1.0765,13.7630
+china,data-driven,2 min,long,sl_box|tp6.0R|fixed|flatsession,286,0.2817,3.1956,75,0.1768,1.0573,13.2594
+china,data-driven,4 min,long,sl_box|tp5.0R|fixed|flatsession,286,0.2764,3.1519,72,0.1927,1.1890,13.8777
+china,"base exit, 5 min",5 min,both,sl_box|tp3.0R|fixed|flatsession,494,0.1115,1.9281,137,0.1405,1.2579,19.2527
+china,"base exit, 5 min",5 min,long,sl_box|tp3.0R|fixed|flatsession,290,0.1786,2.4264,73,0.1057,0.7435,7.7132
+china,"base exit, 5 min",5 min,short,sl_box|tp3.0R|fixed|flatsession,204,0.0160,0.1720,64,0.1803,1.0192,11.5395
+london,"base exit, 5 min",5 min,both,sl_box|tp3.0R|fixed|flatsession,500,-0.1332,-2.1202,135,0.0023,0.0177,0.3087
+london,"base exit, 5 min",5 min,long,sl_box|tp3.0R|fixed|flatsession,262,-0.1631,-1.9174,73,-0.0077,-0.0451,-0.5641
+london,"base exit, 5 min",5 min,short,sl_box|tp3.0R|fixed|flatsession,238,-0.1003,-1.0766,62,0.0141,0.0712,0.8728
+newyork,data-driven,2 min,both,sl3.0atr|tp5.0R|be@1.0R|flatsession,489,0.2622,3.0362,154,0.2165,1.3790,33.3439
+newyork,data-driven,15 min,both,sl3.0atr|tp3.5R|step1.0R|flatsession,489,0.1895,3.0236,154,0.0700,0.6502,10.7850
+newyork,data-driven,15 min,both,sl3.0atr|tp10.0R|step1.0R|flatsession,489,0.2027,2.9976,154,0.1000,0.8504,15.4039
+newyork,data-driven,15 min,both,sl3.0atr|no_tp|step1.0R|flatsession,489,0.2018,2.9959,154,0.1000,0.8504,15.4039
+newyork,data-driven,15 min,both,sl3.0atr|tp8.0R|step1.0R|flatsession,489,0.2007,2.9958,154,0.1000,0.8504,15.4039
+newyork,"base exit, 5 min",5 min,both,sl_box|tp3.0R|fixed|flatsession,489,0.1689,2.2503,154,0.1641,1.2616,25.2745
+newyork,"base exit, 5 min",5 min,long,sl_box|tp3.0R|fixed|flatsession,235,0.0454,0.4460,80,0.0027,0.0168,0.2183
+newyork,"base exit, 5 min",5 min,short,sl_box|tp3.0R|fixed|flatsession,254,0.2832,2.5901,74,0.3386,1.6475,25.0563

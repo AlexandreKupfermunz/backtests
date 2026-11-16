@@ -1,0 +1,11 @@
+kind,name,total_r,mean_r_per_day,t_stat_daily,sharpe_annual,max_drawdown_r,months_positive,worst_month_r,days
+walk-forward,"primary: train 252d, top 10, t-stat",9.0364,0.0381,0.7107,0.7328,-11.8407,0.6667,-10.5251,237
+walk-forward,"train 252d, top 1, t-stat",-8.4366,-0.0356,-0.5611,-0.5786,-20.6879,0.3333,-10.1310,237
+walk-forward,"train 126d, top 1, t-stat",-1.2132,-0.0051,-0.0799,-0.0824,-16.1554,0.5000,-15.1345,237
+walk-forward,"anchored, top 1, t-stat",9.2060,0.0388,0.6637,0.6844,-12.4300,0.3333,-11.4172,237
+walk-forward,"train 252d, top 1, mean R",-2.7038,-0.0114,-0.3278,-0.3381,-7.0364,0.2500,-3.0213,237
+walk-forward,"train 126d, top 10, t-stat",2.3683,0.0100,0.2077,0.2142,-8.5736,0.5833,-7.6641,237
+benchmark,"fixed: original idea (5 min, box, 3R)",36.6185,0.1545,1.4525,1.4977,-18.5386,0.7500,-12.1310,237
+benchmark,"fixed: original idea, shorts only",38.9545,0.1644,2.0316,2.0949,-20.6797,0.7500,-8.0660,237
+benchmark,fixed: average of all 288 configs,15.5618,0.0657,1.6570,1.7087,-10.0706,0.6667,-5.5736,237
+reference,hindsight best (not tradable): 10min|sl3.0atr|tp3.0R|fixed|flat15:55|no_filter,51.5039,0.2173,2.1013,2.1668,-15.9224,0.6667,-8.9984,237

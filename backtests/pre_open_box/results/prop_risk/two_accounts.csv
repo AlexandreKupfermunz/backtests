@@ -1,0 +1,11 @@
+setup,edge,at least one passes in 1 month,at least one passes 1st try,at least one payout in 12 months,total EV $,total median $,chance to lose money,5% worst $
+"1 account, $400 eval / $250 funded",historical,0.4307,0.6833,0.8152,7767.8292,8671.7500,0.1848,-279.2500
+"2 identical accounts, $400 / $250",historical,0.4307,0.6833,0.8152,15535.6585,17343.5000,0.1848,-558.5000
+"2 accounts: one $400, one $250 in the eval",historical,0.4438,0.8705,0.8700,14592.3874,12938.7500,0.1300,-558.5000
+"2 accounts: one $500, one $300 in the eval",historical,0.5170,0.8420,0.8667,15313.4496,13829.4250,0.1333,-514.7500
+"2 accounts: one NY only, one China only ($400 / $250)",historical,0.2693,0.9198,0.9263,4270.9698,3407.3750,0.0750,-602.2500
+"1 account, $400 eval / $250 funded",half,0.3212,0.5025,0.6333,3259.7955,1264.5000,0.3667,-366.7500
+"2 identical accounts, $400 / $250",half,0.3212,0.5025,0.6333,6519.5910,2529.0000,0.3667,-733.5000
+"2 accounts: one $400, one $250 in the eval",half,0.3305,0.7268,0.7138,5838.1609,2530.3238,0.2865,-891.7500
+"2 accounts: one $500, one $300 in the eval",half,0.4005,0.6948,0.7148,6261.9617,3063.9453,0.2853,-777.2500
+"2 accounts: one NY only, one China only ($400 / $250)",half,0.2002,0.7892,0.7135,1556.8015,722.8884,0.2902,-979.2500

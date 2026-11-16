@@ -1,0 +1,10 @@
+version,period,trades,mean R,t,total R,max DD R
+China both sides,discovery,495,0.1868,2.7245,92.4446,-16.0716
+China both sides,validation,138,0.2069,1.6405,28.5539,-8.6163
+China both sides,all,633,0.1912,3.1753,120.9984,-16.0716
+China longs only,discovery,286,0.2950,3.2697,84.3782,-7.2702
+China longs only,validation,75,0.1833,1.0910,13.7469,-5.2484
+China longs only,all,361,0.2718,3.4198,98.1251,-7.2702
+China shorts only,discovery,209,0.0386,0.3683,8.0664,-25.6507
+China shorts only,validation,63,0.2350,1.2240,14.8069,-5.1681
+China shorts only,all,272,0.0841,0.9145,22.8733,-25.6507

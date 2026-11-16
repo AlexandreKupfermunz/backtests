@@ -1,0 +1,2 @@
+old trades (<= validation end),new trades,common days,only old,only new,same entry price,same R (+-0.01),old mean R (common),new mean R (common),old mean R (all),new mean R (all)
+289,289,289,0,0,1.0000,1.0000,0.3551,0.3551,0.3551,0.3551

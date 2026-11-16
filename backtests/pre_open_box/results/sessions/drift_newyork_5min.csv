@@ -1,0 +1,7 @@
+version,D trades,D mean R,D t,V trades,V mean R,V t
+follow the breakout (both sides),489,0.1689,2.2503,154,0.1641,1.2616
+FADE the breakout,489,-0.1525,-2.2709,154,-0.1536,-1.3417
+"always LONG, same time and risk",489,-0.0374,-0.5428,154,-0.0630,-0.5499
+"always SHORT, same time and risk",489,0.0539,0.7275,154,0.0735,0.5603
+breakout longs only,235,0.0454,0.4460,80,0.0027,0.0168
+breakout shorts only,254,0.2832,2.5901,74,0.3386,1.6475

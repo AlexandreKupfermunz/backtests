@@ -1,0 +1,9 @@
+session,version,risk per trade $,trades taken,trades skipped (box too big),total $,average $ per trade,max drawdown $,worst trade $,best trade $
+New York shorts,today,250.00,292,36,16048.50,54.96,-4059.00,-306.00,747.00
+New York shorts,"step 1R, same target",250.00,292,36,9913.00,33.95,-3573.00,-306.00,747.00
+New York shorts,"step 1R, no target",250.00,292,36,10561.00,36.17,-3757.00,-306.00,1634.00
+New York shorts,best on discovery,250.00,292,36,17894.50,61.28,-4253.00,-306.00,997.00
+China both sides,today,125.00,529,104,9874.00,18.67,-2006.50,-143.00,622.00
+China both sides,"step 1R, same target",125.00,529,104,6716.50,12.70,-1960.50,-143.00,622.00
+China both sides,"step 1R, no target",125.00,529,104,5985.00,11.31,-1960.50,-143.00,780.00
+China both sides,best on discovery,125.00,529,104,10766.46,20.35,-1679.45,-143.00,882.22

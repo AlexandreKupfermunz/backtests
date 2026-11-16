@@ -1,0 +1,5 @@
+version,risk budget $,max loss $,signals,ideal $ (every signal risks exactly the budget),old rule (skip if 1 MNQ > budget): trades taken,"old rule (skip if 1 MNQ > budget): real risk, mean % of budget",old rule (skip if 1 MNQ > budget): worst loss $,old rule (skip if 1 MNQ > budget): total $,"bot rule (min 1 MNQ, max loss cap): trades taken","bot rule (min 1 MNQ, max loss cap): real risk, mean % of budget","bot rule (min 1 MNQ, max loss cap): worst loss $","bot rule (min 1 MNQ, max loss cap): total $"
+New York shorts,250.00,400.00,328,23539.81,292,76.17,-306.00,16048.50,324,80.23,-345.00,20057.00
+China both sides,125.00,200.00,633,13516.69,529,80.05,-143.00,9874.00,594,84.51,-188.50,11118.50
+China longs only,125.00,200.00,361,11347.11,300,80.17,-136.50,9447.50,338,85.02,-188.00,10508.00
+China shorts only,125.00,200.00,272,2169.58,229,79.91,-143.00,426.50,256,83.84,-188.50,610.50

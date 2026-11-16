@@ -1,0 +1,4 @@
+version,trades,trades_per_month,win_rate,avg_win_r,avg_loss_r,mean_r,t_stat,profit_factor,total_r,max_drawdown_r,longest_losing_streak,months_positive
+Shorts only (final),328,9.3714,0.3841,2.3405,-0.9798,0.2957,3.0676,1.4900,96.9817,-20.7220,12,0.6286
+Both sides,643,18.3714,0.3624,2.1783,-0.9748,0.1677,2.5816,1.2699,107.8619,-25.8070,17,0.6286
+Longs only,315,9.0000,0.3397,1.9873,-0.9700,0.0345,0.4006,1.0539,10.8802,-18.7200,12,0.4571

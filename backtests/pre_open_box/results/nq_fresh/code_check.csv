@@ -1,0 +1,7 @@
+rule,old file,common days,same direction,same entry time,same risk,same R (+-0.01),mean R new (both sides),mean R old (both sides)
+NY,NQ_1min,281,0.9964,0.0214,0.1495,0.8434,0.2775,0.2644
+NY,NQ_4R,250,1.0000,0.9920,0.9920,1.0000,0.1490,0.1489
+NY,NQ_4R_test,45,1.0000,1.0000,1.0000,1.0000,0.0783,0.0783
+China,NQ_1min,292,0.9692,0.0000,0.2260,0.5445,0.1187,0.1553
+China,NQ_4R,256,1.0000,0.9766,0.9766,0.9766,0.1854,0.1861
+China,NQ_4R_test,46,1.0000,1.0000,1.0000,1.0000,0.2899,0.2899

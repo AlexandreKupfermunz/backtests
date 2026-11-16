@@ -1,0 +1,7 @@
+portfolio,period,total R,Sharpe,max DD R,months positive
+NY + China both sides (half risk),discovery,118.1477,2.4850,-23.7508,0.7917
+NY + China both sides (half risk),validation,39.3332,2.8502,-12.1417,0.5833
+NY + China both sides (half risk),all,157.4809,2.5678,-23.7508,0.7143
+NY + China longs only (half risk),discovery,114.1145,2.5940,-18.5426,0.6667
+NY + China longs only (half risk),validation,31.9297,2.4631,-10.7394,0.5833
+NY + China longs only (half risk),all,146.0442,2.5653,-18.5426,0.6571

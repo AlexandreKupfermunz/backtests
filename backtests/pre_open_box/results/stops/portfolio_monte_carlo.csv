@@ -1,0 +1,5 @@
+version,median 12-month R,bad year (5%) R,chance of a losing year,median max DD R,bad max DD (5%) R
+today,58.7369,23.5909,0.0031,-10.5134,-17.7872
+"step 1R, same target",41.5269,10.3779,0.0147,-10.4221,-19.6970
+"step 1R, no target",39.1405,7.1254,0.0220,-10.9920,-20.9691
+best on discovery,61.7539,22.5635,0.0045,-11.5264,-20.2224

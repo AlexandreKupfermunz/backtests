@@ -1,0 +1,122 @@
+{
+ "NQ": {
+  "calmest open": "london",
+  "its median box (ticks)": 107.0,
+  "range bar (ticks)": 4,
+  "box / range bar": 26.75,
+  "rule 1/25 ok": true
+ },
+ "ES": {
+  "calmest open": "london",
+  "its median box (ticks)": 22.0,
+  "range bar (ticks)": 1,
+  "box / range bar": 22.0,
+  "rule 1/25 ok": false
+ },
+ "RTY": {
+  "calmest open": "china",
+  "its median box (ticks)": 38.0,
+  "range bar (ticks)": 1,
+  "box / range bar": 38.0,
+  "rule 1/25 ok": true
+ },
+ "GC": {
+  "calmest open": "london",
+  "its median box (ticks)": 66.0,
+  "range bar (ticks)": 1,
+  "box / range bar": 66.0,
+  "rule 1/25 ok": true
+ },
+ "CL": {
+  "calmest open": "london",
+  "its median box (ticks)": 45.0,
+  "range bar (ticks)": 1,
+  "box / range bar": 45.0,
+  "rule 1/25 ok": true
+ },
+ "6E": {
+  "calmest open": "london",
+  "its median box (ticks)": 14.0,
+  "range bar (ticks)": 1,
+  "box / range bar": 14.0,
+  "rule 1/25 ok": false
+ },
+ "BTC": {
+  "calmest open": "london",
+  "its median box (ticks)": 49.0,
+  "range bar (ticks)": 1,
+  "box / range bar": 49.0,
+  "rule 1/25 ok": true
+ },
+ "ES 1R vs 4R": {
+  "4R bars with the same timestamp in 1R": 0.5089291638540936,
+  "median price difference (ticks) at the same timestamp": 0.0,
+  "share |difference| <= 4 ticks": 0.9821725174637362
+ },
+ "ES 1R vs 4R signals (discovery + validation)": [
+  {
+   "session": "newyork",
+   "candle": 5,
+   "common days": 346,
+   "same direction": 0.976878612716763
+  },
+  {
+   "session": "china",
+   "candle": 2,
+   "common days": 219,
+   "same direction": 0.9315068493150684
+  }
+ ],
+ "ES days by file": {
+  "newyork": {
+   "days from ES_1R": 518,
+   "days from ES_4R": 165
+  },
+  "china": {
+   "days from ES_1R": 532,
+   "days from ES_4R": 138
+  },
+  "london": {
+   "days from ES_1R": 532,
+   "days from ES_4R": 169
+  }
+ },
+ "NQ new vs old signals": [
+  {
+   "session": "newyork",
+   "candle": 5,
+   "old days": 605,
+   "new days": 613,
+   "common days": 603,
+   "same direction": 0.9983416252072969,
+   "1 min days (same file as the old check)": 318,
+   "same box on 1 min days": 1.0,
+   "same direction on 1 min days": 1.0
+  },
+  {
+   "session": "china",
+   "candle": 2,
+   "old days": 623,
+   "new days": 633,
+   "common days": 622,
+   "same direction": 0.9967845659163987,
+   "1 min days (same file as the old check)": 331,
+   "same box on 1 min days": 1.0,
+   "same direction on 1 min days": 1.0
+  }
+ ],
+ "bad intervals (dropped)": {
+  "NQ": [
+   [
+    "2024-12-16 09:00",
+    "2024-12-16 16:00",
+    "NQ_1min: changement de contrat (roll non ajuste) a 15:15 NY, saut de 296 points"
+   ],
+   [
+    "2026-08-02 18:00",
+    "2026-09-11 17:00",
+    "NQ_4R_test: contrat de decembre peu liquide avant le roll (300 a 3000 contrats par seance NY au lieu de ~400 000)"
+   ]
+  ]
+ }
+}

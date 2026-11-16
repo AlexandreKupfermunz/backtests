@@ -1,0 +1,101 @@
+{
+ "study": "NQ order-flow imbalance on 4-tick range bars, very short trades (a few ticks). Is there an edge AFTER slippage and commission?",
+ "written_utc": "2026-11-22T17:02:00Z",
+ "written_before_any_result": true,
+ "data_checks_seen_before_writing": "only the conversion counts (rows 38,255,023, BidVolume + AskVolume = Volume on every row, 3 small time inversions). No signal or price move was computed.",
+ "data": {
+  "file": "data/NQ_4R_1000D.zip (NQ_4R_1000D.txt), Brussels clock -> New York clock, converted by nq_imbalance/i01_convert.py",
+  "columns": "ts (bar START, ns, New York), o h l c (ticks of 0.25), v, nt (NumberOfTrades), bv (BidVolume), av (AskVolume)",
+  "contract": "continuous back-adjusted, main contract. Only price differences are used. No trade crosses a session break, so no trade crosses a roll."
+ },
+ "calendar": {
+  "trading_day": "New York weekday that is not an NYSE holiday (config.NYSE_HOLIDAYS)",
+  "window": "03:00 -> flat. flat = 15:55 New York, 13:10 on US half days (pre_open/multi/sessions.US_EARLY_CLOSES)",
+  "last_new_entry": "5 minutes before flat",
+  "day_kept_if": "at least 500 bars in the window and no gap between bars longer than 60 minutes inside the window",
+  "periods": {"discovery": ["2024-02-26", "2025-08-25"], "validation": ["2025-08-26", "2026-06-23"], "holdout": ["2026-06-24", "end"]},
+  "holdout_rule": "opened once, at the end, only for a setting that is CONFIRMED in validation"
+ },
+ "timing_rule": {
+  "bar_known_at": "bar i is known only when bar i+1 starts (ts[i+1]). A signal on bar i gives an entry at the earliest at the open of bar i+1.",
+  "features_use": "only bars <= i. Rolling windows are inside the same day window (03:00 start), no look-ahead.",
+  "bar_duration": "ts[i+1] - ts[i], known at ts[i+1]"
+ },
+ "bar_features": {
+  "A": "AskVolume", "B": "BidVolume",
+  "imb": "(A - B) / (A + B), 0 if A + B = 0",
+  "delta": "A - B",
+  "ratio": "A / B. It is a monotone function of imb: A/B = (1 + imb)/(1 - imb). Ratio 1.5 = imb 0.2, ratio 2 = imb 0.333, ratio 3 = imb 0.5. So ratio thresholds are tested through imb thresholds (0.333 added).",
+  "dir": "+1 if close = high (up bar), -1 if close = low (down bar), 0 otherwise",
+  "z_delta_N": "(delta_i - mean of delta over the N previous bars) / std of the N previous bars, N = 20, 50, 200",
+  "z_dpt_50": "same for delta / NumberOfTrades, N = 50",
+  "z_imb_50": "same for imb, N = 50",
+  "vol_med_50": "median Volume of the 50 previous bars",
+  "dur_med_50": "median duration of the 50 previous bars",
+  "pressure_side": "each signal has a pressure side p = +1 (buying pressure, A > B) or -1 (selling pressure). Signals are built symmetric: the sell version is the mirror of the buy version."
+ },
+ "signals": {
+  "F1_single_bar": "|imb| >= theta on the pressure side, theta in {0.1, 0.2, 0.3, 0.333, 0.4, 0.5}; bar direction filter in {any, same as pressure (dir = p), opposite (dir = -p)}",
+  "F2_consecutive": "the k last bars all have imb on the pressure side beyond theta, k in {2, 3, 4, 5}, theta in {0 (strict), 0.2, 0.4}; direction filter {any, all k bars with dir = p}",
+  "F3_sum_over_k": "k in {2, 3, 5}: (a) sum of delta over k bars / sum of volume over k bars >= theta, theta in {0.1, 0.2, 0.3}; (b) sum of delta over k bars >= D contracts, D in {10, 20, 40}",
+  "F4_zscore": "z_delta_N >= z, N in {20, 50, 200}, z in {1, 2, 3}; z_dpt_50 >= z, z in {1, 2, 3}; z_imb_50 >= z, z in {1, 2, 3}; z_delta_50 >= 2 with dir = p, and with dir = -p",
+  "F5_filters": "F1 theta in {0.2, 0.4}, dir in {any, same}, plus Volume > vol_med_50 (4 signals), plus fast bar duration < dur_med_50 (4 signals), plus slow bar duration > dur_med_50 (4 signals)",
+  "F6_absorption": "aggression that does not move price: (a) imb beyond theta in {0.2, 0.4, 0.6} on side p but dir = -p, with Volume >= m x vol_med_50, m in {1, 2}; (b) Volume >= 3 x vol_med_50 and delta on side p, dir any; (c) same with dir = -p; (d) duration >= 2 x dur_med_50 and imb beyond 0.2 on side p, dir = -p; (e) same with dir any",
+  "directions": "every signal is traded in BOTH senses: momentum (position = p) and contrarian (position = -p). Nothing is chosen in advance."
+ },
+ "exits": {
+  "E1_tp_sl": "take profit a in {1, 2, 3, 4, 6, 8} ticks x stop b in {1, 2, 3, 4, 6, 8} ticks, measured from the entry FILL price (as a bracket order attached to the fill)",
+  "E2_time_bars": "no stop, exit at market at the open of bar entry+n, n in {1, 2, 3, 5, 10}",
+  "E3_time_seconds": "no stop, exit at market at the open of the first bar starting at or after entry time + s, s in {10, 60, 300}",
+  "E4_signal_stop": "exit at market at the open of the next bar after a completed bar that is contrary to the position (dir = -position and imb with sign of -position); with TP in {2, 4} ticks or no TP; cap 20 bars",
+  "all": "every position is closed at flat at market. One position at a time. After an exit at bar x, the next signal must come from a bar >= x (completed after the exit)."
+ },
+ "fills_and_costs": {
+  "market_entry": "open of bar i+1 + 1 tick against me (buy higher, sell lower)",
+  "stop": "triggered when the price touches the stop, filled 1 tick worse; if a bar opens beyond the stop, open - 1 tick",
+  "take_profit": "limit order, no slippage, filled only if the price TRADES THROUGH the level by at least 1 tick (high >= TP + 1 for a long)",
+  "time_and_signal_exits": "market, 1 tick of slippage",
+  "same_bar_tp_and_sl": "MAIN = pessimistic (stop first). Also reported for the selected settings: path rule (up bar: low first then high; down bar: high first then low) and optimistic (TP first)",
+  "commission": "MNQ 1.50 USD round trip (3 ticks of 0.50 USD), NQ 4.00 USD round trip (0.8 tick of 5 USD)",
+  "cost_market_in_market_out": "MNQ: 2 ticks slippage + 3 ticks commission = 5 ticks = 2.50 USD. NQ: 2 ticks + 0.8 tick = 2.8 ticks = 14 USD",
+  "slippage_2_ticks": "robustness for the selected settings",
+  "trade_file_columns": ["date", "entry_time", "side", "entry_price", "exit_price", "exit_reason", "gross_ticks", "slippage_ticks", "commission_ticks", "net_ticks", "net_usd"],
+  "gross_definition": "gross_ticks = position x (exit reference - entry reference), references without slippage (open of entry bar; level or market price at exit). net_ticks = gross - slippage - commission"
+ },
+ "windows_by_entry_time": {"PRE": "03:00-09:30", "OPEN": "09:30-10:30", "MID": "10:30-14:00", "LATE": "14:00-flat", "RTH": "09:30-flat", "ALL": "03:00-flat"},
+ "descriptive_discovery_only": [
+  "number of signals, signed move of the price after 1, 2, 3, 5, 10 bars (from close of the signal bar and from the tradable open of the next bar)",
+  "regression of the next move on direction and imbalance (per day, then mean of the daily coefficients, t over days) and comparison at equal direction",
+  "P(+x before -x), x = 1..8, after signals, against the random walk 0.5",
+  "correlation of imb with the next move, by hour",
+  "effect around 08:30 and 09:30 and by volatility (bars per minute tercile)",
+  "decay: entry 0, 1, 2, 5 seconds late"
+ ],
+ "statistics": {
+  "unit": "one value per DAY (sum of the net USD of the trades of that day, 0 if no trade). t = mean / std * sqrt(days) over all kept days of the period.",
+  "evaluable": "at least 300 trades in discovery",
+  "main_cost": "NQ mini costs (0.8 tick commission) are the cheapest per tick: if a setting is not positive with NQ costs it cannot be positive with MNQ costs. Decisions are made separately for NQ and MNQ, each with its own costs.",
+  "null_test": "2000 draws (seed 20261122). Each draw: one coin per day; on heads the day uses the mirror setting (same signal, same exit, same window, opposite position) for ALL settings. Statistics: number of settings with t > 2, best t. p = share of draws >= real.",
+  "cells": "signal family (F1..F6) x exit family (E1..E4) x window (6) = 144 cells, both senses inside. Cell p = null-test p of the best t in the cell. Benjamini-Hochberg q = 0.05 across the 144 cells. Also config-level BH on one-sided normal p of the day t.",
+  "deflated_sharpe": "Bailey and Lopez de Prado, for the best setting, N = number of evaluable settings, daily returns, skew and kurtosis of the best",
+  "selection": "discovery only. Smoothed t = mean of the t of the setting and of its neighbours (one step of TP, SL, n, threshold or k). Must have mean net > 0 and at least 3 of 4 equal blocks of discovery positive. Top 3 by smoothed t per contract (NQ, MNQ), frozen with a time stamp before validation is computed.",
+  "official_only_if": "the global null test (count of t > 2) has p <= 0.05 for that contract. Otherwise the selection is for information only and cannot be CONFIRMED.",
+  "verdict_validation": {
+   "CONFIRMED": "official selection, mean net per day > 0, day t > 2, beats the references: (1) same exit, same position, entry at every bar of the window without the signal; (2) for TP/SL, win rate above the random-walk rate b / (a + b) with binomial p < 0.05",
+   "WATCH": "mean net > 0 and day t >= 1",
+   "REJECTED": "otherwise"
+  }
+ },
+ "robustness_for_selected": ["path and optimistic same-bar rules", "2 ticks of slippage", "entry 1, 2, 5 s late", "no new entry during X = 1, 3 bars after an exit", "pause of 50 bars after 3 or 5 losses in a row", "by month, by quarter, by hour"],
+ "limit_orders": {
+  "what": "maker version for the selected settings and for 2 base signals (F1 theta 0.3 any dir; F2 k 3 theta 0.2 any dir), both senses",
+  "order": "limit at close of the signal bar - j ticks for a buy (+ j for a sell), j in {0, 1, 2}, valid m bars, m in {1, 3, 10}",
+  "fill": "only if a later bar TRADES THROUGH the level (low <= level - 1 for a buy). No fill on a touch (queue unknown).",
+  "exits": "TP {1, 2, 3, 4} x SL {2, 4, 8}, same rules",
+  "reported": "fill rate, net, and adverse selection: market-entry result of the same signals, filled versus not filled, and price move after the fill",
+  "limit_of_the_data": "no order book: queue position is unknown. Trade-through is a conservative fill but it also selects the orders the price runs over."
+ },
+ "independent_check": "the best setting is coded again by hand (plain Python loop, no project code) on some days and compared trade by trade",
+ "forbidden_after_results": "changing definitions, grids, costs, periods or decision rules without a dated amendment",
+ "amendments": []
+}

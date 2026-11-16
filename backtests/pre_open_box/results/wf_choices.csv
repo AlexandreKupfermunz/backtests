@@ -1,0 +1,73 @@
+train_start,test_start,test_end,picks,best_name,train_t,train_mean_r,train_daily_r,test_r,test_trades,design,test_from
+0,252,273,"115,91,83,75,107,19,99,139,11,43",5min|sl3.0atr|tp4.0R|step1.0R|flat15:55|vol_regime_low,2.9606,0.5364,0.1744,0.0000,0,"primary: train 252d, top 10, t-stat",2025-01-02
+21,273,294,"115,91,83,75,107,19,99,139,11,43",5min|sl3.0atr|tp4.0R|step1.0R|flat15:55|vol_regime_low,2.9606,0.5364,0.1744,8.0607,80,"primary: train 252d, top 10, t-stat",2025-02-04
+42,294,315,"83,75,107,115,91,99,8,19,16,139",5min|sl3.0atr|tp3.0R|be@1.0R|flat15:55|vol_regime_low,3.3877,0.5807,0.2283,0.7447,42,"primary: train 252d, top 10, t-stat",2025-03-06
+63,315,336,"8,83,75,107,115,0,91,16,99,104",5min|sl_box|tp3.0R|be@1.0R|flat15:55|no_filter,3.4984,0.3291,0.2636,0.2987,84,"primary: train 252d, top 10, t-stat",2025-04-04
+84,336,357,"0,83,75,8,107,115,91,16,99,96",5min|sl_box|tp3.0R|fixed|flat15:55|no_filter,3.4103,0.3709,0.2677,0.8825,192,"primary: train 252d, top 10, t-stat",2025-05-06
+105,357,378,"8,0,106,83,115,16,107,136,32,104",5min|sl_box|tp3.0R|be@1.0R|flat15:55|no_filter,2.9874,0.2818,0.2443,-6.9179,194,"primary: train 252d, top 10, t-stat",2025-06-05
+126,378,399,"106,82,114,138,234,104,136,218,282,130",5min|sl3.0atr|tp4.0R|be@1.0R|flat15:55|beyond_on_extreme,3.0625,0.6954,0.2098,2.8031,96,"primary: train 252d, top 10, t-stat",2025-07-08
+147,399,420,"106,234,114,226,218,282,258,90,82,138",5min|sl3.0atr|tp4.0R|be@1.0R|flat15:55|beyond_on_extreme,2.8804,0.6269,0.1708,-0.5637,55,"primary: train 252d, top 10, t-stat",2025-08-06
+168,420,441,"218,226,234,106,282,258,114,266,222,98",10min|sl3.0atr|tp3.0R|fixed|flat15:55|beyond_on_extreme,2.8921,0.5140,0.1645,-0.3079,63,"primary: train 252d, top 10, t-stat",2025-09-05
+189,441,462,"218,106,72,114,75,226,76,234,138,96",10min|sl3.0atr|tp3.0R|fixed|flat15:55|beyond_on_extreme,2.5744,0.4510,0.1876,5.4827,94,"primary: train 252d, top 10, t-stat",2025-10-06
+210,462,483,"218,266,72,242,96,76,106,4,75,216",10min|sl3.0atr|tp3.0R|fixed|flat15:55|beyond_on_extreme,2.7903,0.4890,0.2164,0.2202,118,"primary: train 252d, top 10, t-stat",2025-11-04
+231,483,489,"28,266,173,24,274,216,4,172,5,29",5min|sl_box|tp4.0R|fixed|flat15:55|short_only,2.2756,0.3996,0.1707,-1.6667,33,"primary: train 252d, top 10, t-stat",2025-12-04
+0,252,273,115,5min|sl3.0atr|tp4.0R|step1.0R|flat15:55|vol_regime_low,2.9606,0.5364,0.1831,0.0000,0,"train 252d, top 1, t-stat",2025-01-02
+21,273,294,115,5min|sl3.0atr|tp4.0R|step1.0R|flat15:55|vol_regime_low,2.9606,0.5364,0.1831,6.6890,8,"train 252d, top 1, t-stat",2025-02-04
+42,294,315,83,5min|sl3.0atr|tp3.0R|be@1.0R|flat15:55|vol_regime_low,3.3877,0.5807,0.2166,0.0000,0,"train 252d, top 1, t-stat",2025-03-06
+63,315,336,8,5min|sl_box|tp3.0R|be@1.0R|flat15:55|no_filter,3.4984,0.3291,0.3291,0.5240,21,"train 252d, top 1, t-stat",2025-04-04
+84,336,357,0,5min|sl_box|tp3.0R|fixed|flat15:55|no_filter,3.4103,0.3709,0.3709,0.3444,21,"train 252d, top 1, t-stat",2025-05-06
+105,357,378,8,5min|sl_box|tp3.0R|be@1.0R|flat15:55|no_filter,2.9874,0.2818,0.2818,-9.3241,21,"train 252d, top 1, t-stat",2025-06-05
+126,378,399,106,5min|sl3.0atr|tp4.0R|be@1.0R|flat15:55|beyond_on_extreme,3.0625,0.6954,0.2125,1.9489,6,"train 252d, top 1, t-stat",2025-07-08
+147,399,420,106,5min|sl3.0atr|tp4.0R|be@1.0R|flat15:55|beyond_on_extreme,2.8804,0.6269,0.1965,-4.0494,5,"train 252d, top 1, t-stat",2025-08-06
+168,420,441,218,10min|sl3.0atr|tp3.0R|fixed|flat15:55|beyond_on_extreme,2.8921,0.5140,0.1836,-2.1976,7,"train 252d, top 1, t-stat",2025-09-05
+189,441,462,218,10min|sl3.0atr|tp3.0R|fixed|flat15:55|beyond_on_extreme,2.5744,0.4510,0.1629,2.3932,7,"train 252d, top 1, t-stat",2025-10-06
+210,462,483,218,10min|sl3.0atr|tp3.0R|fixed|flat15:55|beyond_on_extreme,2.7903,0.4890,0.1747,-1.5527,8,"train 252d, top 1, t-stat",2025-11-04
+231,483,489,28,5min|sl_box|tp4.0R|fixed|flat15:55|short_only,2.2756,0.3996,0.1982,-3.2123,4,"train 252d, top 1, t-stat",2025-12-04
+126,252,273,106,5min|sl3.0atr|tp4.0R|be@1.0R|flat15:55|beyond_on_extreme,3.4569,1.1629,0.3876,-1.4624,8,"train 126d, top 1, t-stat",2025-01-02
+147,273,294,106,5min|sl3.0atr|tp4.0R|be@1.0R|flat15:55|beyond_on_extreme,3.0121,0.9003,0.3287,-1.9920,5,"train 126d, top 1, t-stat",2025-02-04
+168,294,315,80,5min|sl3.0atr|tp3.0R|be@1.0R|flat15:55|no_filter,3.3333,0.4655,0.4655,-0.1068,21,"train 126d, top 1, t-stat",2025-03-06
+189,315,336,83,5min|sl3.0atr|tp3.0R|be@1.0R|flat15:55|vol_regime_low,3.0088,0.6416,0.3106,0.0000,0,"train 126d, top 1, t-stat",2025-04-04
+210,336,357,83,5min|sl3.0atr|tp3.0R|be@1.0R|flat15:55|vol_regime_low,3.1109,0.8625,0.2738,3.3718,18,"train 126d, top 1, t-stat",2025-05-06
+231,357,378,48,5min|sl_box|no_tp|fixed|flat15:55|no_filter,2.0872,0.4338,0.4338,-11.3241,21,"train 126d, top 1, t-stat",2025-06-05
+252,378,399,50,5min|sl_box|no_tp|fixed|flat15:55|beyond_on_extreme,1.2117,0.4587,0.1274,3.7125,6,"train 126d, top 1, t-stat",2025-07-08
+273,399,420,220,10min|sl3.0atr|tp3.0R|fixed|flat15:55|short_only,1.8035,0.4104,0.1856,6.8060,7,"train 126d, top 1, t-stat",2025-08-06
+294,420,441,246,10min|sl3.0atr|tp4.0R|fixed|flat15:55|short_only+beyond_on_extreme,2.5556,1.2196,0.1646,-3.0213,3,"train 126d, top 1, t-stat",2025-09-05
+315,441,462,266,10min|sl3.0atr|no_tp|fixed|flat15:55|beyond_on_extreme,1.6109,0.5708,0.1812,2.8479,7,"train 126d, top 1, t-stat",2025-10-06
+336,462,483,77,5min|sl3.0atr|tp3.0R|fixed|flat15:55|short_only+box_rel_small,1.7913,0.6433,0.1481,2.9772,5,"train 126d, top 1, t-stat",2025-11-04
+357,483,489,5,5min|sl_box|tp3.0R|fixed|flat15:55|short_only+box_rel_small,2.1739,0.7334,0.1863,-3.0218,3,"train 126d, top 1, t-stat",2025-12-04
+0,252,273,115,5min|sl3.0atr|tp4.0R|step1.0R|flat15:55|vol_regime_low,2.9606,0.5364,0.1831,0.0000,0,"anchored, top 1, t-stat",2025-01-02
+0,273,294,115,5min|sl3.0atr|tp4.0R|step1.0R|flat15:55|vol_regime_low,2.9606,0.5364,0.1690,6.6890,8,"anchored, top 1, t-stat",2025-02-04
+0,294,315,83,5min|sl3.0atr|tp3.0R|be@1.0R|flat15:55|vol_regime_low,3.3877,0.5807,0.1857,0.0000,0,"anchored, top 1, t-stat",2025-03-06
+0,315,336,83,5min|sl3.0atr|tp3.0R|be@1.0R|flat15:55|vol_regime_low,3.3877,0.5807,0.1733,0.0000,0,"anchored, top 1, t-stat",2025-04-04
+0,336,357,83,5min|sl3.0atr|tp3.0R|be@1.0R|flat15:55|vol_regime_low,3.3877,0.5807,0.1625,3.3718,18,"anchored, top 1, t-stat",2025-05-06
+0,357,378,83,5min|sl3.0atr|tp3.0R|be@1.0R|flat15:55|vol_regime_low,3.3100,0.5175,0.1624,-6.2187,21,"anchored, top 1, t-stat",2025-06-05
+0,378,399,83,5min|sl3.0atr|tp3.0R|be@1.0R|flat15:55|vol_regime_low,2.7829,0.3890,0.1369,3.0113,21,"anchored, top 1, t-stat",2025-07-08
+0,399,420,75,5min|sl3.0atr|tp3.0R|fixed|flat15:55|vol_regime_low,2.9325,0.4089,0.1578,-2.4161,10,"anchored, top 1, t-stat",2025-08-06
+0,420,441,218,10min|sl3.0atr|tp3.0R|fixed|flat15:55|beyond_on_extreme,2.7756,0.3957,0.1291,-2.1976,7,"anchored, top 1, t-stat",2025-09-05
+0,441,462,75,5min|sl3.0atr|tp3.0R|fixed|flat15:55|vol_regime_low,2.8997,0.3830,0.1485,6.9664,5,"anchored, top 1, t-stat",2025-10-06
+0,462,483,75,5min|sl3.0atr|tp3.0R|fixed|flat15:55|vol_regime_low,3.1345,0.4117,0.1569,0.0000,0,"anchored, top 1, t-stat",2025-11-04
+0,483,489,75,5min|sl3.0atr|tp3.0R|fixed|flat15:55|vol_regime_low,3.1345,0.4117,0.1500,0.0000,0,"anchored, top 1, t-stat",2025-12-04
+0,252,273,138,5min|sl3.0atr|no_tp|step1.0R|flat15:55|beyond_on_extreme,2.2740,0.6262,0.1839,-1.5916,8,"train 252d, top 1, mean R",2025-01-02
+21,273,294,102,5min|sl3.0atr|tp4.0R|fixed|flat15:55|short_only+beyond_on_extreme,1.7114,0.6290,0.0924,-2.0082,2,"train 252d, top 1, mean R",2025-02-04
+42,294,315,103,5min|sl3.0atr|tp4.0R|fixed|flat15:55|short_only+vol_regime_low,2.1198,0.6683,0.1273,0.0000,0,"train 252d, top 1, mean R",2025-03-06
+63,315,336,110,5min|sl3.0atr|tp4.0R|be@1.0R|flat15:55|short_only+beyond_on_extreme,1.9775,0.7004,0.1028,-1.0037,1,"train 252d, top 1, mean R",2025-04-04
+84,336,357,102,5min|sl3.0atr|tp4.0R|fixed|flat15:55|short_only+beyond_on_extreme,1.8719,0.7203,0.1029,-1.0068,1,"train 252d, top 1, mean R",2025-05-06
+105,357,378,102,5min|sl3.0atr|tp4.0R|fixed|flat15:55|short_only+beyond_on_extreme,1.8721,0.7203,0.1029,0.0000,0,"train 252d, top 1, mean R",2025-06-05
+126,378,399,102,5min|sl3.0atr|tp4.0R|fixed|flat15:55|short_only+beyond_on_extreme,2.0514,0.8221,0.1109,4.0959,3,"train 252d, top 1, mean R",2025-07-08
+147,399,420,102,5min|sl3.0atr|tp4.0R|fixed|flat15:55|short_only+beyond_on_extreme,1.8029,0.6873,0.0955,-1.0253,3,"train 252d, top 1, mean R",2025-08-06
+168,420,441,222,10min|sl3.0atr|tp3.0R|fixed|flat15:55|short_only+beyond_on_extreme,2.4948,0.6983,0.1081,-3.0213,3,"train 252d, top 1, mean R",2025-09-05
+189,441,462,138,5min|sl3.0atr|no_tp|step1.0R|flat15:55|beyond_on_extreme,2.3745,0.6207,0.1946,4.6482,5,"train 252d, top 1, mean R",2025-10-06
+210,462,483,222,10min|sl3.0atr|tp3.0R|fixed|flat15:55|short_only+beyond_on_extreme,2.2961,0.6645,0.0923,-2.0083,2,"train 252d, top 1, mean R",2025-11-04
+231,483,489,173,10min|sl_box|tp4.0R|fixed|flat15:55|short_only+box_rel_small,2.1588,0.5814,0.1338,0.2175,3,"train 252d, top 1, mean R",2025-12-04
+126,252,273,"106,82,114,8,112,90,136,16,234,98",5min|sl3.0atr|tp4.0R|be@1.0R|flat15:55|beyond_on_extreme,3.4569,1.1629,0.3879,-2.7653,132,"train 126d, top 10, t-stat",2025-01-02
+147,273,294,"106,82,114,90,115,91,83,234,107,138",5min|sl3.0atr|tp4.0R|be@1.0R|flat15:55|beyond_on_extreme,3.0121,0.9003,0.2902,1.9291,62,"train 126d, top 10, t-stat",2025-02-04
+168,294,315,"80,112,83,88,104,75,107,115,91,136",5min|sl3.0atr|tp3.0R|be@1.0R|flat15:55|no_filter,3.3333,0.4655,0.4141,-0.6329,105,"train 126d, top 10, t-stat",2025-03-06
+189,315,336,"83,75,115,107,72,106,82,96,99,91",5min|sl3.0atr|tp3.0R|be@1.0R|flat15:55|vol_regime_low,3.0088,0.6416,0.3414,1.4670,52,"train 126d, top 10, t-stat",2025-04-04
+210,336,357,"83,107,106,75,218,99,11,19,114,82",5min|sl3.0atr|tp3.0R|be@1.0R|flat15:55|vol_regime_low,3.1109,0.8625,0.2756,-0.1477,125,"train 126d, top 10, t-stat",2025-05-06
+231,357,378,"48,24,266,194,58,170,32,50,83,120",5min|sl_box|no_tp|fixed|flat15:55|no_filter,2.0872,0.4338,0.2668,-4.4456,130,"train 126d, top 10, t-stat",2025-06-05
+252,378,399,"50,48,58,24,120,26,52,72,34,227",5min|sl_box|no_tp|fixed|flat15:55|beyond_on_extreme,1.2117,0.4587,0.1369,2.9555,141,"train 126d, top 10, t-stat",2025-07-08
+273,399,420,"220,216,266,244,280,242,268,224,274,218",10min|sl3.0atr|tp3.0R|fixed|flat15:55|short_only,1.8035,0.4104,0.1805,3.9177,108,"train 126d, top 10, t-stat",2025-08-06
+294,420,441,"246,270,222,150,266,174,242,198,218,166",10min|sl3.0atr|tp4.0R|fixed|flat15:55|short_only+beyond_on_extreme,2.5556,1.2196,0.1594,-2.2366,42,"train 126d, top 10, t-stat",2025-09-05
+315,441,462,"266,173,274,242,77,282,169,250,149,50",10min|sl3.0atr|no_tp|fixed|flat15:55|beyond_on_extreme,1.6109,0.5708,0.1332,2.1894,65,"train 126d, top 10, t-stat",2025-10-06
+336,462,483,"77,149,5,221,173,29,245,101,241,253",5min|sl3.0atr|tp3.0R|fixed|flat15:55|short_only+box_rel_small,1.7913,0.6433,0.1438,0.9986,50,"train 126d, top 10, t-stat",2025-11-04
+357,483,489,"5,77,29,149,173,148,221,248,172,28",5min|sl_box|tp3.0R|fixed|flat15:55|short_only+box_rel_small,2.1739,0.7334,0.1976,-0.8613,36,"train 126d, top 10, t-stat",2025-12-04

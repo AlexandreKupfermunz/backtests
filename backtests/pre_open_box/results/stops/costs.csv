@@ -1,0 +1,49 @@
+session,version,slippage ticks,commission,mean R,total R
+New York shorts,today,1,NQ $4.5,0.2957,96.9817
+New York shorts,today,1,MNQ $1.5,0.2871,94.1592
+New York shorts,today,2,NQ $4.5,0.2927,96.0004
+New York shorts,today,2,MNQ $1.5,0.2841,93.1780
+New York shorts,today,4,NQ $4.5,0.2867,94.0380
+New York shorts,today,4,MNQ $1.5,0.2781,91.2156
+New York shorts,"step 1R, same target",1,NQ $4.5,0.1940,63.6245
+New York shorts,"step 1R, same target",1,MNQ $1.5,0.1854,60.8020
+New York shorts,"step 1R, same target",2,NQ $4.5,0.1905,62.4875
+New York shorts,"step 1R, same target",2,MNQ $1.5,0.1819,59.6651
+New York shorts,"step 1R, same target",4,NQ $4.5,0.1836,60.2136
+New York shorts,"step 1R, same target",4,MNQ $1.5,0.1750,57.3911
+New York shorts,"step 1R, no target",1,NQ $4.5,0.1853,60.7747
+New York shorts,"step 1R, no target",1,MNQ $1.5,0.1767,57.9522
+New York shorts,"step 1R, no target",2,NQ $4.5,0.1812,59.4307
+New York shorts,"step 1R, no target",2,MNQ $1.5,0.1726,56.6082
+New York shorts,"step 1R, no target",4,NQ $4.5,0.1730,56.7426
+New York shorts,"step 1R, no target",4,MNQ $1.5,0.1644,53.9202
+New York shorts,best on discovery,1,NQ $4.5,0.3058,100.3104
+New York shorts,best on discovery,1,MNQ $1.5,0.2972,97.4880
+New York shorts,best on discovery,2,NQ $4.5,0.3024,99.1986
+New York shorts,best on discovery,2,MNQ $1.5,0.2938,96.3762
+New York shorts,best on discovery,4,NQ $4.5,0.2957,96.9750
+New York shorts,best on discovery,4,MNQ $1.5,0.2871,94.1526
+China both sides,today,1,NQ $4.5,0.1912,120.9984
+China both sides,today,1,MNQ $1.5,0.1708,108.1336
+China both sides,today,2,NQ $4.5,0.1819,115.1723
+China both sides,today,2,MNQ $1.5,0.1616,102.3074
+China both sides,today,4,NQ $4.5,0.1635,103.5199
+China both sides,today,4,MNQ $1.5,0.1432,90.6551
+China both sides,"step 1R, same target",1,NQ $4.5,0.1463,92.6297
+China both sides,"step 1R, same target",1,MNQ $1.5,0.1260,79.7648
+China both sides,"step 1R, same target",2,NQ $4.5,0.1369,86.6854
+China both sides,"step 1R, same target",2,MNQ $1.5,0.1166,73.8206
+China both sides,"step 1R, same target",4,NQ $4.5,0.1182,74.7970
+China both sides,"step 1R, same target",4,MNQ $1.5,0.0978,61.9321
+China both sides,"step 1R, no target",1,NQ $4.5,0.1353,85.6214
+China both sides,"step 1R, no target",1,MNQ $1.5,0.1149,72.7566
+China both sides,"step 1R, no target",2,NQ $4.5,0.1256,79.4953
+China both sides,"step 1R, no target",2,MNQ $1.5,0.1053,66.6304
+China both sides,"step 1R, no target",4,NQ $4.5,0.1062,67.2430
+China both sides,"step 1R, no target",4,MNQ $1.5,0.0859,54.3782
+China both sides,best on discovery,1,NQ $4.5,0.2050,129.7819
+China both sides,best on discovery,1,MNQ $1.5,0.1847,116.9170
+China both sides,best on discovery,2,NQ $4.5,0.1953,123.6557
+China both sides,best on discovery,2,MNQ $1.5,0.1750,110.7909
+China both sides,best on discovery,4,NQ $4.5,0.1760,111.4035
+China both sides,best on discovery,4,MNQ $1.5,0.1557,98.5386

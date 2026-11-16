@@ -1,0 +1,13 @@
+version,period,total R,t (daily),Sharpe,max drawdown R,months positive,worst month R
+today,discovery,118.1477,3.5143,2.4850,-23.7508,0.7917,-6.6247
+today,validation,39.3332,2.2497,2.8502,-12.1417,0.5833,-5.5102
+today,all,157.4809,4.1587,2.5678,-23.7508,0.7143,-6.6247
+"step 1R, same target",discovery,69.6336,2.5262,1.7863,-22.1537,0.6250,-9.5859
+"step 1R, same target",validation,40.3057,2.4096,3.0528,-10.6766,0.6667,-5.9816
+"step 1R, same target",all,109.9393,3.4098,2.1053,-22.1537,0.6286,-9.5859
+"step 1R, no target",discovery,65.4945,2.3192,1.6400,-23.1567,0.6250,-9.5859
+"step 1R, no target",validation,38.0909,2.2300,2.8252,-11.7240,0.6667,-7.0291
+"step 1R, no target",all,103.5854,3.1390,1.9382,-23.1567,0.6286,-9.5859
+best on discovery,discovery,129.8765,3.5934,2.5410,-25.2355,0.8750,-7.1721
+best on discovery,validation,35.3248,1.9374,2.4545,-15.4422,0.5833,-8.0358
+best on discovery,all,165.2013,4.0836,2.5214,-25.2355,0.7714,-8.0358

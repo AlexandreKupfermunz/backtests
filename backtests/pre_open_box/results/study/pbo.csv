@@ -1,0 +1,4 @@
+family,configs,splits,pbo,median_oos_rank_of_best,median_is_t_of_best,median_oos_t_of_best,median_oos_t_of_all
+"exits x candle sizes x entries, shorts only",7224,252,0.3492,0.6385,2.7298,0.3087,-0.0327
+"exits x candle sizes x entries, both sides",7224,252,0.2659,0.7339,3.1008,0.7138,0.0246
+filters (short_only + any 1 filter) x exits x candle sizes x entries,382872,252,0.5159,0.4955,3.5316,0.0911,0.1266

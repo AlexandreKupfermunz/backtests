@@ -1,0 +1,14 @@
+horizon,what,"corr (signal, next return)",t (approx),days
+09:30 -> 10:00,NQ return,-0.0163,-0.3067,356
+09:30 -> 10:00,ES return,0.0037,0.0692,356
+09:30 -> 10:00,NQ - beta x ES,-0.0399,-0.7508,356
+09:30 -> 10:30,NQ return,-0.0417,-0.7860,356
+09:30 -> 10:30,ES return,-0.0184,-0.3471,356
+09:30 -> 10:30,NQ - beta x ES,-0.0570,-1.0749,356
+09:30 -> 15:55,NQ return,0.0725,1.3679,356
+09:30 -> 15:55,ES return,0.0877,1.6563,356
+09:30 -> 15:55,NQ - beta x ES,-0.0467,-0.8796,356
+09:35 -> 10:05,ES return after the first 5 min of NQ,0.1222,2.3174,356
+09:35 -> 15:55,ES return after the first 5 min of NQ,0.0566,1.0675,356
+09:35 -> 10:05,NQ return after the first 5 min of ES,0.0506,0.9541,356
+09:35 -> 15:55,NQ return after the first 5 min of ES,0.0352,0.6626,356

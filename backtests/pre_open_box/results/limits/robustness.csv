@@ -1,0 +1,5 @@
+session,side,limit configs,better than market (same target) on D %,better on V %,better on both %,rank corr D->V,median fill % (all)
+New York,shorts,360,27.222,0.556,0.556,0.304,81.098
+New York,longs,360,30.556,4.167,0.556,0.168,79.683
+China,shorts,360,42.222,21.944,7.500,-0.176,81.618
+China,longs,360,1.389,17.500,0.000,-0.304,76.593

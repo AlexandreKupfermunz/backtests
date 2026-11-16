@@ -1,0 +1,63 @@
+{
+ "written_at": "2026-11-19T14:25:00",
+ "rule": "Ecrit AVANT tout resultat de strategie NQ/ES. Ne rien changer apres. Toute nouvelle idee = amendement date, ecrit avant de la tester.",
+ "question": "Un mouvement fort ou une cassure sur un marche (NQ ou ES) autour de l'ouverture de New York donne-t-il un avantage pour trader l'autre marche ?",
+ "data": {
+  "NQ": "NQ_4R_1000D.zip (contrat continu ajuste, verifie dans results/nq_fresh)",
+  "ES": "data_cache/multi/ES_ny.parquet (ES_1R puis ES_4R, verifie dans results/multi/test0_*)",
+  "days": "jours NY gardes sur les DEUX marches (build_session_days, jours feries NYSE exclus)"
+ },
+ "calendar": {
+  "discovery": ["2024-02-26", "2025-08-25"],
+  "validation": ["2025-08-26", "2026-06-23"],
+  "holdout": ["2026-06-24", "fin des donnees"],
+  "holdout_rule": "ferme. Ouvert une seule fois, a la fin, seulement pour les reglages CONFIRMES en validation.",
+  "why": "memes dates que la chaine multi (pre_open/multi/design.py), dont le hold-out n'a jamais ete ouvert pour l'ES"
+ },
+ "session": "New York: box 09:00-09:30 NY, signaux jusqu'a 15:00, flat 15:55 (option 12:00), demi-seances 13:00 / 13:10",
+ "costs": "micros: 1 tick de slippage par ordre au marche (entree, stop, sortie au temps), pas sur l'objectif. Commission 1,50 $ aller-retour par MNQ / MES. Pas de trade si risque < 4 x (commission + 2 slippages), comme la grille multi.",
+ "variants": {
+  "notation": "X = marche trade, Y = l'autre marche. Chaque variante existe en 'suivre' et en 'fader' (sens oppose).",
+  "V0_base": "cassure de X seule (premiere bougie qui cloture hors de la box). Reference.",
+  "V1_confirme": "cassure de X, gardee si Y a casse du meme cote avant ou dans la meme bougie",
+  "V2_non_confirme": "cassure de X, gardee si Y n'a PAS casse du meme cote a ce moment",
+  "V3_leader": "Y casse en premier alors que X est encore dans sa box: entree sur X a la cloture de la bougie de Y, dans le sens de Y",
+  "V4_force_relative_0930": "a 09:30: rel = z(X) - z(Y), z = rendement 09:00-09:30 / moyenne des |rendements| 09:00-09:30 des 20 jours precedents. Si |rel| > k (k = 0,5 ou 1,0): entree sur X a 09:30 dans le sens de rel (suivre = momentum, fader = retour). Bougie 5 min seulement (pour l'ATR et le stop bougie).",
+  "V5_cassure_avec_la_force": "cassure de X gardee si son sens va avec rel (X plus fort que Y pour un long, plus faible pour un short)",
+  "V6_cassure_contre_la_force": "cassure de X gardee si son sens va contre rel",
+  "V7_depart_fort_de_Y": "z = rendement de Y sur la premiere bougie (09:30 -> 09:30 + bougie) / moyenne des 20 jours precedents. Si |z| > k (k = 1,0 ou 1,5): entree sur X a la fin de cette bougie dans le sens de Y"
+ },
+ "grid": {
+  "markets_traded": ["NQ", "ES"],
+  "sides": ["long", "short"],
+  "candles_min": [1, 2, 5],
+  "stops": {"box": "autre cote de la box de X", "box_mid": "milieu de la box de X", "candle": "extreme de X sur la derniere bougie avant l'entree", "atr1": "ATR(14) de X x 1", "atr2": "ATR(14) de X x 2"},
+  "targets_R": [1, 1.5, 2, 3, 5, "aucun"],
+  "flats": ["15:55", "12:00"],
+  "cells": "cellule = variante (avec suivre/fader et k) x marche trade x cote = 80 cellules",
+  "configs": "environ 12 500 reglages"
+ },
+ "statistics": {
+  "evaluable": "au moins 100 trades en decouverte",
+  "null_test": "2000 tirages: une piece par jour retourne le sens de TOUS les reglages ce jour-la. Pour chaque cellule: p = part des tirages ou le meilleur t de la cellule depasse le meilleur t reel. Benjamini-Hochberg sur les 80 cellules, q = 0,05. Test global: meilleur t et nombre de reglages t > 2, contre le hasard.",
+  "selection": "dans chaque cellule, le reglage au meilleur t lisse (moyenne des voisins bougie x objectif, meme stop et meme flat), choisi sur la decouverte seulement",
+  "stability": "R moyen > 0 dans au moins 3 des 4 blocs consecutifs de la decouverte"
+ },
+ "validation_rules": {
+  "who": "(a) les cellules qui passent Benjamini-Hochberg et la stabilite; (b) a titre d'INFO seulement, les 3 meilleures cellules de la decouverte",
+  "CONFIRME": "R moyen > 0, t > 2, et bat la reference (filtres V1 V2 V5 V6: mieux que V0 meme reglage; entrees V3 V4 V7: mieux que la derive = etre du meme cote a la meme heure)",
+  "A_SURVEILLER": "R moyen > 0, 1 < t <= 2, bat la reference",
+  "REJETE": "sinon"
+ },
+ "descriptive_stats": "sur la decouverte seulement: correlation des rendements NQ/ES (1 s, 5 s, 1 min), lead-lag (decalages), qui casse la box en premier, force relative a 09:30 et rendements suivants",
+ "forbidden": "regarder la validation avant d'avoir gele la selection; regarder le hold-out; ajouter une variante sans amendement date",
+ "amendments": [
+  {"written_at": "2026-11-19T14:40:00",
+   "change": "evaluable = au moins 50 trades en decouverte (au lieu de 100)",
+   "why": "comptage des signaux seulement (aucun R regarde): 376 jours de decouverte communs; avec 100 trades, V2, V3, V4, V6 et V7 ne seraient presque jamais evaluables (24 a 89 trades par cote). Le test du hasard utilise le meme seuil, donc le bruit des petites cellules est compte."},
+  {"written_at": "2026-11-19T14:55:00",
+   "context": "APRES la decouverte, AVANT toute lecture de la validation. Resultat de la decouverte: aucune cellule ne passe Benjamini-Hochberg (meilleur p ajuste 0,08), donc aucune cellule officielle.",
+   "change": "en plus des 3 meilleures cellules (t lisse), la validation regarde A TITRE D'INFO les 3 cellules au plus petit p du hasard (p < 0,01): ES V7_depart_fort_Y k=1,0 suivre short, ES V7 k=1,5 suivre short, ES V7 k=1,0 suivre long, chacune avec son reglage gele sur la decouverte (discovery_cells.csv).",
+   "why": "c'est la seule famille proche du seuil, et elle repond directement a la question (un depart fort du NQ aide-t-il a trader l'ES ?). Aucun verdict officiel possible: tout reste 'info'. Le hold-out reste ferme."}
+ ]
+}

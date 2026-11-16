@@ -1,0 +1,9 @@
+{
+  "research_start": "2025-03-17",
+  "research_end": "2025-12-11",
+  "research_days": 188,
+  "holdout_start": "2025-12-12",
+  "holdout_end": "2026-03-13",
+  "holdout_days": 62,
+  "min_trades": 40
+}

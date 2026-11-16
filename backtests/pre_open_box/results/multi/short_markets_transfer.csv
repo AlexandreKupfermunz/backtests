@@ -1,0 +1,13 @@
+market,rule,side,first day,days,trades,mean R,t,win rate,total R,max DD R,1st half mean R,2nd half mean R,drift mean R,median risk ticks,verdict
+CL,A. NY shorts 5 min 3R,short,2026-06-15,108,46,-0.1393,-0.7953,0.3478,-6.4100,-14.3476,-0.3631,0.3230,-0.1501,85.5000,ne se transfere pas
+CL,B. Chine 2 min 5R,long,2026-06-15,111,52,-0.2766,-1.8428,0.3077,-14.3836,-17.8711,-0.5133,-0.0210,-0.2356,55.5000,ne se transfere pas
+CL,B. Chine 2 min 5R,short,2026-06-15,111,56,-0.0020,-0.0145,0.4286,-0.1097,-7.3566,0.1358,-0.1214,-0.0009,54.5000,ne se transfere pas
+CL,B. Chine 2 min 5R,both,2026-06-15,111,108,-0.1342,-1.3284,0.3704,-14.4933,-21.8832,-0.1948,-0.0758,-0.2356,55.0000,ne se transfere pas
+6E,A. NY shorts 5 min 3R,short,2026-06-11,110,52,-0.1387,-0.7736,0.3654,-7.2139,-14.3241,-0.0381,-0.2319,-0.0844,24.0000,ne se transfere pas
+6E,B. Chine 2 min 5R,long,2026-06-11,112,52,-0.6859,-5.3195,0.2500,-35.6650,-36.1150,-0.5832,-0.7967,-0.4562,14.5000,ne se transfere pas
+6E,B. Chine 2 min 5R,short,2026-06-11,112,60,-0.3085,-1.7570,0.4167,-18.5120,-23.8632,-0.2820,-0.3334,-0.2590,15.0000,ne se transfere pas
+6E,B. Chine 2 min 5R,both,2026-06-11,112,112,-0.4837,-4.3015,0.3393,-54.1770,-56.8863,-0.4272,-0.5402,-0.4562,15.0000,ne se transfere pas
+RTY,A. NY shorts 5 min 3R,short,2026-09-13,47,30,0.2265,0.7609,0.4333,6.7953,-7.8103,0.0971,0.3958,0.2322,95.5000,ne se transfere pas
+RTY,B. Chine 2 min 5R,long,2026-09-13,47,25,-0.0812,-0.3251,0.4400,-2.0302,-7.4822,0.3410,-0.4129,-0.1525,45.0000,ne se transfere pas
+RTY,B. Chine 2 min 5R,short,2026-09-13,47,20,-0.2349,-0.7899,0.3000,-4.6983,-6.8654,-0.1694,-0.3150,-0.0577,41.0000,ne se transfere pas
+RTY,B. Chine 2 min 5R,both,2026-09-13,47,45,-0.1495,-0.7879,0.3778,-6.7286,-11.8399,0.0858,-0.3746,-0.1525,43.0000,ne se transfere pas

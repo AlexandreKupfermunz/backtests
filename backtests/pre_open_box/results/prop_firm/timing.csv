@@ -1,0 +1,6 @@
+,value
+eval pass 1st try,0.7071
+eval fail 1st try,0.2929
+eval median trading days when passed,40.0000
+eval median trading days when failed,35.0000
+funded median days to first payout,19.0000

@@ -1,0 +1,13 @@
+setup,family,structures,better than today on D %,better on V %,better on both %,median gain D,median gain V,rank corr D->V,median win % (all)
+New York shorts,1 contract,378,2.910,21.693,0.000,-0.114,-0.057,0.427,39.329
+New York shorts,2 contracts,228,3.947,5.702,0.000,-0.126,-0.122,0.756,41.159
+New York shorts,3 contracts,116,0.000,0.000,0.000,-0.117,-0.110,0.580,41.159
+New York shorts,all,722,2.770,13.158,0.000,-0.117,-0.086,0.588,41.159
+China both sides,1 contract,378,3.704,7.672,2.910,-0.049,-0.024,0.852,46.288
+China both sides,2 contracts,228,0.000,0.000,0.000,-0.062,-0.061,0.819,47.709
+China both sides,3 contracts,116,0.000,0.000,0.000,-0.059,-0.051,0.754,47.709
+China both sides,all,722,1.939,4.017,1.524,-0.056,-0.046,0.827,47.077
+China longs only,1 contract,378,0.000,29.894,0.000,-0.071,-0.007,0.313,50.416
+China longs only,2 contracts,228,0.000,0.000,0.000,-0.091,-0.057,0.496,51.801
+China longs only,3 contracts,116,0.000,0.000,0.000,-0.080,-0.060,0.677,51.801
+China longs only,all,722,0.000,15.651,0.000,-0.080,-0.037,0.448,50.970

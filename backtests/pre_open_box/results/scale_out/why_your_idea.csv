@@ -1,0 +1,16 @@
+setup,case,trades,R today,R your idea,difference R
+New York shorts,"today full loss (-1R), idea out at +1R",9,-9.17,8.83,18.00
+New York shorts,"today hit the target, idea out earlier at +1R",16,47.75,15.67,-32.08
+New York shorts,"today time exit, idea out earlier",15,16.19,14.77,-1.42
+New York shorts,same result,288,39.38,39.38,0.00
+New York shorts,other,0,0.00,0.00,0.00
+China both sides,"today full loss (-1R), idea out at +1R",4,-4.23,3.77,8.00
+China both sides,"today hit the target, idea out earlier at +1R",5,24.71,4.61,-20.10
+China both sides,"today time exit, idea out earlier",43,53.21,40.81,-12.40
+China both sides,same result,581,34.44,34.44,0.00
+China both sides,other,0,0.00,0.00,0.00
+China longs only,"today full loss (-1R), idea out at +1R",1,-1.02,0.98,2.00
+China longs only,"today hit the target, idea out earlier at +1R",4,19.77,3.69,-16.08
+China longs only,"today time exit, idea out earlier",19,25.46,17.89,-7.57
+China longs only,same result,337,46.57,46.57,0.00
+China longs only,other,0,0.00,0.00,0.00

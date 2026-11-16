@@ -1,0 +1,25 @@
+session,version,period,trades,mean R,t,total R,win %,avg win R,avg loss R,profit factor,max DD R,worst losing streak,rule
+New York shorts,today,discovery,254,0.2832,2.5901,71.9254,38.1890,2.3430,-0.9894,1.4630,-20.7220,12,fixed stop | target 3R
+New York shorts,today,validation,74,0.3386,1.6475,25.0563,39.1892,2.3323,-0.9462,1.5885,-10.6385,8,fixed stop | target 3R
+New York shorts,today,all,328,0.2957,3.0676,96.9817,38.4146,2.3405,-0.9798,1.4900,-20.7220,12,fixed stop | target 3R
+New York shorts,"step 1R, same target",discovery,254,0.1427,1.6313,36.2444,30.7087,1.9576,-0.6616,1.3113,-18.2149,13,step every 1R | target 3R
+New York shorts,"step 1R, same target",validation,74,0.3700,1.9085,27.3800,35.1351,2.4153,-0.7379,1.7731,-9.9007,8,step every 1R | target 3R
+New York shorts,"step 1R, same target",all,328,0.1940,2.4051,63.6245,31.7073,2.0720,-0.6780,1.4190,-18.2149,13,step every 1R | target 3R
+New York shorts,"step 1R, no target",discovery,254,0.1412,1.5408,35.8592,30.7087,1.9526,-0.6616,1.3080,-19.2180,13,step every 1R | no target
+New York shorts,"step 1R, no target",validation,74,0.3367,1.6907,24.9155,35.1351,2.3205,-0.7379,1.7035,-10.9481,8,step every 1R | no target
+New York shorts,"step 1R, no target",all,328,0.1853,2.2071,60.7747,31.7073,2.0446,-0.6780,1.4002,-19.2180,13,step every 1R | no target
+New York shorts,best on discovery,discovery,254,0.3146,2.6437,79.9066,37.7953,2.4271,-0.9690,1.5219,-21.7946,13,trail 3R after +2R | target 4R
+New York shorts,best on discovery,validation,74,0.2757,1.3008,20.4038,37.8378,2.2330,-0.9157,1.4844,-12.9554,10,trail 3R after +2R | target 4R
+New York shorts,best on discovery,all,328,0.3058,2.9499,100.3104,37.8049,2.3833,-0.9569,1.5138,-21.7946,13,trail 3R after +2R | target 4R
+China both sides,today,discovery,495,0.1868,2.7245,92.4446,46.6667,1.4466,-0.9156,1.3825,-16.0716,7,fixed stop | target 5R
+China both sides,today,validation,138,0.2069,1.6405,28.5539,46.3768,1.4870,-0.9002,1.4287,-8.6163,8,fixed stop | target 5R
+China both sides,today,all,633,0.1912,3.1753,120.9984,46.6035,1.4553,-0.9122,1.3924,-16.0716,8,fixed stop | target 5R
+China both sides,"step 1R, same target",discovery,495,0.1349,2.2503,66.7782,40.2020,1.3848,-0.7054,1.3198,-15.9880,8,step every 1R | target 5R
+China both sides,"step 1R, same target",validation,138,0.1873,1.6205,25.8514,39.1304,1.5037,-0.6589,1.4671,-6.1662,7,step every 1R | target 5R
+China both sides,"step 1R, same target",all,633,0.1463,2.7512,92.6297,39.9684,1.4101,-0.6951,1.3507,-15.9880,8,step every 1R | target 5R
+China both sides,"step 1R, no target",discovery,495,0.1197,2.0702,59.2706,40.2020,1.3470,-0.7054,1.2839,-15.9880,8,step every 1R | no target
+China both sides,"step 1R, no target",validation,138,0.1909,1.6260,26.3508,39.1304,1.5129,-0.6589,1.4761,-6.1662,7,step every 1R | no target
+China both sides,"step 1R, no target",all,633,0.1353,2.6042,85.6214,39.9684,1.3824,-0.6951,1.3242,-15.9880,8,step every 1R | no target
+China both sides,best on discovery,discovery,495,0.2019,2.9979,99.9398,45.8586,1.3851,-0.8003,1.4660,-12.4178,7,trail 4 ATR after +0R | no target
+China both sides,best on discovery,validation,138,0.2162,1.7862,29.8420,44.9275,1.4133,-0.7603,1.5164,-5.6384,6,trail 4 ATR after +0R | no target
+China both sides,best on discovery,all,633,0.2050,3.4830,129.7819,45.6556,1.3912,-0.7915,1.4767,-12.4178,7,trail 4 ATR after +0R | no target

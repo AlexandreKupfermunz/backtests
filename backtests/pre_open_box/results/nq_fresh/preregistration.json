@@ -1,0 +1,49 @@
+{
+ "written_at": "2026-11-19T11:11:16",
+ "rule": "Ecrit AVANT de recevoir les nouvelles donnees NQ. Ne rien changer apres. Une seule execution par lot de donnees.",
+ "fresh_days": {
+  "definition": "jours de trading NQ qu'aucune etude precedente n'a vus (ou vus avec de mauvaises donnees)",
+  "A_before_2024": "toutes les dates avant 2024-01-02",
+  "B_gap_2026": "2026-04-13 -> 2026-07-31 (absent de tous les anciens fichiers)",
+  "C_front_month_aug_sep_2026": "2026-08-03 -> 2026-09-11, MAIS seulement si le fichier est sur le contrat principal (l'ancien NQ_4R_test etait sur decembre). Semi-neuf: rapporte a part.",
+  "D_after": "apres 2026-11-16",
+  "seen_days": "2024-01-02 -> 2026-04-10 et 2026-09-14 -> 2026-11-16: deja vus, servent seulement de controle du code (les signaux doivent etre identiques a l'ancienne chaine)."
+ },
+ "data_checks_before_any_result": [
+  "fuseau horaire (reouverture CME 18:00 NY, multi/m01_timezones.py)",
+  "contrat principal: volume de la seance NY proche de ~400 000 contrats (pas un contrat differe)",
+  "rolls: pas de saut de prix dans une fenetre de session (sinon jour retire)",
+  "jours feries NYSE, demi-seances, trous > 60 min"
+ ],
+ "frozen_rules": {
+  "NY_shorts": "box 09:00-09:30 NY; bougies 5 min ancrees a 09:30; premiere bougie qui cloture hors de la box; shorts seulement; entree au marche a l'ouverture de la barre suivante; stop = haut de la box; objectif 3R depuis le prix de remplissage; signaux jusqu'a 15:00, flat 15:55 (demi-seances 13:00 / 13:10); pas de trade les jours feries NYSE",
+  "China_longs": "box 09:00-09:30 Pekin; bougies 2 min ancrees a 09:30 Pekin; premiere cloture hors de la box; longs seulement; stop = bas de la box; objectif 5R; signaux jusqu'a 14:00 Pekin, flat 14:55 Pekin",
+  "China_both_sides": "meme regle Chine, les deux cotes (information, c'est la regle validee a l'origine)",
+  "NY_longs_control": "meme regle NY, longs (controle: on s'attend a ~0)"
+ },
+ "costs": {
+  "main": "MNQ: 1 tick (0,25 pt) de slippage par ordre au marche, commission 1,50 $ aller-retour par MNQ",
+  "info": "anciens couts NQ (4,50 $ par NQ, 1 tick) pour comparer aux anciens chiffres"
+ },
+ "reference_edge_from_old_study": {
+  "NY_shorts_mean_R": 0.3,
+  "NY_shorts_sd_R": 1.77,
+  "China_longs_mean_R": 0.27,
+  "China_longs_sd_R": 1.52
+ },
+ "verdict_rules": {
+  "per_rule_and_per_block": "calcule sur A, B, C, D separement et sur A+B+D ensemble (C a part)",
+  "big_sample (>= 200 trades)": {
+   "CONFIRME": "R moyen > 0 et t >= 2 et bat 'toujours du meme cote a la meme heure' (derive)",
+   "A_SURVEILLER": "R moyen > 0 et 1 <= t < 2",
+   "REJETE": "sinon"
+  },
+  "small_sample (< 200 trades)": {
+   "rule": "pas de verdict 'confirme'. On regarde seulement si le resultat est compatible avec l'edge du backtest.",
+   "INCOMPATIBLE_AVEC_LE_BACKTEST": "R moyen < edge de reference - 2 x ecart-type / racine(n)",
+   "COMPATIBLE": "sinon"
+  },
+  "extra_info": "R moyen par annee, part des annees positives, max drawdown, derive, fade, NY longs (controle)"
+ },
+ "forbidden_after_seeing_results": "changer la bougie, l'objectif, le stop, les horaires, ajouter un filtre ou retirer des annees. Toute nouvelle idee = nouvelle pre-inscription + donnees neuves."
+}

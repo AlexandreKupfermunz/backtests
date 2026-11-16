@@ -1,0 +1,4 @@
+session,days,first day,last day,median box (pts),share configs > 0 (both),share configs > 0 (longs),share configs > 0 (shorts),best D t,luck best t (median),p best,configs D t>2,luck configs t>2 (median),p count,PBO,D->V rank corr,share > 0 in D and V,qualified configs
+China open (Shanghai / Hong Kong 09:30),643,2024-01-02,2026-11-13,26.2500,0.9044,0.9118,0.7386,3.2697,2.3769,0.0579,596,36.0000,0.0798,0.0794,-0.0855,0.6170,198
+London open (08:00),638,2024-01-02,2026-11-13,25.6250,0.0061,0.0331,0.0882,1.5011,1.7142,0.6886,0,0.0000,1.0000,0.3135,0.0694,0.0132,0
+New York open (09:30),643,2024-01-02,2026-11-13,42.5000,0.9873,0.8456,0.9975,3.0362,2.3555,0.1178,1028,13.0000,0.0240,0.6548,0.2920,0.7785,98

@@ -1,0 +1,4 @@
+scenario,median 12-month R,bad year (5%),good year (95%),chance of a losing year,median max drawdown R,bad max drawdown (5%) R,trades per year
+historical edge,33.0124,0.2172,66.1756,0.0494,-11.1795,-22.1903,113.0000
+half the edge,16.7074,-16.3784,48.4723,0.2069,-15.2015,-31.3381,113.0000
+no edge,0.1827,-33.8490,32.2523,0.4967,-20.8036,-43.5885,113.0000

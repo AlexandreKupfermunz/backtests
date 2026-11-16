@@ -1,0 +1,7 @@
+group,configs,median D t,median V t,share V t > 0
+all configs,6898920,0.0734,-0.1721,0.4363
+discovery top 10,10,4.3126,0.4363,0.6000
+discovery top 100,100,4.0699,0.6779,0.8000
+"discovery top 1,000",1000,3.7473,0.4916,0.7020
+"discovery top 10,000",10000,3.2224,0.4540,0.6819
+"discovery top 100,000",100000,2.5769,0.5281,0.6960

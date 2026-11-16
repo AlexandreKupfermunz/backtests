@@ -1,0 +1,4 @@
+setting,start days,finished,pass,fail,median days
+NY $250 + China $125 (bot default),601,601,0.7121,0.2879,35.0000
+NY $200 + China $100,601,593,0.7336,0.2664,45.0000
+NY $150 + China $75,601,545,0.7211,0.2789,58.0000

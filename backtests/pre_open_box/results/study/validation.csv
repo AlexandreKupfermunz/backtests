@@ -1,0 +1,36 @@
+candidate,D trades,D mean R,D t,D total R,D t daily,V trades,V mean R,V t,V total R,V t daily,V max DD
+data-driven: 3m_retest30 | gap & box_dir | sl15pts|tp1.0R|trail1.0R@0.0R|flat15:55,125,0.3245,4.5350,40.5583,4.2914,31,-0.1870,-0.9362,-5.7983,-0.9377,-9.4200
+data-driven: 2m_market | strong_body & vol_regime_low | sl_box|tp3.0R|trail1.0R@0.0R|flat15:55,139,0.4763,4.3552,66.1991,4.1664,57,0.1552,1.1133,8.8490,1.1118,-5.6530
+data-driven: 3m_market | ext_large & gap_large | sl40pts|tp3.0R|trail1.0R@2.0R|flat12:00,123,0.6581,4.3247,80.9519,4.1086,57,0.2424,1.1047,13.8169,1.1034,-7.8750
+data-driven: 2m_market | vol_regime_low & breakout_by_0945 | sl_box|tp3.0R|trail1.0R@0.0R|flat15:55,167,0.4233,4.3004,70.6829,4.1591,69,0.0560,0.4349,3.8641,0.4364,-8.4225
+data-driven: 3m_retest30 | overnight_dir & box_dir | sl15pts|tp1.0R|trail1.0R@0.0R|flat15:55,132,0.3039,4.2902,40.1200,4.0971,36,-0.1067,-0.5888,-3.8400,-0.5929,-9.5450
+data-driven: 2m_market | vwap_rth & vol_regime_low | sl_box|tp3.0R|trail1.0R@0.0R|flat15:55,172,0.4116,4.2844,70.8021,4.1505,71,0.0556,0.4377,3.9479,0.4390,-7.9644
+data-driven: 3m_market | strong_body & vol_regime_low | sl3.0atr|tp3.0R|trail1.0R@2.0R|flat15:55,128,0.6291,4.2292,80.5194,4.0368,51,0.2363,1.1035,12.0495,1.1019,-5.0864
+data-driven: 3m_retest30 | close_vs_prev_close & box_dir | sl15pts|tp1.0R|trail1.0R@0.0R|flat15:55,145,0.2834,4.2233,41.0917,4.0604,35,-0.1026,-0.5508,-3.5917,-0.5551,-9.4200
+data-driven: 15m_market | box_small & breakout_by_0945 | sl40pts|tp3.0R|fixed|flat12:00,166,0.5867,4.2198,97.3850,4.0852,56,0.0861,0.3755,4.8225,0.3774,-9.3581
+data-driven: 3m_market | vol_regime_low & breakout_by_0945 | sl_box|tp1.5R|trail1.0R@0.0R|flat15:55,164,0.3296,4.2140,54.0469,4.0776,70,0.0198,0.1709,1.3876,0.1716,-5.5786
+data-driven: 3m_market | delta_signal_candle & vol_regime_low | sl40pts|tp4.0R|step1.0R|flat15:55,159,0.5858,4.1568,93.1494,4.0199,61,0.0233,0.1189,1.4194,0.1195,-11.1606
+data-driven: 15m_market | prev_day_against & strong_body | sl1.5atr|tp1.0R|step0.5R|flat15:55,144,0.2649,4.1498,38.1462,3.9938,52,-0.1300,-1.1486,-6.7604,-1.1462,-9.6307
+data-driven: 15m_market | strong_body & vol_regime_low | sl3.0atr|tp2.0R|be@1.0R|flat15:55,124,0.4707,4.1123,58.3650,3.9281,53,0.3227,1.8045,17.1051,1.7796,-6.3614
+data-driven: 15m_market | box_rel_small & breakout_by_0945 | sl1.5atr|tp2.0R|fixed|flat15:55,148,0.5086,4.0999,75.2783,3.9550,58,0.1584,0.8023,9.1892,0.8038,-9.4569
+data-driven: 15m_market | delta_box & overnight_against | sl3.0atr|tp1.0R|fixed|flat15:55,111,0.3573,4.0724,39.6588,3.8675,39,0.1313,0.8292,5.1195,0.8317,-4.0159
+data-driven: 10m_retest30 | ema20_50_5m & box_dir | sl15pts|tp1.0R|step0.5R|flat15:55,111,0.2919,4.0674,32.4017,3.8633,32,0.0668,0.4367,2.1367,0.4411,-3.3967
+data-driven: 15m_market | box_small & box_rel_small | sl40pts|tp3.0R|fixed|flat12:00,187,0.5171,4.0643,96.6919,3.9638,62,0.2097,0.9353,13.0012,0.9358,-5.8375
+data-driven: 2m_market | delta_since_open & vol_regime_low | sl_box|tp3.0R|trail1.0R@0.0R|flat15:55,157,0.4053,4.0487,63.6278,3.9201,60,0.1525,1.1150,9.1516,1.1136,-5.7851
+data-driven: 2m_market | vol_regime_low & breakout_by_1030 | sl_box|tp3.0R|trail1.0R@0.0R|flat15:55,181,0.3751,4.0345,67.8937,3.9311,75,0.0689,0.5623,5.1670,0.5636,-7.8094
+data-driven: 2m_market | vol_regime_low & volume_surge | sl_box|tp3.0R|trail1.0R@0.0R|flat15:55,181,0.3751,4.0345,67.8937,3.9311,75,0.0689,0.5623,5.1670,0.5636,-7.8094
+"BASE shorts only (5m, box, 3R)",254,0.2832,2.5901,71.9254,2.5762,74,0.3386,1.6475,25.0563,1.6376,-10.6385
+"base both sides (5m, box, 3R)",489,0.1689,2.2503,82.5874,2.2503,154,0.1641,1.2616,25.2745,1.2616,-13.9161
+"retest 30 min, shorts only",182,0.0508,0.3953,9.2382,0.3959,53,0.0218,0.0914,1.1562,0.0919,-12.4231
+"ensemble 6 candle sizes, shorts only",331,0.1714,2.3256,56.7417,2.3206,100,0.1505,1.2079,15.0530,1.2069,-11.2851
+"ensemble 6 candle sizes, both sides",489,0.1462,2.2307,71.4977,2.2307,154,0.1242,1.1377,19.1267,1.1377,-12.6117
+base shorts + NEW preopen_trend,133,0.1794,1.2203,23.8624,1.2187,36,0.2989,1.0065,10.7610,1.0063,-9.1702
+base shorts + NEW box_vs_on_mid,99,0.3025,1.6869,29.9443,1.6745,26,0.2361,0.6689,6.1395,0.6750,-7.2762
+base shorts + NEW daily_trend_sma20,71,0.3356,1.5682,23.8259,1.5546,44,0.2854,1.0393,12.5579,1.0386,-8.5865
+base shorts + NEW prev_close_strength,73,0.3376,1.5991,24.6445,1.5848,27,0.4777,1.3245,12.8983,1.3094,-4.5389
+base shorts + NEW news_0830,56,0.6343,2.5249,35.5227,2.4238,15,0.0012,0.0029,0.0183,0.0029,-4.0218
+base shorts + NEW no_news_0830,194,0.1878,1.5457,36.4305,1.5423,59,0.4244,1.8129,25.0379,1.7915,-11.6763
+base shorts + NEW gap_large,104,0.3224,1.8627,33.5327,1.8455,43,0.0861,0.3490,3.7033,0.3516,-10.9086
+base shorts + NEW gap_small,119,0.3324,2.0570,39.5599,2.0361,31,0.6888,1.9878,21.3530,1.9159,-4.2482
+base shorts + NEW on_range_small,109,0.2490,1.5181,27.1377,1.5111,33,0.2572,0.8289,8.4867,0.8320,-9.9579
+base shorts + NEW on_range_large,114,0.4031,2.3792,45.9549,2.3427,41,0.4041,1.4573,16.5696,1.4428,-5.8159

@@ -1,0 +1,11 @@
+session,case,trades,R today,R with step 1R,difference R
+New York shorts,"today: full stop (-1R), step: out at breakeven or better",46,-46.46,6.55,53.00
+New York shorts,"today: target, step: stopped out earlier",30,89.86,12.70,-77.16
+New York shorts,"today: time exit, step: stopped out earlier",29,22.87,13.67,-9.20
+New York shorts,same exit in both,223,30.71,30.71,0.00
+New York shorts,other,0,0.00,0.00,0.00
+China both sides,"today: full stop (-1R), step: out at breakeven or better",41,-42.01,2.97,44.98
+China both sides,"today: target, step: stopped out earlier",6,29.89,3.78,-26.12
+China both sides,"today: time exit, step: stopped out earlier",103,111.00,63.77,-47.23
+China both sides,same exit in both,483,22.11,22.11,0.00
+China both sides,other,0,0.00,0.00,0.00

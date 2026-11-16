@@ -1,0 +1,10 @@
+open,window months,windows,median trades per window,best over the whole history,windows whose best is that target or a neighbour % (real),"same, noise baseline %","today's target in the top 3, real %","today's target in the top 3, noise baseline %","regret of today's target, mean R/trade",fixed target with the lowest average regret
+New York shorts,2,30,21.000,3R,43.333,45.460,56.667,51.947,0.143,3R
+New York shorts,3,30,32.000,3R,43.333,49.347,73.333,55.467,0.088,3R
+New York shorts,4,30,42.000,3R,50.000,54.447,70.000,60.713,0.075,3R
+China both sides,2,29,42.000,8R,37.931,30.600,48.276,45.614,0.052,8R
+China both sides,3,29,63.000,8R,41.379,35.828,48.276,47.262,0.036,8R
+China both sides,4,29,84.000,8R,37.931,37.945,48.276,49.290,0.029,8R
+China longs only,2,12,27.500,5R,41.667,47.250,58.333,58.967,0.028,5R
+China longs only,3,27,36.000,5R,55.556,49.741,70.370,62.170,0.021,5R
+China longs only,4,27,50.000,5R,66.667,51.615,81.481,65.385,0.010,5R

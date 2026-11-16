@@ -1,0 +1,29 @@
+{
+ "New York shorts": {
+  "A today": "fixed | target 3R",
+  "B your idea (lock +1R at +2R)": "lock +1R at +2R | target 3R",
+  "C your idea as a ladder, no target": "ladder from +2R, 1R behind, every 1R | target none",
+  "D best 1 contract": "lock +0.5R at +3R | target 4R",
+  "E best 2 contracts": "1/3 at 3R, rest target 4R, rest to +1.5R at T1",
+  "F best 3 contracts": "thirds at 2R / 3R / 4R, +T1 after T2 only",
+  "G smoothest": "2/3 at 3R, rest target 4R, rest to +1.5R at T1"
+ },
+ "China both sides": {
+  "A today": "fixed | target 5R",
+  "B your idea (lock +1R at +2R)": "lock +1R at +2R | target 5R",
+  "C your idea as a ladder, no target": "ladder from +2R, 1R behind, every 1R | target none",
+  "D best 1 contract": "lock +3R at +4R | target 8R",
+  "E best 2 contracts": "1/3 at 3R, rest target 8R, rest stop unchanged",
+  "F best 3 contracts": "thirds at 2R / 4R / 8R, +T1 after T2 only",
+  "G smoothest": "lock +3R at +4R | target 5R"
+ },
+ "China longs only": {
+  "A today": "fixed | target 5R",
+  "B your idea (lock +1R at +2R)": "lock +1R at +2R | target 5R",
+  "C your idea as a ladder, no target": "ladder from +2R, 1R behind, every 1R | target none",
+  "D best 1 contract": "fixed | target 5R",
+  "E best 2 contracts": "1/3 at 3R, rest target 5R, rest to breakeven at T1",
+  "F best 3 contracts": "thirds at 2R / 4R / 5R, no stop moves",
+  "G smoothest": "fixed | target 5R"
+ }
+}

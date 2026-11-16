@@ -1,0 +1,8 @@
+{
+ "rows": 38255023,
+ "dropped_nonexistent_hour": 0,
+ "time_going_backwards": 3,
+ "worst_tick_rounding": 0.0,
+ "rows_bid_plus_ask_not_volume": 0,
+ "seconds": 34
+}

@@ -1,0 +1,7 @@
+setup,risk per trade $,trades,1 contract %,2+ contracts %,3+ contracts %,skipped %
+New York shorts,250.0,328,57.3,41.5,14.6,1.2
+New York shorts,500.0,328,11.0,89.0,66.8,0.0
+China both sides,125.0,633,41.4,52.4,29.4,6.2
+China both sides,250.0,633,15.5,83.6,67.3,0.9
+China longs only,125.0,361,39.3,54.3,29.4,6.4
+China longs only,250.0,361,15.8,83.1,68.4,1.1

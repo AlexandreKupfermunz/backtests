@@ -1,0 +1,13 @@
+session,side,extension,"extension as % of risk, range",D trades,D mean R,V trades,V mean R,all trades,all mean R
+New York,shorts,small (lowest third),0-22%,81,0.159,28,0.266,109,0.187
+New York,shorts,middle third,22-43%,87,0.201,23,0.194,110,0.199
+New York,shorts,large (highest third),43-78%,86,0.484,23,0.571,109,0.502
+New York,longs,small (lowest third),1-20%,86,0.101,19,-0.146,105,0.056
+New York,longs,middle third,20-37%,78,0.004,27,-0.276,105,-0.068
+New York,longs,large (highest third),38-83%,71,0.023,34,0.307,105,0.115
+China,shorts,small (lowest third),0-5%,71,0.065,21,0.080,92,0.069
+China,shorts,middle third,5-12%,70,0.054,19,0.194,89,0.084
+China,shorts,large (highest third),13-60%,68,-0.005,23,0.410,91,0.100
+China,longs,small (lowest third),0-5%,85,0.246,35,0.255,120,0.249
+China,longs,middle third,5-11%,101,0.423,20,-0.232,121,0.315
+China,longs,large (highest third),11-44%,100,0.207,20,0.474,120,0.252

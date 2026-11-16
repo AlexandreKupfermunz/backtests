@@ -1,0 +1,9 @@
+slippage (ticks per market order),contract and commission,mean R per trade,total R
+1,"NQ, $4.5 round turn",0.2957,96.9817
+1,"MNQ, $1.5 round turn",0.2871,94.1592
+2,"NQ, $4.5 round turn",0.2920,95.7639
+2,"MNQ, $1.5 round turn",0.2834,92.9560
+4,"NQ, $4.5 round turn",0.2743,89.9595
+4,"MNQ, $1.5 round turn",0.2658,87.1800
+8,"NQ, $4.5 round turn",0.2424,79.4978
+8,"MNQ, $1.5 round turn",0.2341,76.7731

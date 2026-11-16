@@ -1,0 +1,41 @@
+session,side,limit level,median fill %,median gain on D (R per signal),median gain on V
+China,longs,edge,81.8560,-0.0543,-0.1033
+China,longs,ext25,93.0748,-0.0308,-0.0369
+China,longs,ext50,88.5042,-0.0249,-0.0634
+China,longs,ext75,85.3186,-0.0363,-0.0751
+China,longs,in10,66.8975,-0.0882,-0.0192
+China,longs,in25,49.4460,-0.1253,-0.0518
+China,longs,r10,79.0859,-0.0558,-0.0390
+China,longs,r20,65.2355,-0.0799,-0.0651
+China,longs,r30,51.5235,-0.1011,-0.0395
+China,longs,r50,33.2410,-0.1569,0.0630
+China,shorts,edge,83.8235,-0.0194,-0.0338
+China,shorts,ext25,96.3235,-0.0129,-0.0174
+China,shorts,ext50,92.0956,-0.0101,-0.0053
+China,shorts,ext75,87.1324,-0.0136,-0.0395
+China,shorts,in10,75.7353,0.0192,-0.0179
+China,shorts,in25,60.1103,0.0332,-0.1056
+China,shorts,r10,86.2132,-0.0294,0.0404
+China,shorts,r20,74.2647,-0.0060,-0.0639
+China,shorts,r30,61.0294,-0.0116,-0.1078
+China,shorts,r50,42.0956,0.0078,-0.1231
+New York,longs,edge,76.9841,0.0112,-0.1125
+New York,longs,ext25,91.2698,0.0037,-0.2386
+New York,longs,ext50,85.2381,-0.0207,-0.1980
+New York,longs,ext75,81.1111,-0.0179,-0.2120
+New York,longs,in10,70.0000,-0.0507,-0.2192
+New York,longs,in25,64.9206,-0.0633,-0.1695
+New York,longs,r10,91.1111,0.0346,-0.1511
+New York,longs,r20,80.6349,-0.0855,-0.2401
+New York,longs,r30,76.5079,-0.0603,-0.1548
+New York,longs,r50,65.5556,-0.0198,-0.1468
+New York,shorts,edge,73.9329,-0.1460,-0.2640
+New York,shorts,ext25,94.0549,0.0066,-0.1047
+New York,shorts,ext50,86.8902,-0.0152,-0.2790
+New York,shorts,ext75,80.0305,-0.0867,-0.2465
+New York,shorts,in10,70.8841,-0.1098,-0.2095
+New York,shorts,in25,63.7195,-0.0939,-0.4938
+New York,shorts,r10,94.0549,0.0206,-0.0671
+New York,shorts,r20,87.1951,0.0175,-0.2294
+New York,shorts,r30,77.7439,-0.1148,-0.3029
+New York,shorts,r50,64.6341,-0.0838,-0.3869

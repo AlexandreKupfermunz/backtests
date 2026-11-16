@@ -1,0 +1,5 @@
+session,side,signals,median box pts,median extension pts (close beyond the box),extension 75th pct pts,extension 90th pct pts,median extension as share of risk %
+New York,shorts,328,42.50,19.75,38.50,58.83,31.48
+New York,longs,315,44.00,16.75,34.00,65.25,28.24
+China,shorts,272,27.50,2.50,5.75,10.50,8.44
+China,longs,361,25.00,2.25,4.50,8.25,7.69
