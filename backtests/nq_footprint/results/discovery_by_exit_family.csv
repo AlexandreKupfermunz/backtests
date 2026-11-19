@@ -1,0 +1,13 @@
+exit_family,evaluable,share_mean>0,median_mean_pts
+T1_fixe,133193,0.1358,-1.1648
+T2_atr,132694,0.2749,-1.1941
+T10_fixe_30min,133253,0.1314,-1.1588
+T10_atr_30min,132876,0.2459,-1.2402
+T3_bougie_R,53277,0.1974,-1.3552
+T4_poc_R,26675,0.1798,-1.1860
+T5_trailing_atr,22150,0.2053,-1.5559
+T6_trailing_points,22212,0.0918,-1.3137
+T7_trailing_bougie,13350,0.1335,-1.4567
+T8_breakeven_bougie,17774,0.1862,-1.2972
+T8_breakeven_atr,13301,0.2134,-1.6973
+T9_temps,70549,0.2760,-1.2671

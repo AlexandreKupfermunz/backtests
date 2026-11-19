@@ -1,0 +1,33 @@
+period,event,group,candles,N1_pts,N1_t,N5_pts,N5_t,N15_pts,N15_t
+discovery,up,toutes les bougies (derive),33712,0.0968,1.3710,0.3663,2.3032,0.8511,3.0464
+discovery,up,imbalances 1 tick >= 5 (5 % des bougies),2073,0.4280,1.0178,0.4924,0.6177,3.6073,2.4446
+discovery,up,imbalances 1 tick >= 8 (2 %),736,0.6634,0.7010,0.0900,0.0622,3.9813,1.7427
+discovery,up,imbalances 1 tick >= 5 + corps >= 0.67 ATR,1318,0.4549,0.9355,1.0745,1.2508,3.5110,2.2909
+discovery,up,imbalances 1 tick >= 8 + corps >= 0.98 ATR,395,1.3310,1.2925,1.4247,0.6909,1.0165,0.3361
+discovery,up,imbalances 1 point >= 6 + 6 min >= 1.71 ATR,188,1.5545,0.5066,5.0585,1.0844,9.7354,1.5505
+discovery,up,net 1 tick >= 5 + activite >= 1.33,345,2.4652,1.8209,2.1580,0.8804,10.2318,2.4832
+discovery,up,delta >= 21 % du volume + activite >= 1.04,101,0.1361,0.1249,-1.0074,-0.6346,-2.6040,-0.8597
+discovery,down,toutes les bougies (derive),33712,-0.0968,-1.3710,-0.3663,-2.3032,-0.8511,-3.0464
+discovery,down,imbalances 1 tick >= 5 (5 % des bougies),2042,-0.6543,-1.5672,-1.2108,-1.5222,-3.0416,-2.2871
+discovery,down,imbalances 1 tick >= 8 (2 %),698,-1.1594,-1.2082,-1.7908,-1.0511,-3.6622,-1.4607
+discovery,down,imbalances 1 tick >= 5 + corps >= 0.67 ATR,1278,-0.2359,-0.5722,-0.3914,-0.4679,-0.6485,-0.4664
+discovery,down,imbalances 1 tick >= 8 + corps >= 0.98 ATR,401,-0.5050,-0.5876,0.3273,0.2212,0.4358,0.1600
+discovery,down,imbalances 1 point >= 6 + 6 min >= 1.71 ATR,284,-1.2033,-1.1866,-3.6206,-1.4961,-1.0819,-0.2909
+discovery,down,net 1 tick >= 5 + activite >= 1.33,582,-0.5842,-0.8569,-0.6937,-0.5754,-1.8621,-0.8611
+discovery,down,delta >= 21 % du volume + activite >= 1.04,113,-0.0664,-0.0662,2.3894,1.2731,4.3728,1.4628
+validation,up,toutes les bougies (derive),18508,0.0569,0.5026,0.2478,0.9946,0.6110,1.4583
+validation,up,imbalances 1 tick >= 5 (5 % des bougies),1323,0.6164,1.2097,0.8709,0.8375,0.2570,0.1488
+validation,up,imbalances 1 tick >= 8 (2 %),451,-0.5327,-0.5588,3.1153,1.6047,1.0227,0.3427
+validation,up,imbalances 1 tick >= 5 + corps >= 0.67 ATR,691,0.5937,0.9378,0.6899,0.5626,0.6147,0.2857
+validation,up,imbalances 1 tick >= 8 + corps >= 0.98 ATR,191,-0.0144,-0.0102,2.8141,1.1069,6.4306,1.5128
+validation,up,imbalances 1 point >= 6 + 6 min >= 1.71 ATR,147,-1.7653,-1.0168,-4.0085,-1.2692,-3.8452,-0.7203
+validation,up,net 1 tick >= 5 + activite >= 1.33,189,-0.5106,-0.3624,0.3849,0.1476,2.6534,0.6413
+validation,up,delta >= 21 % du volume + activite >= 1.04,60,-0.2750,-0.2653,-0.8792,-0.3000,0.9542,0.2689
+validation,down,toutes les bougies (derive),18508,-0.0569,-0.5026,-0.2478,-0.9946,-0.6110,-1.4583
+validation,down,imbalances 1 tick >= 5 (5 % des bougies),1319,-0.6160,-1.1164,-1.0842,-0.9103,-0.9157,-0.4470
+validation,down,imbalances 1 tick >= 8 (2 %),449,-0.1687,-0.1517,-1.5540,-0.6299,-5.7266,-1.5125
+validation,down,imbalances 1 tick >= 5 + corps >= 0.67 ATR,710,-0.0137,-0.0197,-1.5056,-0.9862,-2.1806,-0.8321
+validation,down,imbalances 1 tick >= 8 + corps >= 0.98 ATR,204,0.1054,0.0687,-0.1275,-0.0378,-7.2328,-1.3405
+validation,down,imbalances 1 point >= 6 + 6 min >= 1.71 ATR,177,0.5127,0.2862,-0.0805,-0.0214,-1.6695,-0.2545
+validation,down,net 1 tick >= 5 + activite >= 1.33,262,-1.2309,-1.0295,-1.5296,-0.5887,3.3349,0.7254
+validation,down,delta >= 21 % du volume + activite >= 1.04,59,-1.1822,-0.5524,-5.2246,-1.1782,-5.6186,-0.8681

@@ -1,0 +1,146 @@
+{
+ "title": "NQ, 11:00-14:00 New York : beaucoup d'imbalances diagonales et prix qui bouge vite",
+ "written_at": "2026-11-20T21:49:00+01:00",
+ "written_before": "toute sortie de trade sur les bougies de 11:00-14:00 avec ces mesures (seuls vus avant : les seuils, calculés sur les mesures sans résultat ; le contrôle du moteur m01 sur les candidates de l'étude footprint)",
+ "already_seen": [
+  "Etude footprint (19/11) : grille de découverte complète, dont la plage 11:00-14:00",
+  "Validation : signal de base par plage (f11) et 3 réglages, dont un long 11:00-14:00 avec >= 3 imbalances vendeuses",
+  "La validation n'est donc pas totalement neuve pour 11:00-14:00. Seul le hold-out (24/06 -> 17/11/2026) est intact."
+ ],
+ "hypothesis": "Quand une bougie de 2 min (clôture 11:00-14:00) a beaucoup d'imbalances diagonales dans un sens et que le prix va vite dans ce sens, le mouvement continue (hypothèse principale) ou se retourne (hypothèse secondaire).",
+ "data": {
+  "candles_and_footprints": "nq_footprint/data_cache/nq_candles.npz (méthode M2 chemin, lignes 1 tick et 1 point)",
+  "trade_path": "grille de secondes de l'étude spread (seconds_NQ.npz) : next[j] = ouverture de la première barre range à partir de la seconde j",
+  "engine": "moteur de sorties de l'étude footprint (lib/exits.py) sur des pseudo-barres : variante 2, delta 1 (m01). Entrées, sorties au temps et flat exacts ; stops et objectifs approchés.",
+  "engine_check": "sur les 42 456 candidates de découverte de l'étude footprint : 94 % des trades identiques, biais moyen +0,13 pt (moteur un peu optimiste)",
+  "days_missing": "5 jours de validation (09-13/03/2026, absents de la grille de secondes) et le 18/11/2026"
+ },
+ "calendar": {
+  "discovery": [
+   "2024-02-26",
+   "2025-08-25"
+  ],
+  "validation": [
+   "2025-08-26",
+   "2026-06-23"
+  ],
+  "holdout": [
+   "2026-06-24",
+   "2026-11-17"
+  ]
+ },
+ "window": "clôture de la bougie signal de 11:00 (inclus) à 14:00 (exclu), heure de New York ; demi-journées : jusqu'à 12:55",
+ "events": {
+  "up": "mesures dans le sens acheteur (imbalances acheteuses, delta > 0, prix qui monte)",
+  "down": "miroir (imbalances vendeuses, delta < 0, prix qui baisse)"
+ },
+ "logic": {
+  "continuation": "trade dans le sens de l'événement (up -> long, down -> short). Hypothèse principale.",
+  "reversal": "trade contre l'événement (up -> short, down -> long)"
+ },
+ "measures": {
+  "footprint": {
+   "imb1_3": "imbalances diagonales dans la bougie, lignes 1 tick, ratio 300 %",
+   "imb1_4": "idem, ratio 400 %",
+   "imb4_3": "lignes 1 point, ratio 300 %",
+   "net1_3": "imbalances du sens moins celles du sens opposé, lignes 1 tick, ratio 300 %"
+  },
+  "exact": {
+   "dpct": "delta de la bougie / volume de la bougie (exact, sans reconstruction)",
+   "none": "pas de condition d'imbalance (vitesse seule)"
+  },
+  "speed": {
+   "none": "pas de condition de vitesse",
+   "body": "(clôture - ouverture) / ATR",
+   "move3": "(clôture - clôture 3 bougies avant) / ATR",
+   "act": "nombre de barres range / moyenne des 20 bougies précédentes, avec clôture dans le sens de l'événement"
+  },
+  "rule": "condition = mesure >= seuil, dans le sens de l'événement",
+  "thresholds": {
+   "imb1_3": [
+    1,
+    3,
+    5,
+    8
+   ],
+   "imb1_4": [
+    1,
+    2,
+    3,
+    5
+   ],
+   "imb4_3": [
+    1,
+    3,
+    4,
+    6
+   ],
+   "net1_3": [
+    1,
+    3,
+    5,
+    7
+   ],
+   "dpct": [
+    0.0645,
+    0.1084,
+    0.1513,
+    0.1786,
+    0.2107
+   ],
+   "body": [
+    0.3892,
+    0.6724,
+    0.9796
+   ],
+   "move3": [
+    0.6822,
+    1.1742,
+    1.7068
+   ],
+   "act": [
+    0.8376,
+    1.0414,
+    1.3285
+   ]
+  },
+  "thresholds_rule": "quantiles des jours de découverte (50, 75, 90, 95, 98 % pour les imbalances et le delta ; 50, 75, 90 % pour la vitesse), sens poolés, comptes arrondis vers le haut, au moins 1, doublons retirés"
+ },
+ "signals": {
+  "per_event_and_logic": "footprint : 4 mesures x 4 seuils x 10 vitesses = 160 ; exact : (5 seuils de delta + aucun) x 10 vitesses - 1 (aucun / aucun = toutes les bougies = la référence) = 59",
+  "total": 876
+ },
+ "entry": "première barre qui commence à clôture + 1 s, à son ouverture + 1 tick (au marché)",
+ "exits": {
+  "source": "les 174 sorties de l'étude footprint",
+  "kept": "familles où le moteur de secondes reproduit les barres (biais <= 0,25 pt dans les deux sens, m01) : T1 fixe, T2 ATR, T10 fixe 30 min, T10 ATR 30 min, T3 bougie + R, T4 POC + R, T7 trailing bougie, T9 temps",
+  "removed": "T5 trailing ATR, T6 trailing points, T8 breakeven ATR, T8 breakeven bougie (biais de 0,28 à 0,54 pt)",
+  "count": 157,
+  "flat": "15:55 (13:10 les demi-journées)"
+ },
+ "costs": "MNQ : 1 tick par ordre au marché ou stop, 1,50 $ de commission aller-retour (0,75 point)",
+ "positions": "une position à la fois par réglage : un signal est pris si sa bougie clôture après la sortie précédente (même jour)",
+ "statistics": {
+  "cells": "8 = événement (up, down) x logique (continuation, retournement) x groupe (footprint, exact)",
+  "evaluable": ">= 50 trades",
+  "null": "2000 tirages, graine 41 : chaque jour, une pièce remplace les trades de tous les réglages par leurs trades miroirs (sens opposé, mêmes distances)",
+  "cell_test": "test principal = nombre de réglages avec t > 2 dans la cellule contre le hasard (le meilleur t est trompeur avec les sorties petit objectif / gros stop, voir étude footprint) ; meilleur t donné pour information",
+  "multiple_testing": "Benjamini-Hochberg sur les 8 cellules, seuil 0,05",
+  "selection": "dans une cellule qui passe : meilleur t lissé (sorties voisines de la même famille), moyenne > 0, au moins 3 blocs de découverte positifs sur 4",
+  "deflated_sharpe": "calculé pour le meilleur réglage et les sélections",
+  "info": "si aucune cellule ne passe : les 3 meilleures cellules (t lissé) vont en validation pour information, verdict au mieux A_SURVEILLER"
+ },
+ "validation": {
+  "reference": "même côté, même sortie, entrée à chaque bougie de 11:00-14:00",
+  "confirme": "sélection officielle ET moyenne - biais du moteur pour sa famille > 0 ET t > 2 ET bat la référence ET, pour les sorties TP / SL (T1, T2, T10), taux de gain meilleur que la marche au hasard SL / (TP + SL) (binomial p < 0,05)",
+  "a_surveiller": "moyenne > 0 et t >= 1, sans le reste",
+  "rejete": "sinon"
+ },
+ "holdout": "ouvert une seule fois, seulement pour un réglage CONFIRME, sans aucun changement",
+ "controls": [
+  "recodage à la main du meilleur réglage depuis la grille de secondes, sans lib/",
+  "délais 2 et 5 s, 2 ticks",
+  "méthodes de reconstruction M1 et M3 : seulement quand le Mac sera de nouveau joignable (fichiers nq_candles_M1/M3 là-bas)"
+ ],
+ "amendments": []
+}

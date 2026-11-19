@@ -1,0 +1,175 @@
+exit_id,exit_label,family,i1,i2
+0,T1_fixe TP 5 SL 5 pts,T1_fixe,0,0
+1,T1_fixe TP 5 SL 10 pts,T1_fixe,0,1
+2,T1_fixe TP 5 SL 15 pts,T1_fixe,0,2
+3,T1_fixe TP 5 SL 20 pts,T1_fixe,0,3
+4,T1_fixe TP 5 SL 30 pts,T1_fixe,0,4
+5,T1_fixe TP 10 SL 5 pts,T1_fixe,1,0
+6,T1_fixe TP 10 SL 10 pts,T1_fixe,1,1
+7,T1_fixe TP 10 SL 15 pts,T1_fixe,1,2
+8,T1_fixe TP 10 SL 20 pts,T1_fixe,1,3
+9,T1_fixe TP 10 SL 30 pts,T1_fixe,1,4
+10,T1_fixe TP 15 SL 5 pts,T1_fixe,2,0
+11,T1_fixe TP 15 SL 10 pts,T1_fixe,2,1
+12,T1_fixe TP 15 SL 15 pts,T1_fixe,2,2
+13,T1_fixe TP 15 SL 20 pts,T1_fixe,2,3
+14,T1_fixe TP 15 SL 30 pts,T1_fixe,2,4
+15,T1_fixe TP 20 SL 5 pts,T1_fixe,3,0
+16,T1_fixe TP 20 SL 10 pts,T1_fixe,3,1
+17,T1_fixe TP 20 SL 15 pts,T1_fixe,3,2
+18,T1_fixe TP 20 SL 20 pts,T1_fixe,3,3
+19,T1_fixe TP 20 SL 30 pts,T1_fixe,3,4
+20,T1_fixe TP 30 SL 5 pts,T1_fixe,4,0
+21,T1_fixe TP 30 SL 10 pts,T1_fixe,4,1
+22,T1_fixe TP 30 SL 15 pts,T1_fixe,4,2
+23,T1_fixe TP 30 SL 20 pts,T1_fixe,4,3
+24,T1_fixe TP 30 SL 30 pts,T1_fixe,4,4
+25,T1_fixe TP 50 SL 5 pts,T1_fixe,5,0
+26,T1_fixe TP 50 SL 10 pts,T1_fixe,5,1
+27,T1_fixe TP 50 SL 15 pts,T1_fixe,5,2
+28,T1_fixe TP 50 SL 20 pts,T1_fixe,5,3
+29,T1_fixe TP 50 SL 30 pts,T1_fixe,5,4
+30,T2_atr TP 0.5 SL 0.5 ATR,T2_atr,0,0
+31,T2_atr TP 0.5 SL 1.0 ATR,T2_atr,0,1
+32,T2_atr TP 0.5 SL 1.5 ATR,T2_atr,0,2
+33,T2_atr TP 0.5 SL 2.0 ATR,T2_atr,0,3
+34,T2_atr TP 0.5 SL 3.0 ATR,T2_atr,0,4
+35,T2_atr TP 1.0 SL 0.5 ATR,T2_atr,1,0
+36,T2_atr TP 1.0 SL 1.0 ATR,T2_atr,1,1
+37,T2_atr TP 1.0 SL 1.5 ATR,T2_atr,1,2
+38,T2_atr TP 1.0 SL 2.0 ATR,T2_atr,1,3
+39,T2_atr TP 1.0 SL 3.0 ATR,T2_atr,1,4
+40,T2_atr TP 1.5 SL 0.5 ATR,T2_atr,2,0
+41,T2_atr TP 1.5 SL 1.0 ATR,T2_atr,2,1
+42,T2_atr TP 1.5 SL 1.5 ATR,T2_atr,2,2
+43,T2_atr TP 1.5 SL 2.0 ATR,T2_atr,2,3
+44,T2_atr TP 1.5 SL 3.0 ATR,T2_atr,2,4
+45,T2_atr TP 2.0 SL 0.5 ATR,T2_atr,3,0
+46,T2_atr TP 2.0 SL 1.0 ATR,T2_atr,3,1
+47,T2_atr TP 2.0 SL 1.5 ATR,T2_atr,3,2
+48,T2_atr TP 2.0 SL 2.0 ATR,T2_atr,3,3
+49,T2_atr TP 2.0 SL 3.0 ATR,T2_atr,3,4
+50,T2_atr TP 3.0 SL 0.5 ATR,T2_atr,4,0
+51,T2_atr TP 3.0 SL 1.0 ATR,T2_atr,4,1
+52,T2_atr TP 3.0 SL 1.5 ATR,T2_atr,4,2
+53,T2_atr TP 3.0 SL 2.0 ATR,T2_atr,4,3
+54,T2_atr TP 3.0 SL 3.0 ATR,T2_atr,4,4
+55,T2_atr TP 5.0 SL 0.5 ATR,T2_atr,5,0
+56,T2_atr TP 5.0 SL 1.0 ATR,T2_atr,5,1
+57,T2_atr TP 5.0 SL 1.5 ATR,T2_atr,5,2
+58,T2_atr TP 5.0 SL 2.0 ATR,T2_atr,5,3
+59,T2_atr TP 5.0 SL 3.0 ATR,T2_atr,5,4
+60,T10_fixe_30min TP 5 SL 5 pts,T10_fixe_30min,0,0
+61,T10_fixe_30min TP 5 SL 10 pts,T10_fixe_30min,0,1
+62,T10_fixe_30min TP 5 SL 15 pts,T10_fixe_30min,0,2
+63,T10_fixe_30min TP 5 SL 20 pts,T10_fixe_30min,0,3
+64,T10_fixe_30min TP 5 SL 30 pts,T10_fixe_30min,0,4
+65,T10_fixe_30min TP 10 SL 5 pts,T10_fixe_30min,1,0
+66,T10_fixe_30min TP 10 SL 10 pts,T10_fixe_30min,1,1
+67,T10_fixe_30min TP 10 SL 15 pts,T10_fixe_30min,1,2
+68,T10_fixe_30min TP 10 SL 20 pts,T10_fixe_30min,1,3
+69,T10_fixe_30min TP 10 SL 30 pts,T10_fixe_30min,1,4
+70,T10_fixe_30min TP 15 SL 5 pts,T10_fixe_30min,2,0
+71,T10_fixe_30min TP 15 SL 10 pts,T10_fixe_30min,2,1
+72,T10_fixe_30min TP 15 SL 15 pts,T10_fixe_30min,2,2
+73,T10_fixe_30min TP 15 SL 20 pts,T10_fixe_30min,2,3
+74,T10_fixe_30min TP 15 SL 30 pts,T10_fixe_30min,2,4
+75,T10_fixe_30min TP 20 SL 5 pts,T10_fixe_30min,3,0
+76,T10_fixe_30min TP 20 SL 10 pts,T10_fixe_30min,3,1
+77,T10_fixe_30min TP 20 SL 15 pts,T10_fixe_30min,3,2
+78,T10_fixe_30min TP 20 SL 20 pts,T10_fixe_30min,3,3
+79,T10_fixe_30min TP 20 SL 30 pts,T10_fixe_30min,3,4
+80,T10_fixe_30min TP 30 SL 5 pts,T10_fixe_30min,4,0
+81,T10_fixe_30min TP 30 SL 10 pts,T10_fixe_30min,4,1
+82,T10_fixe_30min TP 30 SL 15 pts,T10_fixe_30min,4,2
+83,T10_fixe_30min TP 30 SL 20 pts,T10_fixe_30min,4,3
+84,T10_fixe_30min TP 30 SL 30 pts,T10_fixe_30min,4,4
+85,T10_fixe_30min TP 50 SL 5 pts,T10_fixe_30min,5,0
+86,T10_fixe_30min TP 50 SL 10 pts,T10_fixe_30min,5,1
+87,T10_fixe_30min TP 50 SL 15 pts,T10_fixe_30min,5,2
+88,T10_fixe_30min TP 50 SL 20 pts,T10_fixe_30min,5,3
+89,T10_fixe_30min TP 50 SL 30 pts,T10_fixe_30min,5,4
+90,T10_atr_30min TP 0.5 SL 0.5 ATR,T10_atr_30min,0,0
+91,T10_atr_30min TP 0.5 SL 1.0 ATR,T10_atr_30min,0,1
+92,T10_atr_30min TP 0.5 SL 1.5 ATR,T10_atr_30min,0,2
+93,T10_atr_30min TP 0.5 SL 2.0 ATR,T10_atr_30min,0,3
+94,T10_atr_30min TP 0.5 SL 3.0 ATR,T10_atr_30min,0,4
+95,T10_atr_30min TP 1.0 SL 0.5 ATR,T10_atr_30min,1,0
+96,T10_atr_30min TP 1.0 SL 1.0 ATR,T10_atr_30min,1,1
+97,T10_atr_30min TP 1.0 SL 1.5 ATR,T10_atr_30min,1,2
+98,T10_atr_30min TP 1.0 SL 2.0 ATR,T10_atr_30min,1,3
+99,T10_atr_30min TP 1.0 SL 3.0 ATR,T10_atr_30min,1,4
+100,T10_atr_30min TP 1.5 SL 0.5 ATR,T10_atr_30min,2,0
+101,T10_atr_30min TP 1.5 SL 1.0 ATR,T10_atr_30min,2,1
+102,T10_atr_30min TP 1.5 SL 1.5 ATR,T10_atr_30min,2,2
+103,T10_atr_30min TP 1.5 SL 2.0 ATR,T10_atr_30min,2,3
+104,T10_atr_30min TP 1.5 SL 3.0 ATR,T10_atr_30min,2,4
+105,T10_atr_30min TP 2.0 SL 0.5 ATR,T10_atr_30min,3,0
+106,T10_atr_30min TP 2.0 SL 1.0 ATR,T10_atr_30min,3,1
+107,T10_atr_30min TP 2.0 SL 1.5 ATR,T10_atr_30min,3,2
+108,T10_atr_30min TP 2.0 SL 2.0 ATR,T10_atr_30min,3,3
+109,T10_atr_30min TP 2.0 SL 3.0 ATR,T10_atr_30min,3,4
+110,T10_atr_30min TP 3.0 SL 0.5 ATR,T10_atr_30min,4,0
+111,T10_atr_30min TP 3.0 SL 1.0 ATR,T10_atr_30min,4,1
+112,T10_atr_30min TP 3.0 SL 1.5 ATR,T10_atr_30min,4,2
+113,T10_atr_30min TP 3.0 SL 2.0 ATR,T10_atr_30min,4,3
+114,T10_atr_30min TP 3.0 SL 3.0 ATR,T10_atr_30min,4,4
+115,T10_atr_30min TP 5.0 SL 0.5 ATR,T10_atr_30min,5,0
+116,T10_atr_30min TP 5.0 SL 1.0 ATR,T10_atr_30min,5,1
+117,T10_atr_30min TP 5.0 SL 1.5 ATR,T10_atr_30min,5,2
+118,T10_atr_30min TP 5.0 SL 2.0 ATR,T10_atr_30min,5,3
+119,T10_atr_30min TP 5.0 SL 3.0 ATR,T10_atr_30min,5,4
+120,T3_bougie_R off 1 tick TP 1.0,T3_bougie_R,0,0
+121,T3_bougie_R off 1 tick TP 1.5,T3_bougie_R,1,0
+122,T3_bougie_R off 1 tick TP 2.0,T3_bougie_R,2,0
+123,T3_bougie_R off 1 tick TP 3.0,T3_bougie_R,3,0
+124,T3_bougie_R off 1 tick TP 5.0,T3_bougie_R,4,0
+125,T3_bougie_R off 1 tick TP aucun,T3_bougie_R,5,0
+126,T3_bougie_R off 4 tick TP 1.0,T3_bougie_R,0,1
+127,T3_bougie_R off 4 tick TP 1.5,T3_bougie_R,1,1
+128,T3_bougie_R off 4 tick TP 2.0,T3_bougie_R,2,1
+129,T3_bougie_R off 4 tick TP 3.0,T3_bougie_R,3,1
+130,T3_bougie_R off 4 tick TP 5.0,T3_bougie_R,4,1
+131,T3_bougie_R off 4 tick TP aucun,T3_bougie_R,5,1
+132,T4_poc_R TP 1.0,T4_poc_R,0,0
+133,T4_poc_R TP 1.5,T4_poc_R,1,0
+134,T4_poc_R TP 2.0,T4_poc_R,2,0
+135,T4_poc_R TP 3.0,T4_poc_R,3,0
+136,T4_poc_R TP 5.0,T4_poc_R,4,0
+137,T4_poc_R TP aucun,T4_poc_R,5,0
+138,T5_trailing_atr 0.5 ATR,T5_trailing_atr,0,0
+139,T5_trailing_atr 1.0 ATR,T5_trailing_atr,1,0
+140,T5_trailing_atr 1.5 ATR,T5_trailing_atr,2,0
+141,T5_trailing_atr 2.0 ATR,T5_trailing_atr,3,0
+142,T5_trailing_atr 3.0 ATR,T5_trailing_atr,4,0
+143,T6_trailing_points 5,T6_trailing_points,0,0
+144,T6_trailing_points 10,T6_trailing_points,1,0
+145,T6_trailing_points 15,T6_trailing_points,2,0
+146,T6_trailing_points 20,T6_trailing_points,3,0
+147,T6_trailing_points 30,T6_trailing_points,4,0
+148,T7_trailing_bougie TP 2.0,T7_trailing_bougie,0,0
+149,T7_trailing_bougie TP 3.0,T7_trailing_bougie,1,0
+150,T7_trailing_bougie TP aucun,T7_trailing_bougie,2,0
+151,T8_breakeven_bougie TP 2.0 R,T8_breakeven_bougie,0,0
+152,T8_breakeven_bougie TP 3.0 R,T8_breakeven_bougie,1,0
+153,T8_breakeven_bougie TP 5.0 R,T8_breakeven_bougie,2,0
+154,T8_breakeven_bougie TP aucun R,T8_breakeven_bougie,3,0
+155,T8_breakeven_atr TP 2.0 ATR,T8_breakeven_atr,0,0
+156,T8_breakeven_atr TP 3.0 ATR,T8_breakeven_atr,1,0
+157,T8_breakeven_atr TP aucun ATR,T8_breakeven_atr,2,0
+158,T9_temps 1 bougies stop2ATR 0,T9_temps,0,0
+159,T9_temps 2 bougies stop2ATR 0,T9_temps,1,0
+160,T9_temps 3 bougies stop2ATR 0,T9_temps,2,0
+161,T9_temps 5 bougies stop2ATR 0,T9_temps,3,0
+162,T9_temps 10 bougies stop2ATR 0,T9_temps,4,0
+163,T9_temps 15 bougies stop2ATR 0,T9_temps,5,0
+164,T9_temps 30 bougies stop2ATR 0,T9_temps,6,0
+165,T9_temps fin bougies stop2ATR 0,T9_temps,7,0
+166,T9_temps 1 bougies stop2ATR 1,T9_temps,0,1
+167,T9_temps 2 bougies stop2ATR 1,T9_temps,1,1
+168,T9_temps 3 bougies stop2ATR 1,T9_temps,2,1
+169,T9_temps 5 bougies stop2ATR 1,T9_temps,3,1
+170,T9_temps 10 bougies stop2ATR 1,T9_temps,4,1
+171,T9_temps 15 bougies stop2ATR 1,T9_temps,5,1
+172,T9_temps 30 bougies stop2ATR 1,T9_temps,6,1
+173,T9_temps fin bougies stop2ATR 1,T9_temps,7,1

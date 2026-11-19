@@ -1,0 +1,37 @@
+cell,period,scenario,trades,days_in_period,mean_pts,sd_pts,t,total_pts,win_rate,pts_per_day,trades_per_day,max_drawdown_pts,mean_usd_1MNQ
+down|continuation|exact,discovery,annee 2024,66,376.0000,16.1856,56.1364,2.3424,1068.2500,0.5758,2.8411,0.1755,-144.5000,32.3712
+down|continuation|exact,discovery,annee 2025,28,376.0000,1.5357,56.2364,0.1445,43.0000,0.3929,0.1144,0.0745,-243.7500,3.0714
+down|continuation|exact,discovery,base,94,,11.8218,,2.0370,,0.5213,,,-243.7500,
+down|reversal|footprint,discovery,annee 2024,155,376.0000,5.1597,37.3810,1.7185,799.7500,0.1161,2.1270,0.4122,-188.5000,10.3194
+down|reversal|footprint,discovery,annee 2025,119,376.0000,6.4013,55.4674,1.2589,761.7500,0.0840,2.0259,0.3165,-249.7500,12.8025
+down|reversal|footprint,discovery,base,274,,5.6989,,2.0495,,0.1022,,,-249.7500,
+up|reversal|exact,discovery,annee 2024,62,376.0000,2.7581,14.9247,1.4551,171.0000,0.8387,0.4548,0.1649,-74.5000,5.5161
+up|reversal|exact,discovery,annee 2025,35,376.0000,9.2500,0.0000,inf,323.7500,1.0000,0.8610,0.0931,0.0000,18.5000
+up|reversal|exact,discovery,base,97,,5.1005,,4.0832,,0.8969,,,-74.5000,
+down|continuation|exact,discovery,delai 2 s,93,,11.5887,,1.9755,,0.5161,,,-244.7500,
+down|reversal|footprint,discovery,delai 2 s,274,,5.3923,,1.9433,,0.1022,,,-227.7500,
+up|reversal|exact,discovery,delai 2 s,97,,4.2706,,3.1574,,0.8763,,,-93.0000,
+down|continuation|exact,discovery,delai 5 s,92,,13.0897,,2.2246,,0.5326,,,-236.2500,
+down|reversal|footprint,discovery,delai 5 s,274,,5.0237,,1.8180,,0.1058,,,-230.0000,
+up|reversal|exact,discovery,delai 5 s,98,,3.9107,,2.8211,,0.8673,,,-93.0000,
+down|continuation|exact,discovery,2 ticks,94,,11.6410,,2.0022,,0.5213,,,-246.7500,
+down|reversal|footprint,discovery,2 ticks,274,,5.1989,,1.8697,,0.1022,,,-262.2500,
+up|reversal|exact,discovery,2 ticks,97,,4.6572,,3.5533,,0.8866,,,-93.7500,
+down|continuation|exact,validation,annee 2025,20,201.0000,-12.8250,51.3073,-1.1179,-256.5000,0.2500,-1.2761,0.0995,-424.5000,-25.6500
+down|continuation|exact,validation,annee 2026,30,201.0000,-11.7333,80.4893,-0.7984,-352.0000,0.3667,-1.7512,0.1493,-803.0000,-23.4667
+down|continuation|exact,validation,base,50,,-12.1700,,-1.2350,,0.3200,,,-920.7500,
+down|reversal|footprint,validation,annee 2025,69,201.0000,-5.2971,15.0134,-2.9308,-365.5000,0.0435,-1.8184,0.3433,-447.0000,-10.5942
+down|reversal|footprint,validation,annee 2026,98,201.0000,0.4821,41.8143,0.1141,47.2500,0.0714,0.2351,0.4876,-377.7500,0.9643
+down|reversal|footprint,validation,base,167,,-1.9057,,-0.7352,,0.0599,,,-492.7500,
+up|reversal|exact,validation,annee 2025,30,201.0000,4.7167,12.4239,2.0794,141.5000,0.8667,0.7040,0.1493,-31.0000,9.4333
+up|reversal|exact,validation,annee 2026,26,201.0000,-6.2308,19.9696,-1.5910,-162.0000,0.6154,-0.8060,0.1294,-180.5000,-12.4615
+up|reversal|exact,validation,base,56,,-0.3661,,-0.1600,,0.7500,,,-180.5000,
+down|continuation|exact,validation,delai 2 s,50,,-12.1800,,-1.2354,,0.3200,,,-924.0000,
+down|reversal|footprint,validation,delai 2 s,167,,-2.1871,,-0.8314,,0.0599,,,-517.0000,
+up|reversal|exact,validation,delai 2 s,56,,-1.0848,,-0.4627,,0.7321,,,-202.2500,
+down|continuation|exact,validation,delai 5 s,50,,-12.0900,,-1.2274,,0.3200,,,-925.0000,
+down|reversal|footprint,validation,delai 5 s,166,,-1.8298,,-0.6653,,0.0602,,,-512.7500,
+up|reversal|exact,validation,delai 5 s,56,,-1.1027,,-0.4701,,0.7321,,,-218.5000,
+down|continuation|exact,validation,2 ticks,50,,-12.7450,,-1.2914,,0.3200,,,-948.2500,
+down|reversal|footprint,validation,2 ticks,167,,-2.4057,,-0.9280,,0.0599,,,-524.2500,
+up|reversal|exact,validation,2 ticks,56,,-0.4330,,-0.1881,,0.7500,,,-183.0000,

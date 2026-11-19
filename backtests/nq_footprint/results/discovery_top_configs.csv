@@ -1,0 +1,61 @@
+side,family,ri,vi,pos,wi,window,ftype,fa,fb,fc,filter,r_ticks,va_pct,va_width_atr,cell,sig,exit,n,mean_pts,t,smoothed_t,positive_blocks
+1,F_imbalances,0,2,body,0,midday,absorption_va,1.0000,4.0000,0.0000,imb absorption va >= 1 ratio 4,1,70,inf,F_imbalances|long,2591,T10_atr_30min TP 0.5 SL 3.0 ATR,83,7.1235,4.4856,2.7367,4
+1,F_imbalances,0,3,body,0,midday,absorption_bougie,3.0000,3.0000,0.0000,imb absorption bougie >= 3 ratio 3,1,80,inf,F_imbalances|long,2876,T2_atr TP 0.5 SL 3.0 ATR,63,6.6389,4.4632,3.5041,4
+-1,F_imbalances,1,1,mid,0,afternoon,absorption_meche,1.0000,4.0000,0.0000,imb absorption meche >= 1 ratio 4,4,60,inf,F_imbalances|short,7401,T2_atr TP 0.5 SL 3.0 ATR,52,9.1971,4.3909,1.6462,4
+-1,B_delta_bougie,0,1,body,0,afternoon,confirmation,0.0000,0.0000,0.0000,confirmation d>=0.00,1,60,inf,B_delta_bougie|short,5036,T2_atr TP 1.0 SL 2.0 ATR,355,5.4190,4.2709,2.3810,4
+1,F_imbalances,0,2,body,0,midday,absorption_va,1.0000,4.0000,0.0000,imb absorption va >= 1 ratio 4,1,70,inf,F_imbalances|long,2591,T2_atr TP 0.5 SL 3.0 ATR,83,6.9940,4.1494,2.8363,4
+-1,B_delta_bougie,0,1,body,0,afternoon,confirmation,0.0000,0.0000,0.0000,confirmation d>=0.00,1,60,inf,B_delta_bougie|short,5036,T10_atr_30min TP 1.0 SL 2.0 ATR,356,5.1208,4.0824,2.3167,4
+1,F_imbalances,1,1,body,0,pre,absorption_meche,2.0000,3.0000,0.0000,imb absorption meche >= 2 ratio 3,4,60,inf,F_imbalances|long,3102,T2_atr TP 0.5 SL 3.0 ATR,52,7.9327,4.0255,0.8443,4
+1,F_imbalances,0,3,body,0,midday,absorption_bougie,3.0000,3.0000,0.0000,imb absorption bougie >= 3 ratio 3,1,80,inf,F_imbalances|long,2876,T2_atr TP 1.0 SL 3.0 ATR,63,11.7103,3.9968,2.8927,4
+1,F_imbalances,0,3,body,0,midday,absorption_va,1.0000,4.0000,0.0000,imb absorption va >= 1 ratio 4,1,80,inf,F_imbalances|long,2879,T2_atr TP 1.0 SL 3.0 ATR,53,13.1557,3.9015,2.2556,4
+-1,D_absorption_meche,0,1,body,0,open,wick,0.1000,0.1000,0.0000,"delta meche <= -0.1 vol meche, meche >= 10%",1,60,inf,D_absorption_meche|short,5786,T2_atr TP 3.0 SL 3.0 ATR,107,24.6893,3.8117,2.4525,4
+-1,D_absorption_meche,0,1,body,0,open,wick,0.1000,0.3000,0.0000,"delta meche <= -0.1 vol meche, meche >= 30%",1,60,inf,D_absorption_meche|short,5787,T2_atr TP 3.0 SL 3.0 ATR,107,24.6893,3.8117,2.4525,4
+1,F_imbalances,0,3,body,0,midday,absorption_bougie,3.0000,3.0000,0.0000,imb absorption bougie >= 3 ratio 3,1,80,inf,F_imbalances|long,2876,T10_atr_30min TP 0.5 SL 3.0 ATR,63,5.8929,3.7816,2.4403,3
+-1,B_delta_bougie,1,2,body,0,afternoon,confirmation,0.0500,0.0000,0.0000,confirmation d>=0.05,4,70,inf,B_delta_bougie|short,5293,T10_atr_30min TP 1.0 SL 1.5 ATR,63,9.0794,3.7805,2.2680,3
+-1,B_delta_bougie,1,2,body,0,afternoon,confirmation,0.0500,0.0000,0.0000,confirmation d>=0.05,4,70,inf,B_delta_bougie|short,5293,T2_atr TP 1.0 SL 1.5 ATR,63,9.0794,3.7805,2.2702,3
+1,C_delta_va,1,1,mid,0,midday,confirmation,0.0500,0.0000,0.0000,confirmation d>=0.05,4,60,inf,C_delta_va|long,1237,T10_atr_30min TP 0.5 SL 3.0 ATR,79,5.3544,3.7256,3.1547,3
+1,F_imbalances,0,1,mid,0,midday,absorption_va,2.0000,4.0000,0.0000,imb absorption va >= 2 ratio 4,1,60,inf,F_imbalances|long,2161,T10_atr_30min TP 0.5 SL 3.0 ATR,87,5.3046,3.6488,3.0986,3
+-1,B_delta_bougie,1,2,body,0,afternoon,confirmation,0.0500,0.0000,0.0000,confirmation d>=0.05,4,70,inf,B_delta_bougie|short,5293,T2_atr TP 1.0 SL 2.0 ATR,63,8.8413,3.6187,2.5531,3
+1,F_imbalances,0,3,body,0,midday,absorption_va,1.0000,4.0000,0.0000,imb absorption va >= 1 ratio 4,1,80,inf,F_imbalances|long,2879,T10_atr_30min TP 0.5 SL 3.0 ATR,53,6.9104,3.5837,2.4790,4
+-1,A_geometrie,1,1,body,2,afternoon,none,0.0000,0.0000,0.0000,aucun,4,60,0.5000,A_geometrie|short,4811,T2_atr TP 1.0 SL 2.0 ATR,553,3.9358,3.5696,2.3592,4
+-1,F_imbalances,1,1,mid,0,afternoon,absorption_meche,1.0000,4.0000,0.0000,imb absorption meche >= 1 ratio 4,4,60,inf,F_imbalances|short,7401,T10_atr_30min TP 0.5 SL 3.0 ATR,52,8.0529,3.5693,1.3429,3
+-1,B_delta_bougie,1,2,body,0,afternoon,confirmation,0.0500,0.0000,0.0000,confirmation d>=0.05,4,70,inf,B_delta_bougie|short,5293,T10_atr_30min TP 1.0 SL 2.0 ATR,63,8.7659,3.5614,2.5841,3
+-1,A_geometrie,1,1,body,2,afternoon,none,0.0000,0.0000,0.0000,aucun,4,60,0.5000,A_geometrie|short,4811,T2_atr TP 0.5 SL 2.0 ATR,621,2.3132,3.5552,2.8705,4
+-1,F_imbalances,0,2,mid,0,open,absorption_bougie,2.0000,3.0000,0.0000,imb absorption bougie >= 2 ratio 3,1,70,inf,F_imbalances|short,6742,T2_atr TP 2.0 SL 3.0 ATR,157,17.7006,3.5413,2.8338,3
+-1,B_delta_bougie,1,2,body,0,afternoon,confirmation,0.0500,0.0000,0.0000,confirmation d>=0.05,4,70,inf,B_delta_bougie|short,5293,T2_atr TP 0.5 SL 1.5 ATR,66,4.4811,3.5352,2.9550,3
+-1,B_delta_bougie,1,2,body,0,afternoon,confirmation,0.0500,0.0000,0.0000,confirmation d>=0.05,4,70,inf,B_delta_bougie|short,5293,T10_atr_30min TP 0.5 SL 1.5 ATR,66,4.4811,3.5352,2.9454,3
+-1,F_imbalances,1,1,mid,0,afternoon,confirmation_va,1.0000,4.0000,0.0000,imb confirmation va >= 1 ratio 4,4,60,inf,F_imbalances|short,7413,T10_atr_30min TP 1.0 SL 3.0 ATR,229,4.3046,3.5188,2.6793,4
+-1,B_delta_bougie,0,2,body,0,afternoon,confirmation,0.0500,0.0000,0.0000,confirmation d>=0.05,1,70,inf,B_delta_bougie|short,5101,T2_atr TP 1.0 SL 2.0 ATR,85,7.5529,3.4822,2.1202,3
+-1,A_geometrie,1,1,body,2,afternoon,none,0.0000,0.0000,0.0000,aucun,4,60,0.5000,A_geometrie|short,4811,T10_atr_30min TP 1.0 SL 2.0 ATR,570,3.6342,3.4693,2.5435,4
+1,C_delta_va,1,1,mid,0,midday,confirmation,0.0500,0.0000,0.0000,confirmation d>=0.05,4,60,inf,C_delta_va|long,1237,T10_atr_30min TP 1.0 SL 3.0 ATR,78,8.7276,3.4403,2.8167,3
+-1,B_delta_bougie,0,3,body,0,midday,absorption,0.1000,0.0000,0.0000,absorption d>=0.10,1,80,inf,B_delta_bougie|short,5154,T1_fixe TP 10 SL 30 pts,68,5.1066,3.4174,1.5743,4
+-1,A_geometrie,1,1,body,2,afternoon,none,0.0000,0.0000,0.0000,aucun,4,60,0.5000,A_geometrie|short,4811,T10_atr_30min TP 0.5 SL 2.0 ATR,626,2.1965,3.4118,2.8882,4
+-1,D_absorption_meche,1,1,body,0,open,wick,0.1000,0.3000,0.0000,"delta meche <= -0.1 vol meche, meche >= 30%",4,60,inf,D_absorption_meche|short,5979,T2_atr TP 1.5 SL 3.0 ATR,94,14.8910,3.3974,2.3242,4
+-1,D_absorption_meche,1,1,body,0,open,wick,0.1000,0.1000,0.0000,"delta meche <= -0.1 vol meche, meche >= 10%",4,60,inf,D_absorption_meche|short,5978,T2_atr TP 1.5 SL 3.0 ATR,94,14.8910,3.3974,2.3242,4
+-1,B_delta_bougie,1,2,body,0,afternoon,confirmation,0.0500,0.0000,0.0000,confirmation d>=0.05,4,70,inf,B_delta_bougie|short,5293,T10_atr_30min TP 1.0 SL 3.0 ATR,63,8.8770,3.3946,2.4598,3
+1,F_imbalances,0,3,body,0,midday,absorption_bougie,1.0000,4.0000,0.0000,imb absorption bougie >= 1 ratio 4,1,80,inf,F_imbalances|long,2873,T2_atr TP 1.0 SL 3.0 ATR,118,7.7648,3.3936,2.0368,4
+-1,F_imbalances,1,1,mid,0,afternoon,confirmation_va,1.0000,4.0000,0.0000,imb confirmation va >= 1 ratio 4,4,60,inf,F_imbalances|short,7413,T2_atr TP 0.5 SL 3.0 ATR,235,2.8468,3.3871,2.9068,4
+1,F_imbalances,0,3,body,0,midday,absorption_bougie,2.0000,4.0000,0.0000,imb absorption bougie >= 2 ratio 4,1,80,inf,F_imbalances|long,2875,T2_atr TP 0.5 SL 2.0 ATR,54,5.6389,3.3725,2.1714,4
+-1,F_imbalances,1,2,mid,0,afternoon,confirmation_va,1.0000,4.0000,0.0000,imb confirmation va >= 1 ratio 4,4,70,inf,F_imbalances|short,7701,T2_atr TP 1.5 SL 3.0 ATR,75,8.5400,3.3598,2.3700,3
+1,F_imbalances,1,1,mid,0,midday,confirmation_meche,2.0000,3.0000,0.0000,imb confirmation meche >= 2 ratio 3,4,60,inf,F_imbalances|long,3048,T10_atr_30min TP 1.0 SL 3.0 ATR,52,10.8750,3.3577,1.7760,4
+-1,F_imbalances,1,1,mid,0,midday,confirmation_bougie,3.0000,3.0000,0.0000,imb confirmation bougie >= 3 ratio 3,4,60,inf,F_imbalances|short,7374,T10_atr_30min TP 0.5 SL 3.0 ATR,162,5.6667,3.3576,2.3209,3
+-1,B_delta_bougie,1,2,body,0,afternoon,confirmation,0.0000,0.0000,0.0000,confirmation d>=0.00,4,70,inf,B_delta_bougie|short,5292,T2_atr TP 1.0 SL 2.0 ATR,178,6.0534,3.3481,1.6775,4
+1,F_imbalances,0,1,mid,0,midday,absorption_va,2.0000,4.0000,0.0000,imb absorption va >= 2 ratio 4,1,60,inf,F_imbalances|long,2161,T10_atr_30min TP 1.0 SL 3.0 ATR,86,8.9913,3.3315,2.6640,3
+-1,E_exhaustion,1,2,body,0,afternoon,exh,2.0000,0.0500,0.0000,2 ligne(s) extreme(s) <= 5% du volume,4,70,inf,E_exhaustion|short,6367,T2_atr TP 0.5 SL 2.0 ATR,178,5.5351,3.3251,2.1941,3
+-1,F_imbalances,0,2,mid,0,open,absorption_bougie,3.0000,3.0000,0.0000,imb absorption bougie >= 3 ratio 3,1,70,inf,F_imbalances|short,6744,T2_atr TP 2.0 SL 3.0 ATR,118,19.1208,3.3164,2.4844,4
+-1,F_imbalances,0,1,mid,0,afternoon,absorption_va,3.0000,3.0000,0.0000,imb absorption va >= 3 ratio 3,1,60,inf,F_imbalances|short,6534,T10_atr_30min TP 0.5 SL 3.0 ATR,66,7.4583,3.3149,2.1084,4
+-1,B_delta_bougie,1,1,body,0,afternoon,confirmation,0.0000,0.0000,0.0000,confirmation d>=0.00,4,60,inf,B_delta_bougie|short,5228,T10_atr_30min TP 1.0 SL 2.0 ATR,287,4.8110,3.3138,1.6398,4
+-1,B_delta_bougie,0,2,body,0,afternoon,confirmation,0.0500,0.0000,0.0000,confirmation d>=0.05,1,70,inf,B_delta_bougie|short,5101,T10_atr_30min TP 1.0 SL 2.0 ATR,85,7.2588,3.3098,2.0683,3
+1,E_exhaustion,1,1,body,0,pre,exh,2.0000,0.0200,0.0000,2 ligne(s) extreme(s) <= 2% du volume,4,60,inf,E_exhaustion|long,1964,T10_atr_30min TP 0.5 SL 3.0 ATR,62,8.2782,3.3086,1.6598,3
+1,C_delta_va,1,2,mid,0,open,confirmation,0.0000,0.0000,0.0000,confirmation d>=0.00,4,70,inf,C_delta_va|long,1292,T1_fixe TP 5 SL 30 pts,55,2.9682,3.3055,1.9899,4
+1,C_delta_va,1,2,mid,0,open,confirmation,0.0000,0.0000,0.0000,confirmation d>=0.00,4,70,inf,C_delta_va|long,1292,T10_fixe_30min TP 5 SL 30 pts,55,2.9682,3.3055,1.9899,4
+-1,B_delta_bougie,1,2,body,0,afternoon,confirmation,0.0500,0.0000,0.0000,confirmation d>=0.05,4,70,inf,B_delta_bougie|short,5293,T2_atr TP 1.0 SL 3.0 ATR,63,8.7143,3.3020,2.4115,3
+-1,B_delta_bougie,1,2,body,0,afternoon,confirmation,0.0000,0.0000,0.0000,confirmation d>=0.00,4,70,inf,B_delta_bougie|short,5292,T2_atr TP 1.0 SL 1.5 ATR,179,5.6117,3.3016,1.6621,3
+-1,F_imbalances,0,2,mid,0,open,absorption_bougie,2.0000,3.0000,0.0000,imb absorption bougie >= 2 ratio 3,1,70,inf,F_imbalances|short,6742,T2_atr TP 1.5 SL 3.0 ATR,163,13.5874,3.2946,2.5639,4
+-1,B_delta_bougie,0,2,mid,0,afternoon,absorption,0.1000,0.0000,0.0000,absorption d>=0.10,1,70,inf,B_delta_bougie|short,5066,T10_fixe_30min TP 5 SL 30 pts,89,2.5225,3.2934,1.6972,3
+-1,F_imbalances,1,1,mid,0,afternoon,confirmation_va,1.0000,4.0000,0.0000,imb confirmation va >= 1 ratio 4,4,60,inf,F_imbalances|short,7413,T2_atr TP 1.0 SL 3.0 ATR,220,4.5795,3.2865,2.8013,4
+-1,A_geometrie,0,1,body,2,afternoon,none,0.0000,0.0000,0.0000,aucun,1,60,0.5000,A_geometrie|short,4491,T2_atr TP 1.0 SL 2.0 ATR,704,3.0717,3.2640,1.8364,4
+-1,B_delta_bougie,1,2,body,0,afternoon,confirmation,0.0000,0.0000,0.0000,confirmation d>=0.00,4,70,inf,B_delta_bougie|short,5292,T10_atr_30min TP 1.0 SL 1.5 ATR,179,5.5335,3.2545,1.7117,3
+-1,E_exhaustion,1,2,mid,0,midday,exh,2.0000,0.0200,0.0000,2 ligne(s) extreme(s) <= 2% du volume,4,70,inf,E_exhaustion|short,6336,T2_atr TP 0.5 SL 3.0 ATR,51,10.0882,3.2306,2.2070,3
+-1,F_imbalances,0,1,body,0,open,absorption_meche,2.0000,4.0000,0.0000,imb absorption meche >= 2 ratio 4,1,60,inf,F_imbalances|short,6611,T10_atr_30min TP 1.0 SL 2.0 ATR,66,12.1061,3.2295,1.9767,4
+-1,B_delta_bougie,1,1,body,0,afternoon,confirmation,0.0000,0.0000,0.0000,confirmation d>=0.00,4,60,inf,B_delta_bougie|short,5228,T2_atr TP 1.0 SL 2.0 ATR,287,4.7578,3.2231,1.5187,4

@@ -1,0 +1,9 @@
+exit_family,evaluable,share_mean>0,median_mean_pts
+T1_fixe,26100,0.0355,-1.2150
+T2_atr,26099,0.1249,-1.2646
+T10_fixe_30min,26100,0.0295,-1.2096
+T10_atr_30min,26100,0.0835,-1.2663
+T3_bougie_R,10440,0.1915,-0.9218
+T4_poc_R,5220,0.0546,-1.0835
+T7_trailing_bougie,2610,0.0640,-0.9830
+T9_temps,13917,0.1615,-1.2736

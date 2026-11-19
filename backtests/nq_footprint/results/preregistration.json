@@ -1,0 +1,97 @@
+{
+ "written_at": "2026-11-19T22:01:00+01:00",
+ "rule": "Ecrit AVANT toute reconstruction de footprint et tout resultat. Tout changement = amendement date dans 'amendments', ecrit AVANT de regarder les resultats concernes.",
+ "question": "Sur le NQ, une bougie de 2 min dont le POC volume est dans la meche basse et dont la value area est sous le milieu de la bougie (blocage des vendeurs) donne-t-elle un avantage a l'achat apres couts ? Et l'inverse a la vente ? Avec quels filtres (delta, absorption, exhaustion, imbalances, volume) et quelles sorties ?",
+ "data": {
+  "NQ": "pre_open_backtest/data_cache/nq_fresh/raw_NQ_1000D.parquet (NQ_4R_1000D, barres range 4 ticks, volume bid et ask par barre, heure de Bruxelles convertie en New York). Contrat continu ajuste : seules les differences de prix servent (aucun %).",
+  "ES_check_only": "ES_1R (1 tick, 1000D_DATA.zip) et ES_4R (4 ticks, ES_4R_100D.zip), avec volume bid et ask, seulement pour choisir la methode de reconstruction (aucun trade ES).",
+  "facts_checked_before": "NQ : 100 % des barres font 4 ticks (5 niveaux), cloture a un extreme 99,9998 %, ouverture a un extreme 52 %, bid + ask = volume 100 %, ~12 contrats par barre."
+ },
+ "calendar": {
+  "discovery": ["2024-02-26", "2025-08-25"],
+  "validation": ["2025-08-26", "2026-06-23"],
+  "holdout": ["2026-06-24", "2026-11-18"],
+  "holdout_rule": "jamais calcule pour une strategie footprint. Ouvert une seule fois, a la fin, seulement pour un reglage CONFIRME. (Les dates ont servi aux strategies de box, pas a celle-ci.)",
+  "days": "jours Globex du NQ, hors jours feries NYSE, demi-seances : signaux jusqu'a 12:55, flat 13:10. Jour exclu si un trou de plus de 60 min entre deux barres de 08:00 au flat."
+ },
+ "footprint": {
+  "candles": "2 min, ancrees sur l'horloge de New York (hh:00, hh:02, ...). Une barre range appartient a la bougie qui contient l'heure de son DEBUT. O = ouverture de la premiere barre, H, L = extremes, C = cloture de la derniere barre.",
+  "rows": "taille de ligne r = 1 tick ou 4 ticks (1 point, lignes alignees sur les multiples de 4 ticks)",
+  "reconstruction_methods": {
+   "M1_uniforme": "le volume bid et le volume ask de chaque barre sont repartis a parts egales sur ses 5 niveaux",
+   "M2_chemin": "chemin O -> extreme oppose a C -> C ; volume reparti selon le nombre de passages par niveau ; bid et ask au prorata de la barre a chaque niveau",
+   "M3_chemin_sens": "meme chemin ; volume bid reparti sur la jambe descendante, volume ask sur la jambe montante ; si une jambe est vide, son volume est reparti sur les 5 niveaux"
+  },
+  "reference_ES_1R": "barre de 1 tick : volume bid au niveau bas, volume ask au niveau haut (presque le vrai footprint)",
+  "method_choice_rule": "Sur les bougies RTH (09:30-16:00) des jours de DECOUVERTE ou ES_1R et ES_4R existent : on reconstruit les footprints avec ES_4R par M1, M2, M3 et on compare a ES_1R (lignes de 1 tick). Critere 1 : part des bougies ou le POC reconstruit est a 1 tick ou moins du POC de reference. Critere 2 (si moins de 0,5 point d'ecart sur le critere 1) : accord sur le signal de base (long / short / rien). La meilleure methode est utilisee pour le NQ. C'est un pire cas : une barre ES_4R porte ~40 fois plus de volume qu'une barre NQ_4R.",
+  "POC": "ligne de volume maximum ; egalite -> la plus proche du milieu de la bougie, puis la plus basse",
+  "value_area": "depart au POC, on ajoute a chaque pas la ligne voisine (dessus ou dessous) qui a le plus de volume (egalite -> dessus) jusqu'a atteindre v % du volume de la bougie. v = 50, 60, 70, 80.",
+  "delta": "ask - bid. Delta de la bougie exact (somme des barres). Delta par ligne approximatif.",
+  "diagonal_imbalance": "achat a la ligne i : ask(i) >= R x bid(i-1) et ask(i) >= 10 contrats ; vente a la ligne i : bid(i) >= R x ask(i+1) et bid(i) >= 10. R = 3 ou 4 (300 %, 400 %).",
+  "ATR": "moyenne des 14 derniers true range des bougies de 2 min (bougie du signal comprise), en continu depuis 18:00",
+  "zones": "meche basse = lignes entierement sous min(O, C) ; meche haute = lignes entierement au-dessus de max(O, C)"
+ },
+ "signal": {
+  "long_core": "ligne du POC entierement dans la meche basse ET haut de la value area (haut de sa ligne) strictement sous la limite de position",
+  "short_core": "symetrique : POC dans la meche haute ET bas de la value area au-dessus de la limite (miroir)",
+  "position_limits": {"mid": "L + 0,5 (H - L) (definition d'Alexandre)", "q33": "L + (H - L) / 3", "q40": "L + 0,4 (H - L)", "q60": "L + 0,6 (H - L)", "body": "bas du corps min(O, C) (value area entierement dans la meche)"},
+  "va_width_max_atr": ["aucune", 0.25, 0.5, 1.0],
+  "windows_signal_close": {"pre": "08:00-09:30", "open": "09:30-11:00", "midday": "11:00-14:00", "afternoon": "14:00-15:50"},
+  "entry": "au marche : premiere barre qui commence a la cloture de la bougie + 1 s ou apres, a son ouverture + 1 tick de glissement",
+  "one_position": "une position a la fois par reglage ; un signal n'est pris que si sa bougie se ferme apres la sortie precedente"
+ },
+ "families_cells": {
+  "cell": "cellule = famille x cote (long, short) = 16 cellules",
+  "A_geometrie": "r (2) x v (4) x position (5) x largeur VA (4) x fenetre (4) = 640 signaux par cote",
+  "base_for_filters": "familles B a H : r (1, 4 ticks) x v (60, 70, 80) x position (mid, body) x largeur aucune x fenetre (4) = 48 bases, chacune avec les options du filtre",
+  "B_delta_bougie": "long : delta <= -d x volume (absorption) ou >= +d x volume (confirmation), d = 0 ; 0,05 ; 0,10 ; 0,20 (8 options ; short en miroir)",
+  "C_delta_value_area": "meme chose avec le delta de la value area (8 options)",
+  "D_absorption_meche": "long : delta de la meche basse <= -d x volume de la meche, d = 0 ; 0,1 ; 0,2 ; 0,3, et volume de la meche >= 10 % ou 30 % du volume de la bougie (8 options)",
+  "E_exhaustion": "long : volume des 1 ou 2 lignes les plus basses <= e x volume de la bougie, e = 1 % ; 2 % ; 5 % (6 options)",
+  "F_imbalances": "type (vente = absorption pour un long, achat = confirmation) x zone (bougie, value area, meche du signal) x nombre minimum (1, 2, 3) x ratio (3, 4) = 36 options",
+  "G_volume": "volume de la bougie >= q x moyenne des 20 bougies precedentes, ou volume de la value area >= q x sa moyenne des 20 precedentes, q = 1 ; 1,5 ; 2 (6 options)",
+  "H_forme": "amplitude de la bougie >= 0,5 ; 1 ; 1,5 ATR, ou cloture dans les 50 % / 25 % hauts de la bougie pour un long (5 options)",
+  "signal_count": "A 640 + B 384 + C 384 + D 384 + E 288 + F 1728 + G 288 + H 240 = 4 336 par cote, 8 672 en tout"
+ },
+ "exits": {
+  "T1_fixe": "TP 5, 10, 15, 20, 30, 50 points x SL 5, 10, 15, 20, 30 points (30)",
+  "T2_atr": "TP 0,5 ; 1 ; 1,5 ; 2 ; 3 ; 5 ATR x SL 0,5 ; 1 ; 1,5 ; 2 ; 3 ATR (30)",
+  "T3_bougie_R": "stop sous le bas de la bougie (1 tick ou 4 ticks dessous) x objectif 1 ; 1,5 ; 2 ; 3 ; 5 R ou aucun (12)",
+  "T4_poc_R": "stop 1 tick sous la ligne du POC x objectif 1 ; 1,5 ; 2 ; 3 ; 5 R ou aucun (6)",
+  "T5_trailing_atr": "stop suiveur a 0,5 ; 1 ; 1,5 ; 2 ; 3 ATR du meilleur prix (5)",
+  "T6_trailing_points": "stop suiveur a 5, 10, 15, 20, 30 points (5)",
+  "T7_trailing_bougie": "stop au bas de la bougie precedente, mis a jour a chaque cloture, depart sous la bougie du signal ; objectif aucun, 2 R, 3 R (3)",
+  "T8_breakeven": "stop sous la bougie, au prix d'entree apres +1 R, objectif 2, 3, 5 R ou aucun (4) ; stop 1 ATR, a l'entree apres +1 ATR, objectif 2, 3 ATR ou aucun (3)",
+  "T9_temps": "sortie a la cloture de la N-ieme bougie, N = 1, 2, 3, 5, 10, 15, 30, ou fin de seance, sans stop ou avec stop de secours 2 ATR (16)",
+  "T10_fixe_ou_atr_30min": "T1 et T2 avec une sortie au temps apres 15 bougies (60)",
+  "all": "flat 15:55 (13:10 demi-seance). Total 174 sorties (T4 calcule pour chaque taille de ligne).",
+  "fills": "stop : au niveau du stop - 1 tick (ou a l'ouverture de la barre - 1 tick si elle ouvre au-dela) ; objectif : ordre limite rempli au prix de l'objectif seulement si le marche le depasse d'au moins 1 tick ; sortie au temps et flat : premiere barre apres la decision + 1 s, - 1 tick. Si stop et objectif sont touches dans la meme barre : stop d'abord.",
+  "trailing_detail": "le meilleur prix est le plus haut des barres DEJA terminees (une barre range ne dit pas l'ordre haut / bas a l'interieur)"
+ },
+ "costs": {
+  "base": "MNQ : 1 tick (0,25 point = 0,50 $) par ordre au marche ou stop, 1,50 $ de commission aller-retour (0,75 point). PnL en points pour 1 MNQ.",
+  "stress": "2 ticks par ordre ; et couts NQ mini (commission ~4,50 $ pour 20 $ par point) en information"
+ },
+ "grid_count": "8 672 signaux x 174 sorties = 1 508 928 reglages",
+ "statistics": {
+  "evaluable": "au moins 50 trades en decouverte",
+  "null_test": "2000 tirages, graine 29. Une piece par jour de decouverte : si pile, TOUS les reglages prennent ce jour-la la sequence MIROIR (memes entrees, sens oppose, memes distances de stop et d'objectif, trailing en miroir).",
+  "per_cell_p": "part des tirages ou le meilleur t de la cellule depasse le meilleur t reel ; Benjamini-Hochberg sur les 16 cellules",
+  "global": "nombre de reglages avec t > 2 et meilleur t, contre le hasard",
+  "deflated_sharpe": "meilleur reglage, N = reglages evaluables et N effectif deduit du hasard",
+  "selection": "decouverte seulement : dans chaque cellule, meilleur t lisse = moyenne du voisinage dans la grille de la sortie (TP x SL pour T1, T2, T10 ; parametre voisin pour les autres), le signal fixe ; stabilite = 3 blocs de decouverte sur 4 positifs",
+  "to_validation": "officiel : p BH < 0,05, reglage stable, moyenne > 0. Sinon, pour information seulement, les 3 meilleures cellules par t lisse (ne peuvent pas etre CONFIRMEES)."
+ },
+ "reference": "meme cote, meme sortie, meme fenetre, entree a CHAQUE cloture de bougie de 2 min (une position a la fois). Dit si le footprint apporte plus que la sortie et la derive du marche.",
+ "verdicts_validation": {
+  "CONFIRME": "officiel, moyenne > 0, t > 2, moyenne > reference",
+  "A_SURVEILLER": "moyenne > 0 et t >= 1 (ou t > 2 sans battre la reference, ou selection pour information)",
+  "REJETE": "sinon"
+ },
+ "holdout_verdict": "TIENT si moyenne > 0 et moyenne > moyenne de validation - 2 x ecart-type / racine(n)",
+ "descriptive_discovery_only": "frequence des signaux ; rendement moyen apres le signal (1 a 30 bougies) contre toutes les bougies de la meme fenetre ; analyses separees absorption (delta et imbalances vendeurs dans la meche) et exhaustion (peu de volume aux extremes) ; qualite de la reconstruction",
+ "robustness_selected_only": "delai 1 a 5 s ; 2 ticks ; couts NQ mini ; objectif rempli au toucher ; autres methodes de reconstruction ; par annee, par fenetre",
+ "checks": "recodage a la main du meilleur reglage (sans lib/ ni pre_open/), compare trade par trade",
+ "forbidden_after_results": "changer les seuils, les sorties, les couts, les fenetres, la methode de reconstruction choisie ; retirer des jours ; ajouter un filtre, sauf amendement date avant de regarder.",
+ "amendments": []
+}

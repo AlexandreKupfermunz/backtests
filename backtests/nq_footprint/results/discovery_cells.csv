@@ -1,0 +1,17 @@
+cell,signals,configs,evaluable,best_t_raw,p_null,share_evaluable_mean>0,sel_sig,sel_exit_id,sel_exit,sel_smoothed_t,sel_t,sel_n,sel_mean_pts,sel_positive_blocks,sel_family,sel_side,sel_r_ticks,sel_va_pct,sel_pos,sel_va_width_atr,sel_window,sel_filter,p_BH,to_validation
+A_geometrie|long,640,111360,71852,3.0840,0.7365,0.0967,342,94,T10_atr_30min TP 0.5 SL 3.0 ATR,1.9140,3.0840,68,7.1838,4,A_geometrie,1,4,50,q33,0.2500,midday,aucun,0.8811,
+A_geometrie|short,640,111360,78523,3.5696,0.4200,0.1924,4811,94,T10_atr_30min TP 0.5 SL 3.0 ATR,3.0061,2.4983,618,1.8629,4,A_geometrie,-1,4,60,body,0.5000,afternoon,aucun,0.8811,
+B_delta_bougie|long,384,66816,31080,3.1201,0.6425,0.1901,853,160,T9_temps 3 bougies stop2ATR 0,2.5619,2.4846,104,4.7188,3,B_delta_bougie,1,4,60,mid,inf,midday,confirmation d>=0.05,0.8811,
+B_delta_bougie|short,384,66816,32806,4.2709,0.1745,0.2665,5293,93,T10_atr_30min TP 0.5 SL 2.0 ATR,3.1869,2.5883,66,3.7765,3,B_delta_bougie,-1,4,70,body,inf,afternoon,confirmation d>=0.05,0.8811,info (top 3)
+C_delta_va|long,384,66816,31976,3.7256,0.3765,0.1758,1237,94,T10_atr_30min TP 0.5 SL 3.0 ATR,3.1547,3.7256,79,5.3544,3,C_delta_va,1,4,60,mid,inf,midday,confirmation d>=0.05,0.8811,info (top 3)
+C_delta_va|short,384,66816,33829,3.1327,0.7710,0.2624,5420,34,T2_atr TP 0.5 SL 3.0 ATR,2.5924,2.3742,308,2.4253,4,C_delta_va,-1,1,60,body,inf,afternoon,confirmation d>=0.00,0.8811,
+D_absorption_meche|long,384,66816,28784,3.0323,0.5095,0.1528,1620,44,T2_atr TP 1.5 SL 3.0 ATR,1.7753,2.0307,86,7.1047,4,D_absorption_meche,1,4,60,mid,inf,midday,"delta meche <= -0.2 vol meche, meche >= 10%",0.8811,
+D_absorption_meche|short,384,66816,32174,3.8117,0.2125,0.1901,5786,59,T2_atr TP 5.0 SL 3.0 ATR,2.6227,2.3070,102,20.6127,2,D_absorption_meche,-1,1,60,body,inf,open,"delta meche <= -0.1 vol meche, meche >= 10%",0.8811,
+E_exhaustion|long,288,50112,41146,3.3086,0.5165,0.0984,2008,109,T10_atr_30min TP 2.0 SL 3.0 ATR,1.6678,1.8394,143,5.3794,4,E_exhaustion,1,4,70,body,inf,pre,1 ligne(s) extreme(s) <= 1% du volume,0.8811,
+E_exhaustion|short,288,50112,42201,3.3251,0.4730,0.2287,6336,49,T2_atr TP 2.0 SL 3.0 ATR,2.6612,2.9245,50,29.7300,3,E_exhaustion,-1,4,70,mid,inf,midday,2 ligne(s) extreme(s) <= 2% du volume,0.8811,
+F_imbalances|long,1728,300672,106209,4.4856,0.7020,0.2148,2876,34,T2_atr TP 0.5 SL 3.0 ATR,3.5041,4.4632,63,6.6389,4,F_imbalances,1,1,80,body,inf,midday,imb absorption bougie >= 3 ratio 3,0.8811,info (top 3)
+F_imbalances|short,1728,300672,108269,4.3909,0.7175,0.2755,7413,34,T2_atr TP 0.5 SL 3.0 ATR,2.9068,3.3871,235,2.8468,4,F_imbalances,-1,4,60,mid,inf,afternoon,imb confirmation va >= 1 ratio 4,0.8811,
+G_volume|long,288,50112,36318,2.5621,0.9335,0.2212,3934,137,T4_poc_R TP aucun,1.9454,2.4425,154,15.7857,4,G_volume,1,1,80,body,inf,open,volume bougie >= 1.0 x moyenne 20,0.9335,
+G_volume|short,288,50112,32689,2.3021,0.9245,0.1893,8158,29,T1_fixe TP 50 SL 30 pts,1.6806,1.3390,67,6.3993,3,G_volume,-1,1,60,mid,inf,midday,volume bougie >= 2.0 x moyenne 20,0.9335,
+H_forme|long,240,41760,31666,2.8621,0.7330,0.1338,4238,88,T10_fixe_30min TP 50 SL 20 pts,1.5624,1.6005,61,5.5902,4,H_forme,1,4,60,body,inf,pre,amplitude >= 1.5 ATR,0.8811,
+H_forme|short,240,41760,31782,3.2218,0.4265,0.2371,8478,39,T2_atr TP 1.0 SL 3.0 ATR,2.7676,3.2218,213,8.2230,4,H_forme,-1,1,70,mid,inf,open,amplitude >= 1.0 ATR,0.8811,
