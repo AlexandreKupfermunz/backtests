@@ -1,0 +1,153 @@
+cell,period,scenario,trades,mean_usd,total_usd,t
+D2|laggard|nq_strong,discovery,"base (1 s, 1 tick)",61,238.6639,14558.5000,2.9202
+D2|laggard|nq_strong,discovery,2 ticks par ordre,61,226.2705,13802.5000,2.7619
+D2|laggard|nq_strong,discovery,delai 2 s,61,244.0164,14885.0000,2.9935
+D2|laggard|nq_strong,discovery,delai 3 s,61,242.3443,14783.0000,2.9370
+D2|laggard|nq_strong,discovery,delai 5 s,61,245.9754,15004.5000,2.9780
+D2|laggard|nq_strong,discovery,sans les jours ES_4R,55,250.4591,13775.2500,2.7926
+D2|laggard|nq_strong,discovery,jours ES_4R seulement,6,130.5417,783.2500,1.0313
+D2|laggard|nq_strong,discovery,annee 2024,38,88.6645,3369.2500,1.4636
+D2|laggard|nq_strong,discovery,annee 2025,23,486.4891,11189.2500,2.6525
+D2|laggard|nq_strong,discovery,signal 14h,61,238.6639,14558.5000,2.9202
+D2|laggard|nq_strong,validation,"base (1 s, 1 tick)",46,-72.8043,-3349.0000,-0.8271
+D2|laggard|nq_strong,validation,2 ticks par ordre,46,-88.2717,-4060.5000,-1.0053
+D2|laggard|nq_strong,validation,delai 2 s,46,-64.8533,-2983.2500,-0.7306
+D2|laggard|nq_strong,validation,delai 3 s,46,-65.3859,-3007.7500,-0.7318
+D2|laggard|nq_strong,validation,delai 5 s,46,-67.7663,-3117.2500,-0.7605
+D2|laggard|nq_strong,validation,sans les jours ES_4R,29,18.5948,539.2500,0.1693
+D2|laggard|nq_strong,validation,jours ES_4R seulement,17,-228.7206,-3888.2500,-1.5962
+D2|laggard|nq_strong,validation,annee 2025,15,-61.1167,-916.7500,-0.5690
+D2|laggard|nq_strong,validation,annee 2026,31,-78.4597,-2432.2500,-0.6485
+D2|laggard|nq_strong,validation,signal 14h,46,-72.8043,-3349.0000,-0.8271
+R30|laggard|nq_strong,discovery,"base (1 s, 1 tick)",291,108.3110,31518.5000,3.1080
+R30|laggard|nq_strong,discovery,2 ticks par ordre,291,96.3866,28048.5000,2.7646
+R30|laggard|nq_strong,discovery,delai 2 s,290,108.0336,31329.7500,3.0916
+R30|laggard|nq_strong,discovery,delai 3 s,290,106.8431,30984.5000,3.0668
+R30|laggard|nq_strong,discovery,delai 5 s,291,99.6950,29011.2500,2.8798
+R30|laggard|nq_strong,discovery,sans les jours ES_4R,240,104.7875,25149.0000,2.6650
+R30|laggard|nq_strong,discovery,jours ES_4R seulement,51,124.8922,6369.5000,1.6983
+R30|laggard|nq_strong,discovery,annee 2024,156,105.4936,16457.0000,2.4399
+R30|laggard|nq_strong,discovery,annee 2025,135,111.5667,15061.5000,1.9826
+R30|laggard|nq_strong,discovery,signal 09h,173,108.0954,18700.5000,2.3974
+R30|laggard|nq_strong,discovery,signal 10h,118,108.6271,12818.0000,1.9695
+R30|laggard|nq_strong,validation,"base (1 s, 1 tick)",184,-30.2772,-5571.0000,-0.7510
+R30|laggard|nq_strong,validation,2 ticks par ordre,184,-42.0625,-7739.5000,-1.0434
+R30|laggard|nq_strong,validation,delai 2 s,183,-26.3019,-4813.2500,-0.6498
+R30|laggard|nq_strong,validation,delai 3 s,182,-27.8530,-5069.2500,-0.6840
+R30|laggard|nq_strong,validation,delai 5 s,183,-27.9194,-5109.2500,-0.6917
+R30|laggard|nq_strong,validation,sans les jours ES_4R,94,-69.1011,-6495.5000,-1.3361
+R30|laggard|nq_strong,validation,jours ES_4R seulement,90,10.2722,924.5000,0.1650
+R30|laggard|nq_strong,validation,annee 2025,70,-59.8786,-4191.5000,-1.3045
+R30|laggard|nq_strong,validation,annee 2026,114,-12.1009,-1379.5000,-0.2060
+R30|laggard|nq_strong,validation,signal 09h,110,-33.8227,-3720.5000,-0.6862
+R30|laggard|nq_strong,validation,signal 10h,74,-25.0068,-1850.5000,-0.3633
+R5|leader|nq_strong,discovery,"base (1 s, 1 tick)",53,307.5708,16301.2500,3.0388
+R5|leader|nq_strong,discovery,2 ticks par ordre,53,302.0047,16006.2500,2.9869
+R5|leader|nq_strong,discovery,delai 2 s,53,305.4858,16190.7500,3.0581
+R5|leader|nq_strong,discovery,delai 3 s,53,287.6462,15245.2500,2.8954
+R5|leader|nq_strong,discovery,delai 5 s,53,269.1934,14267.2500,2.7543
+R5|leader|nq_strong,discovery,sans les jours ES_4R,50,314.3450,15717.2500,2.9841
+R5|leader|nq_strong,discovery,jours ES_4R seulement,3,194.6667,584.0000,0.4750
+R5|leader|nq_strong,discovery,annee 2024,35,113.7643,3981.7500,0.9975
+R5|leader|nq_strong,discovery,annee 2025,18,684.4167,12319.5000,4.0166
+R5|leader|nq_strong,discovery,signal 09h,30,380.2583,11407.7500,2.6104
+R5|leader|nq_strong,discovery,signal 10h,23,212.7609,4893.5000,1.5604
+R5|leader|nq_strong,validation,"base (1 s, 1 tick)",53,42.3679,2245.5000,0.4112
+R5|leader|nq_strong,validation,2 ticks par ordre,53,37.5377,1989.5000,0.3642
+R5|leader|nq_strong,validation,delai 2 s,53,40.8491,2165.0000,0.3951
+R5|leader|nq_strong,validation,delai 3 s,53,39.1604,2075.5000,0.3813
+R5|leader|nq_strong,validation,delai 5 s,53,33.2830,1764.0000,0.3320
+R5|leader|nq_strong,validation,sans les jours ES_4R,20,81.0750,1621.5000,0.5471
+R5|leader|nq_strong,validation,jours ES_4R seulement,33,18.9091,624.0000,0.1345
+R5|leader|nq_strong,validation,annee 2025,19,-78.4737,-1491.0000,-0.4163
+R5|leader|nq_strong,validation,annee 2026,34,109.8971,3736.5000,0.9016
+R5|leader|nq_strong,validation,signal 09h,34,-26.5441,-902.5000,-0.2234
+R5|leader|nq_strong,validation,signal 10h,19,165.6842,3148.0000,0.8509
+R15|pair|es_strong,discovery,"base (1 s, 1 tick)",55,49.8273,2740.5000,1.9655
+R15|pair|es_strong,discovery,2 ticks par ordre,55,31.3273,1723.0000,1.2326
+R15|pair|es_strong,discovery,delai 2 s,55,50.9136,2800.2500,2.0883
+R15|pair|es_strong,discovery,delai 3 s,55,50.8091,2794.5000,2.0968
+R15|pair|es_strong,discovery,delai 5 s,55,48.4227,2663.2500,1.9830
+R15|pair|es_strong,discovery,ES remplie 1 s apres NQ,55,46.6227,2564.2500,1.8767
+R15|pair|es_strong,discovery,NQ remplie 1 s apres ES,55,54.1182,2976.5000,2.1070
+R15|pair|es_strong,discovery,ES remplie 3 s apres NQ,55,44.2364,2433.0000,1.7573
+R15|pair|es_strong,discovery,NQ remplie 3 s apres ES,55,54.2636,2984.5000,1.9561
+R15|pair|es_strong,discovery,ES remplie 5 s apres NQ,55,44.2364,2433.0000,1.6789
+R15|pair|es_strong,discovery,NQ remplie 5 s apres ES,55,47.7545,2626.5000,1.6520
+R15|pair|es_strong,discovery,jambe ES ratee (30 s),55,54.8500,3016.7500,1.7782
+R15|pair|es_strong,discovery,jambe ratee 10 % du temps,55,50.3295,2768.1250,1.9822
+R15|pair|es_strong,discovery,2 MNQ (pnl x 2 pour comparer),55,48.5727,2671.5000,1.9370
+R15|pair|es_strong,discovery,meilleure paire entiere (pnl x 4/a),55,49.2137,2706.7524,1.9148
+R15|pair|es_strong,discovery,version points,38,85.7895,3260.0000,3.5439
+R15|pair|es_strong,discovery,sans les jours ES_4R,54,48.6481,2627.0000,1.8858
+R15|pair|es_strong,discovery,jours ES_4R seulement,1,113.5000,113.5000,
+R15|pair|es_strong,discovery,annee 2024,37,55.4730,2052.5000,1.7354
+R15|pair|es_strong,discovery,annee 2025,18,38.2222,688.0000,0.9065
+R15|pair|es_strong,discovery,signal 08h,36,31.0694,1118.5000,1.1057
+R15|pair|es_strong,discovery,signal 09h,19,85.3684,1622.0000,1.6856
+R15|pair|es_strong,validation,"base (1 s, 1 tick)",39,-13.1026,-511.0000,-0.3915
+R15|pair|es_strong,validation,2 ticks par ordre,39,-32.1026,-1252.0000,-0.9591
+R15|pair|es_strong,validation,delai 2 s,39,-16.3205,-636.5000,-0.4809
+R15|pair|es_strong,validation,delai 3 s,39,-19.6154,-765.0000,-0.5884
+R15|pair|es_strong,validation,delai 5 s,39,-26.1795,-1021.0000,-0.7873
+R15|pair|es_strong,validation,ES remplie 1 s apres NQ,39,-15.6026,-608.5000,-0.4574
+R15|pair|es_strong,validation,NQ remplie 1 s apres ES,39,-13.8205,-539.0000,-0.4130
+R15|pair|es_strong,validation,ES remplie 3 s apres NQ,39,-18.2949,-713.5000,-0.5372
+R15|pair|es_strong,validation,NQ remplie 3 s apres ES,39,-17.3590,-677.0000,-0.5223
+R15|pair|es_strong,validation,ES remplie 5 s apres NQ,39,-12.1410,-473.5000,-0.3502
+R15|pair|es_strong,validation,NQ remplie 5 s apres ES,39,-27.3590,-1067.0000,-0.8026
+R15|pair|es_strong,validation,jambe ES ratee (30 s),39,-24.4487,-953.5000,-0.7232
+R15|pair|es_strong,validation,jambe ratee 10 % du temps,39,-14.2372,-555.2500,-0.4279
+R15|pair|es_strong,validation,2 MNQ (pnl x 2 pour comparer),39,-13.1026,-511.0000,-0.3915
+R15|pair|es_strong,validation,meilleure paire entiere (pnl x 4/a),39,-12.6546,-493.5286,-0.3750
+R15|pair|es_strong,validation,version points,47,-33.9734,-1596.7500,-0.9256
+R15|pair|es_strong,validation,sans les jours ES_4R,17,-48.2647,-820.5000,-1.0379
+R15|pair|es_strong,validation,jours ES_4R seulement,22,14.0682,309.5000,0.2973
+R15|pair|es_strong,validation,annee 2025,18,-20.6667,-372.0000,-0.4269
+R15|pair|es_strong,validation,annee 2026,21,-6.6190,-139.0000,-0.1398
+R15|pair|es_strong,validation,signal 08h,30,8.0333,241.0000,0.2538
+R15|pair|es_strong,validation,signal 09h,9,-83.5556,-752.0000,-0.8295
+R1|pair|es_strong,discovery,"base (1 s, 1 tick)",106,37.7712,4003.7500,2.6784
+R1|pair|es_strong,discovery,2 ticks par ordre,106,16.4363,1742.2500,1.1650
+R1|pair|es_strong,discovery,delai 2 s,106,33.6651,3568.5000,2.5534
+R1|pair|es_strong,discovery,delai 3 s,106,31.6061,3350.2500,2.3987
+R1|pair|es_strong,discovery,delai 5 s,106,31.7547,3366.0000,2.3590
+R1|pair|es_strong,discovery,ES remplie 1 s apres NQ,106,48.5142,5142.5000,2.1061
+R1|pair|es_strong,discovery,NQ remplie 1 s apres ES,106,22.9222,2429.7500,1.2144
+R1|pair|es_strong,discovery,ES remplie 3 s apres NQ,106,43.5849,4620.0000,1.7076
+R1|pair|es_strong,discovery,NQ remplie 3 s apres ES,106,23.4316,2483.7500,1.1105
+R1|pair|es_strong,discovery,ES remplie 5 s apres NQ,106,46.5212,4931.2500,1.6817
+R1|pair|es_strong,discovery,NQ remplie 5 s apres ES,106,25.3184,2683.7500,1.0750
+R1|pair|es_strong,discovery,jambe ES ratee (30 s),106,44.3042,4696.2500,1.3328
+R1|pair|es_strong,discovery,jambe ratee 10 % du temps,106,38.4245,4073.0000,2.6792
+R1|pair|es_strong,discovery,2 MNQ (pnl x 2 pour comparer),106,30.5000,3233.0000,1.7026
+R1|pair|es_strong,discovery,meilleure paire entiere (pnl x 4/a),106,36.6689,3886.9000,2.6341
+R1|pair|es_strong,discovery,version points,112,26.5580,2974.5000,1.8260
+R1|pair|es_strong,discovery,sans les jours ES_4R,100,41.5975,4159.7500,2.8024
+R1|pair|es_strong,discovery,jours ES_4R seulement,6,-26.0000,-156.0000,-1.8163
+R1|pair|es_strong,discovery,annee 2024,51,43.4118,2214.0000,1.6431
+R1|pair|es_strong,discovery,annee 2025,55,32.5409,1789.7500,2.7040
+R1|pair|es_strong,discovery,signal 08h,84,29.4375,2472.7500,1.7172
+R1|pair|es_strong,discovery,signal 09h,22,69.5909,1531.0000,4.0497
+R1|pair|es_strong,validation,"base (1 s, 1 tick)",83,-97.2259,-8069.7500,-2.0215
+R1|pair|es_strong,validation,2 ticks par ordre,83,-119.1175,-9886.7500,-2.4758
+R1|pair|es_strong,validation,delai 2 s,83,-99.7952,-8283.0000,-2.0403
+R1|pair|es_strong,validation,delai 3 s,83,-104.5030,-8673.7500,-2.1220
+R1|pair|es_strong,validation,delai 5 s,83,-102.6355,-8518.7500,-2.1195
+R1|pair|es_strong,validation,ES remplie 1 s apres NQ,83,-99.7711,-8281.0000,-2.0247
+R1|pair|es_strong,validation,NQ remplie 1 s apres ES,83,-97.2500,-8071.7500,-2.0195
+R1|pair|es_strong,validation,ES remplie 3 s apres NQ,83,-107.2861,-8904.7500,-2.1218
+R1|pair|es_strong,validation,NQ remplie 3 s apres ES,83,-89.4428,-7423.7500,-1.9081
+R1|pair|es_strong,validation,ES remplie 5 s apres NQ,83,-108.1898,-8979.7500,-2.1475
+R1|pair|es_strong,validation,NQ remplie 5 s apres ES,83,-93.4187,-7753.7500,-1.9874
+R1|pair|es_strong,validation,jambe ES ratee (30 s),83,-89.8765,-7459.7500,-1.7638
+R1|pair|es_strong,validation,jambe ratee 10 % du temps,83,-96.4910,-8008.7500,-1.9988
+R1|pair|es_strong,validation,2 MNQ (pnl x 2 pour comparer),83,-107.2590,-8902.5000,-1.9903
+R1|pair|es_strong,validation,meilleure paire entiere (pnl x 4/a),83,-102.6392,-8519.0500,-2.0594
+R1|pair|es_strong,validation,version points,99,-70.7348,-7002.7500,-1.8489
+R1|pair|es_strong,validation,sans les jours ES_4R,27,-103.1481,-2785.0000,-0.9053
+R1|pair|es_strong,validation,jours ES_4R seulement,56,-94.3705,-5284.7500,-2.0344
+R1|pair|es_strong,validation,annee 2025,33,-80.7121,-2663.5000,-1.3680
+R1|pair|es_strong,validation,annee 2026,50,-108.1250,-5406.2500,-1.5416
+R1|pair|es_strong,validation,signal 08h,60,-105.3375,-6320.2500,-1.6756
+R1|pair|es_strong,validation,signal 09h,23,-76.0652,-1749.5000,-1.2978

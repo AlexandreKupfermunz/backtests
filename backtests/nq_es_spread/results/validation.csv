@@ -1,0 +1,11 @@
+cell,why,period,version,W,k,window,target,stop,time,trades,days_in_period,mean_usd,sd_usd,t,total_usd,win_rate,usd_per_day,trades_per_day,max_drawdown_usd,worst_day_usd,best_day_usd,reference_mean_usd,beats_reference,verdict
+D2|laggard|nq_strong,info (top 3),discovery,bg,60,1.0000,afternoon,half,z_k+1,eod,61,376,238.6639,638.3309,2.9202,14558.5000,0.5574,38.7194,0.1622,-1092.0000,-466.0000,3292.0000,-23.8861,True,
+D2|laggard|nq_strong,info (top 3),validation,bg,60,1.0000,afternoon,half,z_k+1,eod,46,201,-72.8043,596.9857,-0.8271,-3349.0000,0.4348,-16.6617,0.2289,-5158.0000,-2052.0000,1290.0000,-28.0697,False,REJETE
+R30|laggard|nq_strong,info (top 3),discovery,b1,20,1.0000,open,zero,dollar,eod,291,376,108.3110,594.4869,3.1080,31518.5000,0.3711,83.8258,0.7739,-3494.0000,-1912.0000,2938.5000,-15.0729,True,
+R30|laggard|nq_strong,info (top 3),validation,b1,20,1.0000,open,zero,dollar,eod,184,201,-30.2772,546.8382,-0.7510,-5571.0000,0.2989,-27.7164,0.9154,-9670.0000,-1307.0000,1993.5000,-16.5670,False,REJETE
+R5|leader|nq_strong,info (top 3),discovery,b1,120,3.0000,open,zero,none,30,53,376,307.5708,736.8640,3.0388,16301.2500,0.6604,43.3544,0.1410,-1648.0000,-1286.0000,2626.0000,-15.3120,True,
+R5|leader|nq_strong,info (top 3),validation,b1,120,3.0000,open,zero,none,30,53,201,42.3679,750.0484,0.4112,2245.5000,0.5660,11.1716,0.2637,-4290.0000,-3242.0000,3082.0000,-20.3830,True,REJETE
+R15|pair|es_strong,"info (amendement 1, paire)",discovery,b1,120,3.0000,preopen,zero,none,30,55,376,49.8273,188.0096,1.9655,2740.5000,0.5818,7.2886,0.1463,-552.0000,-407.0000,1421.2500,-34.7530,True,
+R15|pair|es_strong,"info (amendement 1, paire)",validation,b1,120,3.0000,preopen,zero,none,30,39,201,-13.1026,209.0213,-0.3915,-511.0000,0.5128,-2.5423,0.1940,-1179.5000,-520.5000,498.0000,-35.0183,True,REJETE
+R1|pair|es_strong,"info (amendement 1, paire)",discovery,bg,120,3.0000,preopen,half,none,eod,106,376,37.7712,145.1880,2.6784,4003.7500,0.6887,10.6483,0.2819,-912.7500,-900.0000,847.7500,-39.7208,True,
+R1|pair|es_strong,"info (amendement 1, paire)",validation,bg,120,3.0000,preopen,half,none,eod,83,201,-97.2259,438.1652,-2.0215,-8069.7500,0.5783,-40.1480,0.4129,-8446.5000,-2688.0000,257.0000,-40.3029,False,REJETE

@@ -1,0 +1,39 @@
+{
+ "discovery_days": 376,
+ "daily": {
+  "days": 376,
+  "eg_tstat": -2.6371482964358024,
+  "eg_pvalue": 0.22299308787481842,
+  "eg_beta": 1.2046605659291951,
+  "johansen_trace_r0": 11.544141864502048,
+  "johansen_trace_r0_crit_95": 15.4943,
+  "johansen_trace_r1": 3.0712202881378747,
+  "johansen_trace_r1_crit_95": 3.8415,
+  "daily_resid_ar1": 0.9659413583222327,
+  "daily_resid_half_life_days": 20.003005149639982,
+  "multi_day_autocorr": [
+   {
+    "D_days": 1,
+    "corr_next_D_days": 0.03925978110556007,
+    "n": 374
+   },
+   {
+    "D_days": 2,
+    "corr_next_D_days": 0.08176048589481244,
+    "n": 372
+   },
+   {
+    "D_days": 3,
+    "corr_next_D_days": 0.008206239317259587,
+    "n": 370
+   },
+   {
+    "D_days": 5,
+    "corr_next_D_days": -0.07233397022929182,
+    "n": 366
+   }
+  ]
+ },
+ "beta30_bg_W60_median_discovery": 1.269193249889599,
+ "seconds": 10
+}

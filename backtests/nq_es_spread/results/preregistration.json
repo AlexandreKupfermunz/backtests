@@ -1,0 +1,181 @@
+{
+ "written_at": "2026-11-19T17:20:00+01:00",
+ "rule": "Ecrit AVANT tout resultat (descriptif ou strategie) sur l'ecart NQ/ES. Seuls des controles de donnees ont ete faits avant (fichiers ajustes ou non, decalages de roll). Tout changement ensuite = amendement date dans 'amendments', ecrit AVANT de regarder les resultats concernes.",
+ "question": "Quand NQ et ES s'ecartent plus que ce que leur relation habituelle explique, l'ecart converge-t-il assez souvent et assez vite pour etre rentable apres couts ? A partir de quel seuil |z|, pour quel horizon ?",
+ "already_known_not_to_rediscover": [
+  "Aucun des deux marches n'a d'avance exploitable a la minute (correlation decalee 1 a 5 min entre -0,04 et +0,02). Avance d'environ 1 s dans les deux sens.",
+  "Force relative 09:00-09:30 (z NQ - z ES) contre rendement de NQ - beta.ES de 09:30 a 10:00 / 10:30 / 15:55 : correlation -0,04 a -0,06 (t ~ -1), non significatif, sur la decouverte.",
+  "Variante 'fader la force relative a 09:30' sur le NQ seul regardee en validation (+0,10R, rejetee). La validation n'est donc PAS vierge pour l'horizon BOX (09:00-09:30) en une jambe NQ. Toute validation de l'horizon BOX sera marquee 'validation deja vue en partie'."
+ ],
+ "data": {
+  "NQ": "pre_open_backtest/data_cache/nq_fresh/NQ1000D_ny.parquet (NQ_4R_1000D, barres range 4 ticks, contrat continu ajuste de facon additive, heure de New York)",
+  "ES": "pre_open_backtest/data_cache/multi/ES_ny.parquet (ES_1R 1 tick, ES_4R 4 ticks dans les trous de ES_1R ; colonne src)",
+  "NQ_raw_reference": "pre_open_backtest/data_cache/multi/raw_NQ_1min.parquet (NQ 1 min NON ajuste, heure de Bruxelles) : sert seulement a retrouver le vrai niveau du NQ",
+  "common_days": "jours de trading Globex (18:00 la veille -> 17:00) presents sur les deux marches, du 2024-02-26 au 2026-11-17"
+ },
+ "data_fixes_before_any_result": {
+  "1_nq_level": "Prix vrai NQ = prix ajuste - decalage du jour. Decalage = mediane par jour de (NQ ajuste - NQ_1min non ajuste), arrondie a la valeur de la periode de roll. Trou de NQ_1min (2026-04-11 -> 2026-09-11) : 590 points jusqu'au roll de juin 2026 (jour 2026-06-15), puis ecart du roll de septembre 2026 estime (les deux ecarts de 2026 repartis au prorata du prix, meme fraction), 0 depuis le 2026-09-14.",
+  "2_es_level": "ES verifie : contrat continu ajuste (aucun saut de ~1 % aux rolls trimestriels, ni a la reouverture de 18:00, ni dans une seance ; seuls sauts > 0,35 % : week-end des tarifs d'avril 2025 et une semaine manquante en mars 2026). Il n'existe pas de fichier ES non ajuste. Ecart de chaque roll ES = prix ES vrai x (fraction de l'ecart NQ au meme roll - delta). delta (ecart de dividende S&P 500 vs Nasdaq 100 sur un trimestre) est cale par moindres carres sur 3 clotures connues du S&P 500 (5069,53 le 2024-02-26, 5881,63 le 2024-12-31, 6204,95 le 2025-06-30) plus la base de portage jusqu'a l'echeance. Les ecarts residuels aux 3 ancres sont publies. Erreur attendue < 0,5 % sur le niveau, donc < 0,5 % relatif sur un rendement.",
+  "3_returns": "Rendement entre A et t = log(1 + (P_ajuste(t) - P_ajuste(A)) / P_vrai(A)). Les differences de prix ajustes ne contiennent aucun saut de roll, donc aucun calcul ne traverse un roll sans correction. Dans une meme journee Globex, c'est log(P_vrai(t) / P_vrai(A)).",
+  "4_alignment": "Grille commune : dernier prix connu a chaque minute (18:00 -> 16:59) et a chaque seconde (08:00:00 -> 16:00:00). Dernier prix connu a l'instant T = ouverture de la derniere barre range commencee a T ou avant (ts = debut de barre). Signaux sur la grille minute seulement (la correlation a 1 s n'est que 0,61-0,73 : bruit de microstructure). Remplissages : ouverture de la PREMIERE barre qui commence a T + delai ou apres (un vrai prix apres l'ordre, jamais un prix passe).",
+  "5_es_4r": "Jours ou l'ES vient de ES_4R (src = 1, 2025-06-02 -> 2025-09-12 et 2025-10-24 -> 2026-03-13) : prix connu a +/- 1 point ES pres au lieu de 0,25. Signale partout, et resultats refaits sans ces jours pour les reglages selectionnes.",
+  "6_calendar": "Exclus : jours feries NYSE (config.NYSE_HOLIDAYS). Demi-seances (sessions.US_EARLY_CLOSES) : entrees jusqu'a 12:55, flat 13:10. Pause 17:00-18:00 jamais traversee par un horizon intrajournalier. Jour exclu si un trou de plus de 60 min entre deux barres d'un des deux marches entre 08:00 et le flat, ou si une des deux series n'a pas de barre avant 08:00 ou apres le flat. Horizon 'depuis 18:00' : jour exclu si la premiere barre d'un marche arrive apres 18:15."
+ },
+ "calendar": {
+  "discovery": [
+   "2024-02-26",
+   "2025-08-25"
+  ],
+  "validation": [
+   "2025-08-26",
+   "2026-06-23"
+  ],
+  "holdout": [
+   "2026-06-24",
+   "fin des donnees"
+  ],
+  "holdout_rule": "jamais calcule pour une etude NQ/ES. Ouvert une seule fois, a la fin, seulement pour un reglage CONFIRME en validation.",
+  "estimation_windows": "beta et sigma utilisent les W jours d'analyse PRECEDENTS (jamais le jour en cours). S'il y a moins de W jours passes, tous les jours passes disponibles, avec un minimum de 20 jours (sinon pas de signal)."
+ },
+ "definitions": {
+  "returns": "r_NQ(t, h) et r_ES(t, h) : rendements log de t-h a t (formule de data_fixes 3).",
+  "residual": "e = r_NQ - beta . r_ES",
+  "versions": {
+   "b1": "beta = 1 (simple difference de %), taille de couverture = notionnels egaux",
+   "bg": "beta glissant global : MCO (avec constante) de r_NQ sur r_ES au meme horizon, toutes les minutes 08:00-16:00 des W jours passes",
+   "bh": "beta glissant par heure : meme regression, seulement sur la tranche d'une heure (08-09, ..., 15-16) qui contient la minute du signal",
+   "points": "version en points : e_pts = dNQ_pts - beta_pts . dES_pts (beta_pts par MCO en points). Partie descriptive et robustesse des reglages selectionnes seulement (pas dans la grille, elle est presque identique a bg a un facteur de prix pres)."
+  },
+  "beta_for_anchored_horizons": "Pour les horizons ancres (depuis 09:30, depuis 18:00, box, jours entiers), bg et bh utilisent le beta de l'horizon 30 min.",
+  "sigma": "Racine de la moyenne des carres (non centree) des residus passes au meme horizon, avec le beta du jour applique aux rendements passes. Horizons glissants : meme tranche de 30 min (08:00-08:30, ...), W jours passes. Horizons ancres : meme minute du jour +/- 2 minutes, W jours passes. Box : une valeur par jour, W jours passes.",
+  "z": "z = e / sigma",
+  "W": [
+   20,
+   60,
+   120
+  ],
+  "anchored_z_for_exits": "Piege evite : avec une fenetre glissante, z revient MECANIQUEMENT a 0 quand le choc sort de la fenetre, meme si les prix ne convergent pas. Donc apres un signal a la minute t0, on suit le residu ANCRE au debut de la fenetre du signal (A = t0 - h pour un horizon glissant, l'ancre fixe sinon), avec beta et sigma geles a t0 : z_anc(t) = [(L_NQ(t) - L_NQ(A)) - beta (L_ES(t) - L_ES(A))] / sigma. z_anc(t0) = z(t0). 'z revient a 0' veut dire que l'ecart de prix entier s'est refermé. C'est exactement ce que gagne une paire. Le z glissant est montre une fois, pour illustrer le piege.",
+  "leader": "Meneur = le marche dont le mouvement sur la fenetre du signal est le plus grand en valeur absolue, en unites de son propre ecart-type passe (meme horizon, meme tranche, W jours). L'autre = retardataire.",
+  "direction": "s = signe de z. s > 0 : le NQ a fait mieux que beta x ES. Trade de convergence : short NQ, long ES. s < 0 : long NQ, short ES."
+ },
+ "horizons": {
+  "R1, R5, R15, R30, R60": "glissants : rendement des h dernieres minutes (h = 1, 5, 15, 30, 60)",
+  "A0930": "depuis 09:30 (ancre = prix connu a 09:30:00). Signaux a partir de 09:31.",
+  "A1800": "depuis la reouverture de 18:00 (ancre = ouverture de la premiere barre de la session)",
+  "BOX": "09:00 -> 09:30, un seul signal par jour a 09:30",
+  "D1, D2, D3, D5": "jour entier : depuis le prix connu a 16:00 de D jours de trading plus tot jusqu'a la minute du signal (traverse la nuit et parfois un roll : corrige par la formule de data_fixes 3). Les trades restent intrajournaliers (flat 15:55). La tenue sur plusieurs jours est etudiee seulement dans la partie descriptive."
+ },
+ "descriptive_discovery_only": {
+  "beta_corr": "beta et correlation des rendements 1, 5 et 15 min par tranche d'une heure (18:00 -> 17:00), et par regime : volatilite haute ou basse (vol realisee RTH du NQ du jour au-dessus ou en dessous de la mediane), jours de CPI (8:30), jours de FOMC (14:00), lendemains de resultats des grosses valeurs tech (MSFT, GOOGL, META, AMZN, AAPL, NVDA ; dates de memoire, +/- 1 jour, descriptif seulement).",
+  "mean_reversion": "AR(1) / Ornstein-Uhlenbeck sur le niveau d'ecart intrajournalier S = L_NQ - beta L_ES echantillonne toutes les 1, 5, 15, 30, 60 min (09:30-16:00, centre par jour) -> demi-vie. Variance ratio VR(q), q = 5, 15, 30, 60, sur les increments de 1 min de S (09:30-16:00). Autocorrelation entre le residu d'une fenetre h et celui de la fenetre suivante. Cointegration des log-prix journaliers (16:00, series continues corrigees des rolls) : Engle-Granger et Johansen, demi-vie journaliere.",
+  "central_table": "Version bg, W = 60 (reglage descriptif fixe a l'avance). Pour chaque horizon et chaque k dans {1 ; 1,5 ; 2 ; 2,5 ; 3} : evenements = minutes 08:00-15:30 ou |z| depasse k alors qu'il etait <= k la minute d'avant. Delai H dans {5, 15, 30, 60 min, fin de seance}. Pour chaque (h, k, H) : nombre d'evenements ; part ou z_anc atteint 0 ; part ou il atteint k/2 ; part ou il atteint k + 1 (l'ecart continue) ; mouvement moyen de l'ecart en sigma, en points NQ equivalents et en $ par paire de micros (4 MNQ contre b MES, brut et apres couts) ; meme chose pour la base 'meme horizon, sans seuil' (toutes les minutes, sens = signe de z). Point mort en $ et en sigma.",
+  "who_converges": "Pour chaque evenement : mouvement du meneur ensuite (positif = il revient) et du retardataire (positif = il rattrape), en points de base et en $, compare a la derive moyenne a la meme heure.",
+  "extra": "Nombre d'evenements par heure avec sigma par tranche contre sigma global, et comparaison bg / points / b1."
+ },
+ "grid": {
+  "cells": "cellule = horizon (12) x type de trade (3 : paire, retardataire seul, meneur seul) x cote (2 : NQ fort s>0, ES fort s<0) = 72 cellules",
+  "trade_types": {
+   "pair": "short le marche fort, long le marche faible (sens de la convergence), a MNQ contre b MES",
+   "laggard": "seulement la jambe du retardataire, dans le sens de la convergence",
+   "leader": "seulement la jambe du meneur, contre son mouvement"
+  },
+  "parameters": {
+   "version": [
+    "b1",
+    "bg",
+    "bh"
+   ],
+   "W_days": [
+    20,
+    60,
+    120
+   ],
+   "k": [
+    1.0,
+    1.5,
+    2.0,
+    2.5,
+    3.0
+   ],
+   "entry_window": {
+    "preopen": "08:00-09:30",
+    "open": "09:30-10:30",
+    "midday": "10:30-14:00",
+    "afternoon": "14:00-15:30"
+   },
+   "entry_window_notes": "heures de cloture de la bougie du signal, [debut, fin). A0930 : pas de preopen (3 fenetres). BOX : seulement 'open' (signal a 09:30).",
+   "target": {
+    "zero": "s . z_anc <= 0",
+    "half": "s . z_anc <= k/2"
+   },
+   "stop": {
+    "none": "pas de stop",
+    "z_k+1": "s . z_anc >= k + 1 a une cloture de minute",
+    "z_k+2": "s . z_anc >= k + 2 a une cloture de minute",
+    "dollar": "perte latente >= 1 sigma en $ (sigma x notionnel de la jambe NQ), verifiee a chaque seconde"
+   },
+   "time_exit_min": [
+    5,
+    15,
+    30,
+    60,
+    "fin de seance"
+   ]
+  },
+  "count": "10 horizons x 7200 + A0930 5400 + BOX 1800, par type et cote : 475 200 reglages au total",
+  "entry_rule": "Signal a la cloture d'une bougie de 1 min : s . z > k (cote de la cellule). Arme au debut de la fenetre ; apres une sortie, il faut une cloture avec s . z <= k pour rearmer. Une position a la fois par reglage. Entree : premiere barre qui commence a la cloture + 1 s ou apres.",
+  "exit_rule": "Premiere des sorties : objectif, stop, temps H, flat 15:55 (13:10 demi-seance). Decision a une cloture de minute (stop $ : a la seconde). Remplissage : premiere barre qui commence a la decision + 1 s ou apres. Toutes les sorties sont au marche.",
+  "mirror_for_null": "Trade miroir = meme entree, sens oppose, niveaux de sortie retournes autour du z d'entree (objectif et stop echanges en distance), stop $ sur la perte du miroir. Comme le r_mirror de pre_open/multi."
+ },
+ "sizes": {
+  "main": "a = 4 MNQ ; b = arrondi(beta x a x 2 x P_NQ / (5 x P_ES)), entre 1 et 10 MES (b1 : beta = 1, notionnels egaux). Prix vrais au signal.",
+  "single_leg": "jambe NQ seule = a MNQ ; jambe ES seule = b MES (memes tailles que dans la paire)",
+  "hedge_error": "erreur de couverture = b / b_exact - 1, publiee (distribution) ; pour les reglages selectionnes, aussi a = 2 et la meilleure paire entiere a <= 10, b <= 10."
+ },
+ "costs": {
+  "base": "par contrat : 1 tick de glissement a l'entree et 1 a la sortie (MNQ 0,50 $ par tick, MES 1,25 $ par tick) + 1,50 $ de commission aller-retour. Une paire 1 contre 1 paie 4 glissements et 2 commissions. 4 MNQ + b MES : 10 + 4 b $.",
+  "stress": "2 ticks de glissement par ordre (selectionnes, et une ligne de resume pour toute la grille)",
+  "break_even": "point mort = couts / (sigma x notionnel NQ), en sigma, et en points NQ equivalents"
+ },
+ "execution_robustness_selected_only": {
+  "delays_s": [
+   1,
+   2,
+   3,
+   5
+  ],
+  "leg_risk": "jambe ES remplie 1, 3 ou 5 s apres la jambe NQ (et l'inverse) ; scenario 'jambe ratee' : la deuxieme jambe remplie 30 s plus tard, impact moyen si cela arrive 10 % du temps",
+  "other": "2 ticks ; a = 2 et meilleure paire entiere ; version points ; sans les jours ES_4R ; par annee ; par heure d'entree"
+ },
+ "statistics": {
+  "unit": "PnL net en $ par trade (taille principale). t = moyenne / (ecart-type / racine(n)) sur les trades.",
+  "evaluable": "au moins 50 trades en decouverte",
+  "null_test": "2000 tirages, graine 23. Dans chaque tirage, une piece par jour de decouverte : si pile, TOUS les reglages prennent le trade miroir ce jour-la (toute la sequence du jour). p d'une cellule = part des tirages ou le meilleur t de la cellule depasse le meilleur t reel. Aussi : nombre global de reglages avec t > 2 et meilleur t global contre le hasard.",
+  "multiple_testing": "Benjamini-Hochberg sur les 72 cellules (cellule sans reglage evaluable = p 1). Deflated Sharpe Ratio (Bailey et Lopez de Prado) pour le meilleur reglage, avec N = nombre de reglages evaluables et avec N effectif deduit du hasard (N tel que le max attendu de N normales = mediane du meilleur t du hasard).",
+  "selection": "Decouverte seulement. Dans chaque cellule : meilleur t lisse = moyenne du voisinage 3 x 3 dans la carte (k x temps H), les autres parametres fixes ; reglage evaluable seulement. Stabilite : 4 blocs consecutifs de jours de decouverte, au moins 3 avec un PnL moyen > 0.",
+  "to_validation": "Officiel : cellule avec p BH < 0,05, reglage choisi stable (3 blocs sur 4) et moyenne > 0. Pour information seulement : les 3 meilleures cellules par t lisse si rien n'est officiel (elles ne peuvent pas etre CONFIRMEES). Reglages geles (horodates) dans selection.json avant tout calcul de validation."
+ },
+ "verdicts_validation": {
+  "reference": "derive = meme position (memes jambes, meme sens, memes tailles), entree a la meme minute de la journee, tenue la meme duree, moyennee sur tous les jours de la meme periode, memes couts",
+  "CONFIRME": "officiel, moyenne > 0, t > 2, et moyenne > moyenne de la reference",
+  "A_SURVEILLER": "moyenne > 0 et (1 <= t <= 2, ou t > 2 sans battre la reference, ou selection seulement pour information)",
+  "REJETE": "sinon"
+ },
+ "holdout": {
+  "when": "seulement pour un reglage CONFIRME, une seule fois",
+  "verdict": "TIENT si moyenne > 0 et moyenne > moyenne de validation - 2 x ecart-type / racine(n) ; NE TIENT PAS sinon"
+ },
+ "checks": {
+  "independent": "Le meilleur reglage est recode a la main sans le code du projet (ni lib/, ni pre_open/), a partir des fichiers de barres, et compare trade par trade.",
+  "prop_firm": "Verifier dans les regles publiques des prop firms (Topstep, Apex, Tradeify, Bulenox, MyFundedFutures) si etre long un indice et short l'autre en meme temps est autorise."
+ },
+ "forbidden_after_results": "Changer les seuils, les horizons, les fenetres, les sorties, les couts, la definition du z ancre ou du meneur ; retirer des jours ; ajouter un filtre. Sauf amendement date ecrit avant de regarder les resultats concernes.",
+ "amendments": [
+  {
+   "date": "2026-11-19T17:41:00+01:00",
+   "written_before": "tout calcul de validation",
+   "context": "Decouverte terminee (selection.json gelee a 17:39) : aucune cellule ne passe BH, donc seules les 3 meilleures cellules par t lisse vont en validation pour information. Les 3 sont des trades a une jambe. La question porte d'abord sur la PAIRE.",
+   "change": "Ajout, pour information seulement (ne peuvent pas etre CONFIRMEES) : la meilleure cellule PAIRE par t lisse (R15|pair|es_strong : b1, W 120, k 3, preopen, objectif 0, sans stop, 30 min) et la cellule PAIRE au plus petit p du hasard (R1|pair|es_strong : bg, W 120, k 3, preopen, objectif k/2, sans stop, fin de seance). Reglages exactement ceux choisis par la regle du t lisse dans selection.json, rien d'autre."
+  }
+ ]
+}
