@@ -1,0 +1,98 @@
+{
+ "title": "Box US open : cassure de la box 09:00-09:30 (New York) sur ES et NQ, et valeur d'un compte de prop firm",
+ "written_at": "2026-11-21T00:14:00+01:00",
+ "written_before": "tout résultat de trade sur les vraies données. Seuls vus avant : les règles des firmes (sites web), le nombre de barres par fichier, et le test du moteur sur un prix inventé (p00, 14 cas OK).",
+ "hypothesis": "Après 09:30, une cassure de la box 09:00-09:30 continue dans le sens de la cassure assez souvent pour gagner après frais et slippage.",
+ "assets_and_cells": {
+  "assets": ["ES", "NQ"],
+  "cells": ["ES_mini", "ES_micro", "NQ_mini", "NQ_micro"],
+  "why_cells": "Le mini et le micro ont le même mouvement de prix mais pas le même coût par tick (commission). Une cellule = un actif x une taille de contrat. Benjamini-Hochberg sur les 4 cellules.",
+  "bars": "NQ : barres range de 4 ticks (1 point). ES : barres range '1 tick' du cache previous_range (largeur réelle d'une barre souvent 3 à 5 ticks). Heure de New York. Prix en ticks de 0,25 point."
+ },
+ "calendar": {
+  "discovery": ["2024-02-26", "2025-08-25"],
+  "validation": ["2025-08-26", "2026-06-23"],
+  "holdout": ["2026-06-24", "2026-11-17"],
+  "rule": "Mêmes dates que previous_range. Le hold-out reste fermé tant qu'aucune cellule ne passe la validation.",
+  "days": "jours ouvrés NYSE, sans jours fériés ni demi-journées ; au moins 5 barres dans la box ; aucun trou de plus de 30 min entre 09:00 et 15:55"
+ },
+ "box": "plus haut / plus bas des barres qui COMMENCENT dans [09:00, 09:30) heure de New York",
+ "grid": {
+  "entry_types": {
+   "stop": "première barre après 09:30 qui touche box_haut + 1 tick (long) ou box_bas - 1 tick (short) ; prix = max(niveau, ouverture de la barre) + slippage ; les deux côtés dans la même barre = pas de trade",
+   "close5": "première bougie de 5 minutes (depuis 09:30) qui clôture au-dessus du haut (long) ou au-dessous du bas (short) ; la bougie doit finir avant la fin de la fenêtre ; entrée à l'ouverture de la barre suivante + slippage",
+   "retest": "après une cassure (comme 'stop'), ordre limite au bord de la box ; rempli quand une barre suivante (avant la fin de la fenêtre) le traverse d'1 tick ; prix = le bord, slippage 0"
+  },
+  "trades_per_day": {"1": "un seul trade", "2": "reversal : si le trade 1 est stoppé avant la fin de la fenêtre, un trade 2 dans l'autre sens avec la même règle d'entrée"},
+  "entry_window_and_exit": "8 paires (fin de la fenêtre d'entrée, sortie forcée) : (10:00, 11:30) (10:00, 12:00) (10:00, 15:55) (10:30, 11:30) (10:30, 12:00) (10:30, 15:55) (11:30, 12:00) (11:30, 15:55)",
+  "signals": "3 entrées x 2 nombres de trades x 8 paires = 48",
+  "stops": {
+   "fixed_ticks": {"ES": [8, 16, 32], "NQ": [40, 80, 160]},
+   "atr": "ATR5 x 0,1 ; ATR5 x 0,2 ; ATR20 x 0,1 ; ATR20 x 0,2 (ATR = moyenne du true range des n jours Globex précédents)",
+   "box": "autre côté de la box (box_bas - 1 tick pour un long) ; milieu de la box ; retour dans la box (box_haut - max(2, 0,1 x hauteur) pour un long)",
+   "count": 10,
+   "minimum": "2 ticks"
+  },
+  "targets": {
+   "fixed_ticks": {"ES": [12, 24, 48], "NQ": [60, 120, 240]},
+   "atr": "ATR20 x 0,1 ; 0,2 ; 0,4",
+   "R_box": "0,5 ; 1 ; 2 ; 3 ; 4 x la hauteur de la box (R = hauteur de la box)",
+   "none": "sortie au temps seulement",
+   "count": 12
+  },
+  "filters": {
+   "list": ["tous les jours", "petite box", "grande box", "avec la nuit", "contre la nuit"],
+   "small_box": "hauteur de box / ATR20 <= médiane de ce ratio sur les 60 jours précédents (passé seulement) ; grande box = le contraire",
+   "night": "signe(dernier prix avant 09:30 - dernier prix avant 16:00 du jour précédent). 'avec la nuit' = le trade 1 va dans ce sens. Le gap et la direction de la nuit sont la même mesure ici.",
+   "not_tested": "jour de la semaine (trop de découpages pour peu de jours)"
+  },
+  "configs_per_cell": 28800,
+  "total_tests": 115200
+ },
+ "fills": {
+  "stop_exit": "barre d'entrée comprise (on ne sait pas si son plus bas vient après l'entrée : pire cas) ; prix = min(stop, ouverture de la barre) - slippage",
+  "target": "à partir de la barre APRÈS l'entrée, quand le prix dépasse l'objectif d'1 tick ; prix = l'objectif",
+  "same_bar": "stop et objectif dans la même barre : stop",
+  "time": "ouverture de la première barre qui commence à l'heure de sortie, - slippage"
+ },
+ "costs": {
+  "slippage": "1 tick par ordre au marché ou stop (entrée stop, entrée close5, sortie stop, sortie au temps), 0 sur une limite touchée de plus d'1 tick (entrée retest, objectif)",
+  "commission": "mini 4,40 $ aller-retour, micro 1,58 $ aller-retour (valeurs données par Alexandre ; = Phidias via Rithmic)",
+  "tick_value": {"ES": 12.5, "MES": 1.25, "NQ": 5.0, "MNQ": 0.5},
+  "stress": "2 ticks par ordre. Un réglage n'est pris au sérieux que s'il reste positif à 1 tick.",
+  "always_included": true
+ },
+ "unit_of_test": "le jour (somme des trades du jour), en $ net pour 1 contrat. t = moyenne / écart-type x racine(n). Un réglage est évaluable s'il a au moins 50 jours de trade en découverte.",
+ "tests": {
+  "null": "trade miroir : même barre et même prix d'entrée, sens opposé, mêmes distances de stop et d'objectif. 2 000 tirages : une pièce par JOUR (la même pour tous les réglages) remplace le trade réel par le miroir.",
+  "main_test": "par cellule : nombre de réglages avec t > 2 en découverte, comparé à la distribution sous le hasard. p = part des tirages avec un nombre >= au réel.",
+  "bh": "Benjamini-Hochberg sur les 4 p de cellule, seuil 0,05",
+  "dsr": "Deflated Sharpe du réglage choisi, avec le nombre d'essais de la cellule ; il faut >= 0,95",
+  "smoothing": "t lissé = moyenne du t du réglage et de ses voisins (stop voisin dans la même famille, objectif voisin dans la même famille, même signal, même filtre)",
+  "blocks": "découverte coupée en 4 blocs de temps égaux ; il faut au moins 3 blocs sur 4 positifs",
+  "selection": "par cellule : le réglage au meilleur t lissé parmi ceux qui ont au moins 3 blocs positifs ; gelé dans selection.json avant d'ouvrir la validation",
+  "validation_pass": "la cellule passe BH, le réglage choisi a DSR >= 0,95, et en validation : moyenne > 0 avec t >= 2 à 1 tick de slippage, et moyenne > 0 à 2 ticks",
+  "if_nothing_passes": "verdict 'pas d'avantage dans la stratégie'. Les 3 meilleurs réglages sont montrés en validation pour information seulement. On ne cherche pas d'autres réglages après avoir vu les résultats.",
+  "independent_check": "recodage à la main (sans lib/) d'au moins un réglage : mêmes trades, au tick près",
+  "engine_check": "p00 : 14 cas sur un prix inventé, tous OK avant ce fichier"
+ },
+ "prop_firm_monte_carlo": {
+  "goal": "EV par compte = P(atteindre un payout) x payout net - coûts du compte",
+  "input": "la suite des jours de trade d'une stratégie : PnL du jour et pire perte latente du jour (MAE), par contrat ; les jours sans trade comptent comme des jours à 0",
+  "bootstrap": "bootstrap par blocs de 5 jours, 20 000 comptes simulés par cas",
+  "sizing": "contrats = arrondi vers le bas de (risque $) / (stop en ticks x valeur du tick) ; 0 = pas de trade ; plafonné au max de la firme (1 mini = 10 micros). Risques testés : 0,25 %, 0,5 %, 1 % du drawdown (demandés par Alexandre) puis 5 %, 10 %, 20 %, 33 % (ajoutés car 1 % de 500 $ = 5 $ donne 0 contrat).",
+  "breach": "le compte casse si solde + MAE du jour <= plancher (perte latente comprise, comme les firmes le disent)",
+  "target": "l'objectif est compté atteint sur le solde de fin de journée (prudent)",
+  "streams": [
+   "A : le réglage choisi (ou le meilleur réglage de découverte si rien ne passe), sur la VALIDATION, pour information",
+   "B : le même réglage avec un avantage nul (moyenne retirée, coûts gardés) : ce qui vient seulement des règles",
+   "C : marche au hasard sans coût (avantage nul pur) : borne haute de ce que donnent les règles"
+  ],
+  "firms": {
+   "phidias_e2l": "25K, 50K, 100K, 150K ; drawdown statique ; objectif atteint 2 fois (évaluation puis CASH), puis bonus fixe x 80 % + crédit LIVE ; prix one-time relevés le 20/11/2026",
+   "tradeify_miami_v2": "10K, 25K, 50K, micros seulement, drawdown statique, DLL souple, payouts quotidiens 80 %, plafond total 12 000 $",
+   "bulenox_option2": "qualification EOD + DLL + scaling, puis Master : 10 jours, règle des 40 %, réserve de sécurité, payout min 1 000 $ ; 25K et 50K"
+  },
+  "honesty": "Le MC dit si l'EV positive vient de la stratégie (A > B) ou seulement des règles (B ou C > 0). Une EV positive sous B/C n'est pas un arbitrage : elle dépend des prix promo, des limites de comptes et du respect strict des règles."
+ }
+}

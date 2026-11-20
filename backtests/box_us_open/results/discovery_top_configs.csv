@@ -1,0 +1,13 @@
+cell,sig,sl,tp,filt,n_days,mean_usd,t,t_smooth,blocks_pos,label
+ES_mini,17,3,5,3,161,168.4260869565215,2.321962886105326,1.9354710777345838,3,close5 | 1 trade(s) | entree avant 10:00 | sortie 12:00 | SL 0.1 x ATR5 | TP 0.4 x ATR20 | avec la nuit
+ES_mini,17,3,11,3,161,162.37018633540347,1.9327542670075062,1.9348695259878532,3,close5 | 1 trade(s) | entree avant 10:00 | sortie 12:00 | SL 0.1 x ATR5 | TP aucun (temps) | avec la nuit
+ES_mini,17,4,11,3,161,195.59999999999962,1.9369847849682005,1.9348695259878532,3,close5 | 1 trade(s) | entree avant 10:00 | sortie 12:00 | SL 0.2 x ATR5 | TP aucun (temps) | avec la nuit
+ES_micro,17,3,11,3,161,15.097018633540387,1.797055718270421,1.8105743759837387,3,close5 | 1 trade(s) | entree avant 10:00 | sortie 12:00 | SL 0.1 x ATR5 | TP aucun (temps) | avec la nuit
+ES_micro,17,4,11,3,161,18.420000000000023,1.8240930336970562,1.8105743759837387,3,close5 | 1 trade(s) | entree avant 10:00 | sortie 12:00 | SL 0.2 x ATR5 | TP aucun (temps) | avec la nuit
+ES_micro,25,3,11,3,161,13.310310559006211,1.5165061897019871,1.7724897374687414,3,close5 | 2 trade(s) | entree avant 10:00 | sortie 12:00 | SL 0.1 x ATR5 | TP aucun (temps) | avec la nuit
+NQ_mini,37,4,10,4,170,550.8647058823542,2.8805899550502945,2.624307752440212,4,retest | 1 trade(s) | entree avant 10:30 | sortie 15:55 | SL 0.2 x ATR5 | TP 4.0 R (box) | contre la nuit
+NQ_mini,39,4,10,4,170,550.8647058823542,2.8805899550502945,2.624307752440212,4,retest | 1 trade(s) | entree avant 11:30 | sortie 15:55 | SL 0.2 x ATR5 | TP 4.0 R (box) | contre la nuit
+NQ_mini,5,4,10,4,170,549.1588235294131,2.872344036137921,2.618084521396573,4,stop | 1 trade(s) | entree avant 10:30 | sortie 15:55 | SL 0.2 x ATR5 | TP 4.0 R (box) | contre la nuit
+NQ_micro,39,4,10,4,170,53.94647058823534,2.8209769046280937,2.557433242799828,4,retest | 1 trade(s) | entree avant 11:30 | sortie 15:55 | SL 0.2 x ATR5 | TP 4.0 R (box) | contre la nuit
+NQ_micro,37,4,10,4,170,53.94647058823534,2.8209769046280937,2.557433242799828,4,retest | 1 trade(s) | entree avant 10:30 | sortie 15:55 | SL 0.2 x ATR5 | TP 4.0 R (box) | contre la nuit
+NQ_micro,7,4,10,4,170,53.77588235294123,2.8127169836187136,2.551193968735336,4,stop | 1 trade(s) | entree avant 11:30 | sortie 15:55 | SL 0.2 x ATR5 | TP 4.0 R (box) | contre la nuit

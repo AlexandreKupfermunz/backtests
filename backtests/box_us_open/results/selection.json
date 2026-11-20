@@ -1,0 +1,229 @@
+{
+ "frozen_at": "2026-11-21T00:15:46.998357+01:00",
+ "cells": {
+  "ES_mini": {
+   "chosen": {
+    "config_row": 10408,
+    "sig": 17,
+    "sl": 3,
+    "tp": 5,
+    "filt": 3,
+    "label": "close5 | 1 trade(s) | entree avant 10:00 | sortie 12:00 | SL 0.1 x ATR5 | TP 0.4 x ATR20 | avec la nuit",
+    "disc_t": 2.321962886105326,
+    "disc_t_smooth": 1.9354710777345838,
+    "disc_mean_usd": 168.4260869565215,
+    "disc_days": 161
+   },
+   "top3_info": [
+    {
+     "config_row": 10408,
+     "sig": 17,
+     "sl": 3,
+     "tp": 5,
+     "filt": 3,
+     "label": "close5 | 1 trade(s) | entree avant 10:00 | sortie 12:00 | SL 0.1 x ATR5 | TP 0.4 x ATR20 | avec la nuit",
+     "disc_t": 2.321962886105326,
+     "disc_t_smooth": 1.9354710777345838,
+     "disc_mean_usd": 168.4260869565215,
+     "disc_days": 161
+    },
+    {
+     "config_row": 10438,
+     "sig": 17,
+     "sl": 3,
+     "tp": 11,
+     "filt": 3,
+     "label": "close5 | 1 trade(s) | entree avant 10:00 | sortie 12:00 | SL 0.1 x ATR5 | TP aucun (temps) | avec la nuit",
+     "disc_t": 1.9327542670075062,
+     "disc_t_smooth": 1.9348695259878532,
+     "disc_mean_usd": 162.37018633540347,
+     "disc_days": 161
+    },
+    {
+     "config_row": 10498,
+     "sig": 17,
+     "sl": 4,
+     "tp": 11,
+     "filt": 3,
+     "label": "close5 | 1 trade(s) | entree avant 10:00 | sortie 12:00 | SL 0.2 x ATR5 | TP aucun (temps) | avec la nuit",
+     "disc_t": 1.9369847849682005,
+     "disc_t_smooth": 1.9348695259878532,
+     "disc_mean_usd": 195.59999999999962,
+     "disc_days": 161
+    }
+   ],
+   "dsr": 0.0,
+   "p": 0.3233383308345827,
+   "p_bh": 0.3233383308345827,
+   "passes_discovery": false
+  },
+  "ES_micro": {
+   "chosen": {
+    "config_row": 10438,
+    "sig": 17,
+    "sl": 3,
+    "tp": 11,
+    "filt": 3,
+    "label": "close5 | 1 trade(s) | entree avant 10:00 | sortie 12:00 | SL 0.1 x ATR5 | TP aucun (temps) | avec la nuit",
+    "disc_t": 1.797055718270421,
+    "disc_t_smooth": 1.8105743759837387,
+    "disc_mean_usd": 15.097018633540387,
+    "disc_days": 161
+   },
+   "top3_info": [
+    {
+     "config_row": 10438,
+     "sig": 17,
+     "sl": 3,
+     "tp": 11,
+     "filt": 3,
+     "label": "close5 | 1 trade(s) | entree avant 10:00 | sortie 12:00 | SL 0.1 x ATR5 | TP aucun (temps) | avec la nuit",
+     "disc_t": 1.797055718270421,
+     "disc_t_smooth": 1.8105743759837387,
+     "disc_mean_usd": 15.097018633540387,
+     "disc_days": 161
+    },
+    {
+     "config_row": 10498,
+     "sig": 17,
+     "sl": 4,
+     "tp": 11,
+     "filt": 3,
+     "label": "close5 | 1 trade(s) | entree avant 10:00 | sortie 12:00 | SL 0.2 x ATR5 | TP aucun (temps) | avec la nuit",
+     "disc_t": 1.8240930336970562,
+     "disc_t_smooth": 1.8105743759837387,
+     "disc_mean_usd": 18.420000000000023,
+     "disc_days": 161
+    },
+    {
+     "config_row": 15238,
+     "sig": 25,
+     "sl": 3,
+     "tp": 11,
+     "filt": 3,
+     "label": "close5 | 2 trade(s) | entree avant 10:00 | sortie 12:00 | SL 0.1 x ATR5 | TP aucun (temps) | avec la nuit",
+     "disc_t": 1.5165061897019871,
+     "disc_t_smooth": 1.7724897374687414,
+     "disc_mean_usd": 13.310310559006211,
+     "disc_days": 161
+    }
+   ],
+   "dsr": 0.0,
+   "p": 0.2608695652173913,
+   "p_bh": 0.3233383308345827,
+   "passes_discovery": false
+  },
+  "NQ_mini": {
+   "chosen": {
+    "config_row": 22494,
+    "sig": 37,
+    "sl": 4,
+    "tp": 10,
+    "filt": 4,
+    "label": "retest | 1 trade(s) | entree avant 10:30 | sortie 15:55 | SL 0.2 x ATR5 | TP 4.0 R (box) | contre la nuit",
+    "disc_t": 2.8805899550502945,
+    "disc_t_smooth": 2.624307752440212,
+    "disc_mean_usd": 550.8647058823542,
+    "disc_days": 170
+   },
+   "top3_info": [
+    {
+     "config_row": 22494,
+     "sig": 37,
+     "sl": 4,
+     "tp": 10,
+     "filt": 4,
+     "label": "retest | 1 trade(s) | entree avant 10:30 | sortie 15:55 | SL 0.2 x ATR5 | TP 4.0 R (box) | contre la nuit",
+     "disc_t": 2.8805899550502945,
+     "disc_t_smooth": 2.624307752440212,
+     "disc_mean_usd": 550.8647058823542,
+     "disc_days": 170
+    },
+    {
+     "config_row": 23694,
+     "sig": 39,
+     "sl": 4,
+     "tp": 10,
+     "filt": 4,
+     "label": "retest | 1 trade(s) | entree avant 11:30 | sortie 15:55 | SL 0.2 x ATR5 | TP 4.0 R (box) | contre la nuit",
+     "disc_t": 2.8805899550502945,
+     "disc_t_smooth": 2.624307752440212,
+     "disc_mean_usd": 550.8647058823542,
+     "disc_days": 170
+    },
+    {
+     "config_row": 3294,
+     "sig": 5,
+     "sl": 4,
+     "tp": 10,
+     "filt": 4,
+     "label": "stop | 1 trade(s) | entree avant 10:30 | sortie 15:55 | SL 0.2 x ATR5 | TP 4.0 R (box) | contre la nuit",
+     "disc_t": 2.872344036137921,
+     "disc_t_smooth": 2.618084521396573,
+     "disc_mean_usd": 549.1588235294131,
+     "disc_days": 170
+    }
+   ],
+   "dsr": 0.011413245913898844,
+   "p": 0.11494252873563218,
+   "p_bh": 0.22988505747126436,
+   "passes_discovery": false
+  },
+  "NQ_micro": {
+   "chosen": {
+    "config_row": 23694,
+    "sig": 39,
+    "sl": 4,
+    "tp": 10,
+    "filt": 4,
+    "label": "retest | 1 trade(s) | entree avant 11:30 | sortie 15:55 | SL 0.2 x ATR5 | TP 4.0 R (box) | contre la nuit",
+    "disc_t": 2.8209769046280937,
+    "disc_t_smooth": 2.557433242799828,
+    "disc_mean_usd": 53.94647058823534,
+    "disc_days": 170
+   },
+   "top3_info": [
+    {
+     "config_row": 23694,
+     "sig": 39,
+     "sl": 4,
+     "tp": 10,
+     "filt": 4,
+     "label": "retest | 1 trade(s) | entree avant 11:30 | sortie 15:55 | SL 0.2 x ATR5 | TP 4.0 R (box) | contre la nuit",
+     "disc_t": 2.8209769046280937,
+     "disc_t_smooth": 2.557433242799828,
+     "disc_mean_usd": 53.94647058823534,
+     "disc_days": 170
+    },
+    {
+     "config_row": 22494,
+     "sig": 37,
+     "sl": 4,
+     "tp": 10,
+     "filt": 4,
+     "label": "retest | 1 trade(s) | entree avant 10:30 | sortie 15:55 | SL 0.2 x ATR5 | TP 4.0 R (box) | contre la nuit",
+     "disc_t": 2.8209769046280937,
+     "disc_t_smooth": 2.557433242799828,
+     "disc_mean_usd": 53.94647058823534,
+     "disc_days": 170
+    },
+    {
+     "config_row": 4494,
+     "sig": 7,
+     "sl": 4,
+     "tp": 10,
+     "filt": 4,
+     "label": "stop | 1 trade(s) | entree avant 11:30 | sortie 15:55 | SL 0.2 x ATR5 | TP 4.0 R (box) | contre la nuit",
+     "disc_t": 2.8127169836187136,
+     "disc_t_smooth": 2.551193968735336,
+     "disc_mean_usd": 53.77588235294123,
+     "disc_days": 170
+    }
+   ],
+   "dsr": 0.002960314062219297,
+   "p": 0.1089455272363818,
+   "p_bh": 0.22988505747126436,
+   "passes_discovery": false
+  }
+ }
+}
