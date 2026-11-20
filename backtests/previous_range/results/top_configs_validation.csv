@@ -1,0 +1,1198 @@
+cell,sig,exit,disc_n,disc_mean_ticks,disc_t,val_n,val_mean_ticks,val_t
+NQ|europe,68,TP 0.05 D | SL 0.3 D | 120 min,208,15.8990,2.0832,130,-23.8923,-1.4264
+NQ|europe,68,TP 0.05 D | SL 0.5 D | 120 min,208,16.2837,2.1652,130,-26.9077,-1.4164
+NQ|europe,68,TP 0.05 D | SL aucun | 120 min,208,16.2837,2.1652,130,-25.6923,-1.3837
+NQ|europe,77,TP 25 % du chemin | SL 0.05 D | 120 min,203,19.5813,2.0264,132,-26.1591,-2.4574
+NQ|europe,77,TP 0.1 D | SL 0.05 D | 120 min,203,14.8916,2.0041,132,-20.5227,-2.0581
+NQ|europe,77,TP 0.1 D | SL 0.5 x objectif | 120 min,203,14.8916,2.0041,132,-20.5076,-2.0568
+NQ|europe,77,TP 0.3 D | SL 0.05 D | 120 min,203,23.0000,2.0451,132,-21.9773,-1.7243
+NQ|europe,105,TP 0.2 D | SL 0.2 D | flat,66,63.2121,2.4009,54,9.4074,0.2280
+NQ|europe,105,TP 0.2 D | SL 0.2 D | 120 min,66,51.4242,2.2561,54,0.8333,0.0243
+NQ|europe,105,TP 0.2 D | SL 0.3 D | flat,66,61.2273,2.2683,54,40.3704,1.0016
+NQ|europe,105,TP 0.2 D | SL 0.3 D | 120 min,66,52.6818,2.3346,54,27.4259,0.8567
+NQ|europe,105,TP 0.2 D | SL 0.5 D | flat,66,59.3788,2.1618,54,23.0185,0.5051
+NQ|europe,105,TP 0.2 D | SL 0.5 D | 120 min,66,52.6818,2.3346,54,27.4259,0.8567
+NQ|europe,105,TP 0.2 D | SL 1 x objectif | flat,66,63.2121,2.4009,54,9.4074,0.2280
+NQ|europe,105,TP 0.2 D | SL 1 x objectif | 120 min,66,51.4242,2.2561,54,0.8333,0.0243
+NQ|europe,105,TP 0.2 D | SL 2 x objectif | flat,66,59.4394,2.1654,54,28.0926,0.6419
+NQ|europe,105,TP 0.2 D | SL 2 x objectif | 120 min,66,52.6818,2.3346,54,27.4259,0.8567
+NQ|europe,105,TP 0.2 D | SL 3 x objectif | flat,66,59.3788,2.1618,54,17.3704,0.3614
+NQ|europe,105,TP 0.2 D | SL 3 x objectif | 120 min,66,52.6818,2.3346,54,27.4259,0.8567
+NQ|europe,105,TP 0.2 D | SL structure | flat,66,54.1364,2.1604,54,7.8148,0.1932
+NQ|europe,105,TP 0.2 D | SL structure | 120 min,66,49.3636,2.1510,54,6.0741,0.1864
+NQ|europe,105,TP 0.2 D | SL aucun | flat,66,59.3788,2.1618,54,11.4444,0.2255
+NQ|europe,105,TP 0.2 D | SL aucun | 120 min,66,52.6818,2.3346,54,27.4259,0.8567
+NQ|ny,108,TP bord | SL 0.5 D | flat,299,85.2040,2.2003,174,-24.1149,-0.5143
+NQ|ny,108,TP milieu | SL 0.5 D | flat,299,82.4849,2.0045,174,-22.0115,-0.4170
+NQ|ny,108,TP autre bord | SL 0.5 D | flat,299,92.3244,2.1173,174,-7.1437,-0.1252
+NQ|ny,108,TP autre bord | SL 0.5 x objectif | flat,299,84.0067,2.0320,174,20.7126,0.4075
+NQ|ny,108,TP aucun | SL 0.2 D | flat,299,88.1037,2.0194,174,23.0345,0.4488
+NQ|ny,108,TP aucun | SL 0.5 D | flat,299,114.8127,2.1987,174,34.6149,0.5073
+NQ|ny,109,TP bord | SL 0.5 D | flat,250,105.8480,2.3133,149,-35.5101,-0.6528
+NQ|ny,109,TP bord | SL aucun | flat,250,97.6960,2.0258,149,-49.8859,-0.7863
+NQ|ny,109,TP milieu | SL 0.5 D | flat,250,96.1680,2.0052,149,-34.2483,-0.5852
+NQ|ny,109,TP autre bord | SL 0.5 D | flat,250,101.4760,2.0149,149,-44.1477,-0.7166
+NQ|ny,110,TP bord | SL 0.5 D | flat,191,119.5079,2.0732,108,-70.4167,-0.9818
+NQ|ny,111,TP 75 % du chemin | SL 0.5 x objectif | flat,299,59.7993,2.1017,163,-30.7914,-0.8921
+NQ|ny,112,TP 75 % du chemin | SL 0.5 x objectif | flat,261,66.8161,2.0532,141,-32.9716,-0.8268
+NQ|ny,113,TP 75 % du chemin | SL 0.5 x objectif | flat,200,89.6200,2.1356,110,-41.0636,-0.8139
+NQ|ny,114,TP bord | SL 1 x objectif | flat,191,89.9581,2.0505,96,-59.6667,-1.0245
+NQ|ny,114,TP bord | SL 2 x objectif | flat,191,102.6230,2.2870,96,-78.5625,-1.2428
+NQ|ny,114,TP bord | SL 2 x objectif | 120 min,191,71.4188,2.0338,96,-59.3021,-1.2274
+NQ|ny,114,TP bord | SL 3 x objectif | flat,191,107.2827,2.3848,96,-65.5312,-1.0324
+NQ|ny,114,TP bord | SL structure | flat,191,84.3665,2.0129,96,-57.4583,-1.0920
+NQ|ny,114,TP bord | SL aucun | flat,191,113.1309,2.5082,96,-53.6667,-0.8472
+NQ|ny,114,TP bord | SL aucun | 120 min,191,71.7120,2.0309,96,-40.4792,-0.8560
+NQ|ny,114,TP milieu | SL 2 x objectif | flat,191,100.2565,2.1005,96,-41.8438,-0.6238
+NQ|ny,114,TP milieu | SL 3 x objectif | flat,191,104.8848,2.1772,96,-46.6562,-0.6926
+NQ|ny,114,TP milieu | SL aucun | flat,191,106.1047,2.1899,96,-47.7396,-0.7078
+NQ|ny,114,TP autre bord | SL 2 x objectif | flat,191,110.8482,2.1503,96,-49.1354,-0.6805
+NQ|ny,114,TP autre bord | SL aucun | flat,191,109.7068,2.1110,96,-48.6667,-0.6750
+NQ|ny,114,TP 25 % du chemin | SL 2 x objectif | flat,191,46.3298,2.3480,96,-9.1146,-0.2618
+NQ|ny,114,TP 25 % du chemin | SL 2 x objectif | 120 min,191,37.4712,2.0704,96,-13.5417,-0.4395
+NQ|ny,114,TP 25 % du chemin | SL 3 x objectif | flat,191,54.8429,2.6530,96,-1.3542,-0.0359
+NQ|ny,114,TP 25 % du chemin | SL 3 x objectif | 120 min,191,45.9791,2.5838,96,-21.4167,-0.6134
+NQ|ny,114,TP 25 % du chemin | SL structure | flat,191,48.1152,2.5081,96,-12.0104,-0.3445
+NQ|ny,114,TP 25 % du chemin | SL aucun | flat,191,59.8953,2.6655,96,12.4062,0.2794
+NQ|ny,114,TP 25 % du chemin | SL aucun | 120 min,191,40.7330,2.0917,96,-11.8438,-0.3287
+NQ|ny,114,TP 50 % du chemin | SL 0.3 D | flat,191,70.4398,2.2745,96,-86.4167,-2.1491
+NQ|ny,114,TP 50 % du chemin | SL 0.3 D | 120 min,191,53.0995,2.0128,96,-63.3958,-1.7572
+NQ|ny,114,TP 50 % du chemin | SL 0.5 D | flat,191,74.3089,2.1294,96,-114.5833,-2.2710
+NQ|ny,114,TP 50 % du chemin | SL 0.5 D | 120 min,191,58.3927,2.0960,96,-91.9167,-2.1114
+NQ|ny,114,TP 50 % du chemin | SL 1 x objectif | flat,191,90.2723,2.9733,96,-74.1146,-1.8728
+NQ|ny,114,TP 50 % du chemin | SL 1 x objectif | 120 min,191,63.2932,2.4689,96,-56.5521,-1.6590
+NQ|ny,114,TP 50 % du chemin | SL 2 x objectif | flat,191,101.2565,3.1084,96,-80.0521,-1.5672
+NQ|ny,114,TP 50 % du chemin | SL 2 x objectif | 60 min,191,46.7801,2.2296,96,-64.1458,-1.8455
+NQ|ny,114,TP 50 % du chemin | SL 2 x objectif | 120 min,191,69.9895,2.6544,96,-84.5417,-2.0321
+NQ|ny,114,TP 50 % du chemin | SL 3 x objectif | flat,191,90.1832,2.6143,96,-86.7708,-1.6453
+NQ|ny,114,TP 50 % du chemin | SL 3 x objectif | 60 min,191,43.2827,2.0297,96,-70.3854,-1.8837
+NQ|ny,114,TP 50 % du chemin | SL 3 x objectif | 120 min,191,67.8586,2.5615,96,-74.2812,-1.8844
+NQ|ny,114,TP 50 % du chemin | SL structure | flat,191,92.0785,3.0370,96,-69.5521,-1.6289
+NQ|ny,114,TP 50 % du chemin | SL aucun | flat,191,106.5445,3.1191,96,-67.5312,-1.2112
+NQ|ny,114,TP 50 % du chemin | SL aucun | 120 min,191,65.9581,2.4329,96,-60.1250,-1.4938
+NQ|ny,114,TP 75 % du chemin | SL 1 x objectif | flat,191,75.9110,2.1234,96,-49.2604,-0.9853
+NQ|ny,114,TP 75 % du chemin | SL 1 x objectif | 120 min,191,66.6649,2.2278,96,-67.1250,-1.5304
+NQ|ny,114,TP 75 % du chemin | SL 2 x objectif | 120 min,191,66.2461,2.1170,96,-65.8438,-1.5335
+NQ|ny,114,TP 75 % du chemin | SL 3 x objectif | flat,191,80.8010,2.1020,96,-77.3958,-1.2797
+NQ|ny,114,TP 75 % du chemin | SL 3 x objectif | 120 min,191,64.7487,2.0375,96,-69.9479,-1.5463
+NQ|ny,114,TP 75 % du chemin | SL aucun | flat,191,91.6387,2.3873,96,-56.7708,-0.9440
+NQ|ny,114,TP 75 % du chemin | SL aucun | 120 min,191,68.5864,2.1689,96,-53.0833,-1.2130
+NQ|ny,114,TP 0.05 D | SL aucun | flat,191,28.3403,2.1119,96,21.1458,0.6633
+NQ|ny,114,TP 0.2 D | SL aucun | flat,191,64.1204,2.1443,96,-11.6875,-0.2118
+NQ|ny,115,TP bord | SL 1 x objectif | flat,162,106.6605,2.0705,77,-75.0000,-1.0361
+NQ|ny,115,TP bord | SL 1 x objectif | 120 min,162,81.2346,2.0122,77,-77.5584,-1.2881
+NQ|ny,115,TP bord | SL 2 x objectif | flat,162,117.2284,2.2280,77,-103.0649,-1.3153
+NQ|ny,115,TP bord | SL 3 x objectif | flat,162,124.6852,2.3685,77,-82.1039,-1.0444
+NQ|ny,115,TP bord | SL structure | flat,162,98.1975,2.0040,77,-81.4545,-1.2511
+NQ|ny,115,TP bord | SL aucun | flat,162,128.5370,2.4342,77,-82.1039,-1.0444
+NQ|ny,115,TP milieu | SL 2 x objectif | flat,162,125.1358,2.2779,77,-67.7403,-0.8391
+NQ|ny,115,TP milieu | SL 3 x objectif | flat,162,130.4074,2.3674,77,-66.5195,-0.8283
+NQ|ny,115,TP milieu | SL aucun | flat,162,128.2222,2.3171,77,-66.5195,-0.8283
+NQ|ny,115,TP autre bord | SL 2 x objectif | flat,162,135.1173,2.3076,77,-84.3896,-1.0086
+NQ|ny,115,TP autre bord | SL 3 x objectif | flat,162,131.2716,2.2246,77,-85.6494,-1.0209
+NQ|ny,115,TP autre bord | SL aucun | flat,162,132.6111,2.2545,77,-85.6494,-1.0209
+NQ|ny,115,TP 25 % du chemin | SL 0.5 D | 120 min,162,46.9877,2.0505,77,-55.4545,-1.1330
+NQ|ny,115,TP 25 % du chemin | SL 2 x objectif | flat,162,55.1049,2.3783,77,-11.6494,-0.2683
+NQ|ny,115,TP 25 % du chemin | SL 2 x objectif | 120 min,162,44.6605,2.1009,77,-17.1688,-0.4470
+NQ|ny,115,TP 25 % du chemin | SL 3 x objectif | flat,162,64.2037,2.6462,77,-1.3377,-0.0284
+NQ|ny,115,TP 25 % du chemin | SL 3 x objectif | 120 min,162,53.7531,2.5749,77,-26.3506,-0.6058
+NQ|ny,115,TP 25 % du chemin | SL structure | flat,162,60.2963,2.7361,77,-19.2338,-0.4424
+NQ|ny,115,TP 25 % du chemin | SL aucun | flat,162,70.5864,2.6896,77,11.2078,0.2022
+NQ|ny,115,TP 25 % du chemin | SL aucun | 120 min,162,47.9938,2.1121,77,-19.0260,-0.4234
+NQ|ny,115,TP 50 % du chemin | SL 0.2 D | flat,162,71.5926,2.1520,77,-78.3377,-1.9552
+NQ|ny,115,TP 50 % du chemin | SL 0.3 D | flat,162,89.3519,2.4945,77,-117.0130,-2.3613
+NQ|ny,115,TP 50 % du chemin | SL 0.3 D | 60 min,162,48.3519,2.0117,77,-53.3766,-1.3349
+NQ|ny,115,TP 50 % du chemin | SL 0.3 D | 120 min,162,68.4815,2.2518,77,-88.3117,-1.9821
+NQ|ny,115,TP 50 % du chemin | SL 0.5 D | flat,162,93.5679,2.3136,77,-152.1299,-2.4450
+NQ|ny,115,TP 50 % du chemin | SL 0.5 D | 120 min,162,75.3025,2.3500,77,-123.8701,-2.3067
+NQ|ny,115,TP 50 % du chemin | SL 1 x objectif | flat,162,106.6543,2.9951,77,-91.2468,-1.8573
+NQ|ny,115,TP 50 % du chemin | SL 1 x objectif | 120 min,162,74.8457,2.4874,77,-69.3506,-1.6381
+NQ|ny,115,TP 50 % du chemin | SL 2 x objectif | flat,162,121.1049,3.1776,77,-97.1299,-1.5302
+NQ|ny,115,TP 50 % du chemin | SL 2 x objectif | 60 min,162,56.8765,2.3210,77,-77.2987,-1.7956
+NQ|ny,115,TP 50 % du chemin | SL 2 x objectif | 120 min,162,84.2407,2.7313,77,-102.7273,-1.9928
+NQ|ny,115,TP 50 % du chemin | SL 3 x objectif | flat,162,108.6543,2.6919,77,-101.5974,-1.5519
+NQ|ny,115,TP 50 % du chemin | SL 3 x objectif | 60 min,162,53.3580,2.1500,77,-81.1688,-1.7570
+NQ|ny,115,TP 50 % du chemin | SL 3 x objectif | 120 min,162,82.3333,2.6638,77,-86.0260,-1.7640
+NQ|ny,115,TP 50 % du chemin | SL structure | flat,162,113.1296,3.2227,77,-95.9870,-1.8163
+NQ|ny,115,TP 50 % du chemin | SL structure | 120 min,162,65.8827,2.1859,77,-90.4156,-1.8886
+NQ|ny,115,TP 50 % du chemin | SL aucun | flat,162,126.9753,3.1948,77,-93.4675,-1.3494
+NQ|ny,115,TP 50 % du chemin | SL aucun | 120 min,162,79.6235,2.5301,77,-84.2338,-1.6901
+NQ|ny,115,TP 75 % du chemin | SL 0.5 D | 120 min,162,75.9568,2.0398,77,-115.7013,-2.0026
+NQ|ny,115,TP 75 % du chemin | SL 1 x objectif | flat,162,90.2654,2.1502,77,-61.9870,-0.9967
+NQ|ny,115,TP 75 % du chemin | SL 1 x objectif | 120 min,162,79.3642,2.2612,77,-84.2597,-1.5482
+NQ|ny,115,TP 75 % du chemin | SL 2 x objectif | 120 min,162,77.7346,2.1220,77,-77.7922,-1.4640
+NQ|ny,115,TP 75 % du chemin | SL 3 x objectif | flat,162,95.3704,2.1211,77,-99.7662,-1.3301
+NQ|ny,115,TP 75 % du chemin | SL 3 x objectif | 120 min,162,76.4444,2.0625,77,-90.4805,-1.6201
+NQ|ny,115,TP 75 % du chemin | SL structure | flat,162,80.5617,2.0043,77,-85.9481,-1.4476
+NQ|ny,115,TP 75 % du chemin | SL aucun | flat,162,106.3210,2.3704,77,-81.3766,-1.0892
+NQ|ny,115,TP 75 % du chemin | SL aucun | 120 min,162,79.6420,2.1604,77,-76.0649,-1.4053
+NQ|ny,115,TP 0.05 D | SL 0.3 D | 120 min,162,22.5679,2.0599,77,-4.6494,-0.1780
+NQ|ny,115,TP 0.05 D | SL 0.5 D | 60 min,162,25.5679,2.1557,77,-28.5584,-0.8249
+NQ|ny,115,TP 0.05 D | SL 0.5 D | 120 min,162,27.5494,2.3678,77,-24.1429,-0.6894
+NQ|ny,115,TP 0.05 D | SL structure | flat,162,28.0247,2.6898,77,-3.2078,-0.1185
+NQ|ny,115,TP 0.05 D | SL structure | 60 min,162,23.1481,2.1301,77,-4.7013,-0.1736
+NQ|ny,115,TP 0.05 D | SL structure | 120 min,162,24.1049,2.2717,77,-4.3636,-0.1612
+NQ|ny,115,TP 0.05 D | SL aucun | flat,162,37.8889,2.9941,77,9.2857,0.2351
+NQ|ny,115,TP 0.05 D | SL aucun | 120 min,162,26.2901,2.1265,77,3.1299,0.1023
+NQ|ny,115,TP 0.1 D | SL structure | flat,162,36.0617,2.1413,77,-0.2078,-0.0056
+NQ|ny,115,TP 0.2 D | SL 3 x objectif | flat,162,64.3272,2.0002,77,-40.0519,-0.6432
+NQ|ny,115,TP 0.2 D | SL aucun | flat,162,74.3272,2.3520,77,-26.1169,-0.4084
+NQ|ny,115,TP 0.3 D | SL 2 x objectif | flat,162,76.8889,2.1021,77,-56.9740,-0.7829
+NQ|ny,115,TP 0.3 D | SL 3 x objectif | flat,162,81.5617,2.2284,77,-61.0000,-0.7636
+NQ|ny,115,TP 0.3 D | SL aucun | flat,162,79.8951,2.1789,77,-53.6623,-0.6932
+NQ|ny,115,TP aucun | SL aucun | flat,162,161.2037,2.3078,77,-67.0649,-0.7020
+NQ|ny,116,TP 25 % du chemin | SL 2 x objectif | flat,107,71.4579,2.0693,55,-14.0000,-0.2334
+NQ|ny,116,TP 25 % du chemin | SL 3 x objectif | flat,107,85.7664,2.3866,55,3.6182,0.0561
+NQ|ny,116,TP 25 % du chemin | SL 3 x objectif | 120 min,107,69.9439,2.2746,55,-31.4000,-0.5288
+NQ|ny,116,TP 25 % du chemin | SL structure | flat,107,77.2243,2.4326,55,-11.2909,-0.2034
+NQ|ny,116,TP 25 % du chemin | SL aucun | flat,107,90.8411,2.3987,55,-8.4000,-0.1087
+NQ|ny,116,TP 25 % du chemin | SL aucun | 120 min,107,66.0187,2.0735,55,-29.0727,-0.4823
+NQ|ny,116,TP 50 % du chemin | SL 1 x objectif | flat,107,132.0467,2.4884,55,-139.1636,-2.0999
+NQ|ny,116,TP 50 % du chemin | SL 2 x objectif | flat,107,144.0841,2.5379,55,-126.7455,-1.4750
+NQ|ny,116,TP 50 % du chemin | SL 3 x objectif | flat,107,134.1495,2.2489,55,-142.5636,-1.6363
+NQ|ny,116,TP 50 % du chemin | SL 3 x objectif | 120 min,107,91.9159,2.0308,55,-115.9091,-1.8609
+NQ|ny,116,TP 50 % du chemin | SL structure | flat,107,136.7009,2.6563,55,-135.4364,-1.9965
+NQ|ny,116,TP 50 % du chemin | SL aucun | flat,107,163.1682,2.8693,55,-161.3273,-1.7393
+NQ|ny,116,TP 50 % du chemin | SL aucun | 120 min,107,94.8692,2.1145,55,-122.4000,-1.9149
+NQ|ny,116,TP 75 % du chemin | SL 1 x objectif | 120 min,107,103.8972,2.0365,55,-125.8364,-1.7359
+NQ|ny,116,TP 0.05 D | SL 0.5 D | 120 min,107,28.1215,2.1036,55,-24.6545,-0.5792
+NQ|ny,116,TP 0.05 D | SL aucun | flat,107,35.9252,2.3886,55,-13.4545,-0.2461
+NQ|ny,116,TP 0.05 D | SL aucun | 120 min,107,28.0654,2.0847,55,-0.9818,-0.0254
+NQ|ny,116,TP aucun | SL aucun | flat,107,194.0561,2.0059,55,-125.1455,-1.0387
+NQ|ny,117,TP autre bord | SL 0.2 D | flat,271,67.7823,2.0127,160,-20.1438,-0.4572
+NQ|ny,117,TP autre bord | SL 0.5 D | flat,271,105.3948,2.1981,160,-26.3438,-0.4339
+NQ|ny,117,TP autre bord | SL 0.5 x objectif | flat,271,92.8229,2.0130,160,7.3000,0.1318
+NQ|ny,117,TP 75 % du chemin | SL 0.5 x objectif | flat,271,74.0627,2.4352,160,-12.7000,-0.3864
+NQ|ny,117,TP 75 % du chemin | SL 1 x objectif | flat,271,70.8192,2.0315,160,-27.6438,-0.6976
+NQ|ny,117,TP aucun | SL 0.5 D | flat,271,118.7306,2.1127,160,19.0875,0.2687
+NQ|ny,118,TP bord | SL 0.5 D | flat,224,96.7411,2.0247,133,-32.2331,-0.5602
+NQ|ny,118,TP 75 % du chemin | SL 0.2 D | flat,224,63.7188,2.1250,133,-48.2857,-1.3430
+NQ|ny,118,TP 75 % du chemin | SL 0.5 D | flat,224,92.0179,2.1503,133,-44.4962,-0.8241
+NQ|ny,118,TP 75 % du chemin | SL 0.5 x objectif | flat,224,90.8214,2.4762,133,-17.0526,-0.4320
+NQ|ny,118,TP 75 % du chemin | SL 1 x objectif | flat,224,85.9152,2.0427,133,-34.8722,-0.7330
+NQ|ny,119,TP 75 % du chemin | SL 0.2 D | flat,174,75.7471,2.0476,99,-52.3131,-1.1482
+NQ|ny,119,TP 75 % du chemin | SL 0.5 x objectif | flat,174,113.2759,2.4312,99,-14.7677,-0.2821
+NQ|ny,119,TP 75 % du chemin | SL 1 x objectif | flat,174,106.7184,2.0027,99,-29.5960,-0.4724
+NQ|ny,120,TP autre bord | SL structure | flat,273,63.6227,2.1500,160,-25.8125,-0.8045
+NQ|ny,120,TP 50 % du chemin | SL 0.5 D | flat,273,59.1832,2.1198,160,-53.2500,-1.3458
+NQ|ny,120,TP 50 % du chemin | SL structure | flat,273,53.9597,2.9429,160,-41.8062,-1.7643
+NQ|ny,120,TP 50 % du chemin | SL structure | 120 min,273,29.9451,2.0167,160,-43.9937,-2.0329
+NQ|ny,120,TP 75 % du chemin | SL structure | flat,273,47.1209,2.3316,160,-33.2500,-1.2855
+NQ|ny,121,TP 50 % du chemin | SL 0.5 D | flat,239,66.3766,2.0913,140,-64.5929,-1.4342
+NQ|ny,121,TP 50 % du chemin | SL structure | flat,239,61.7238,2.9688,140,-49.2571,-1.8265
+NQ|ny,121,TP 50 % du chemin | SL structure | 120 min,239,34.2929,2.0399,140,-51.7571,-2.1039
+NQ|ny,121,TP 75 % du chemin | SL structure | flat,239,53.0586,2.3145,140,-39.4143,-1.3394
+NQ|ny,122,TP bord | SL structure | flat,176,67.5341,2.0018,103,-47.2136,-1.1592
+NQ|ny,122,TP autre bord | SL structure | flat,176,85.5227,2.0413,103,-57.7379,-1.4057
+NQ|ny,122,TP 50 % du chemin | SL structure | flat,176,67.1023,2.4197,103,-55.3981,-1.5995
+NQ|ny,122,TP 75 % du chemin | SL structure | flat,176,63.5455,2.1363,103,-47.7961,-1.2628
+NQ|ny,122,TP aucun | SL structure | flat,176,112.5739,2.0153,103,-54.7184,-1.2522
+NQ|ny,123,TP bord | SL 1 x objectif | flat,143,93.6364,2.1238,71,-75.4789,-1.2712
+NQ|ny,123,TP bord | SL structure | flat,143,98.3357,2.2333,71,-61.5352,-1.0203
+NQ|ny,123,TP bord | SL aucun | flat,143,102.7692,2.2449,71,-88.3944,-1.1894
+NQ|ny,123,TP milieu | SL 2 x objectif | flat,143,121.8601,2.1764,71,-106.4789,-1.3601
+NQ|ny,123,TP milieu | SL 3 x objectif | flat,143,122.9720,2.1919,71,-97.4225,-1.2366
+NQ|ny,123,TP milieu | SL structure | flat,143,113.0979,2.0792,71,-72.1972,-1.1090
+NQ|ny,123,TP milieu | SL aucun | flat,143,117.0210,2.0549,71,-99.8732,-1.2632
+NQ|ny,123,TP autre bord | SL 2 x objectif | flat,143,134.8462,2.2935,71,-73.5634,-0.8670
+NQ|ny,123,TP autre bord | SL 3 x objectif | flat,143,137.1748,2.3244,71,-75.1831,-0.8841
+NQ|ny,123,TP autre bord | SL structure | flat,143,133.1259,2.3424,71,-51.0704,-0.7113
+NQ|ny,123,TP autre bord | SL aucun | flat,143,135.5944,2.2887,71,-75.1831,-0.8841
+NQ|ny,123,TP 25 % du chemin | SL 3 x objectif | flat,143,50.3636,2.3019,71,-67.1972,-1.4912
+NQ|ny,123,TP 25 % du chemin | SL structure | flat,143,53.7343,2.3741,71,-50.9014,-1.1095
+NQ|ny,123,TP 25 % du chemin | SL aucun | flat,143,64.6713,2.6776,71,-87.9014,-1.3806
+NQ|ny,123,TP 50 % du chemin | SL 0.3 D | flat,143,78.8182,2.2916,71,-29.5352,-0.6994
+NQ|ny,123,TP 50 % du chemin | SL 0.5 D | flat,143,95.9580,2.5477,71,-77.4930,-1.3918
+NQ|ny,123,TP 50 % du chemin | SL 1 x objectif | flat,143,91.6923,2.7851,71,-44.6197,-1.0665
+NQ|ny,123,TP 50 % du chemin | SL 2 x objectif | flat,143,110.6783,3.1818,71,-60.9437,-1.1824
+NQ|ny,123,TP 50 % du chemin | SL 3 x objectif | flat,143,103.8112,2.7934,71,-76.1127,-1.3291
+NQ|ny,123,TP 50 % du chemin | SL structure | flat,143,119.4965,3.5172,71,-52.8732,-1.0430
+NQ|ny,123,TP 50 % du chemin | SL structure | 120 min,143,58.9720,2.0625,71,-41.0986,-0.8643
+NQ|ny,123,TP 50 % du chemin | SL aucun | flat,143,127.9930,3.6260,71,-83.3944,-1.2422
+NQ|ny,123,TP 50 % du chemin | SL aucun | 120 min,143,59.1608,2.0391,71,-31.2113,-0.6565
+NQ|ny,123,TP 75 % du chemin | SL 1 x objectif | flat,143,79.0490,2.1115,71,-51.2113,-0.9438
+NQ|ny,123,TP 75 % du chemin | SL structure | flat,143,100.3077,2.6476,71,-32.5070,-0.5717
+NQ|ny,123,TP 75 % du chemin | SL aucun | flat,143,100.1748,2.4988,71,-63.1268,-0.8772
+NQ|ny,123,TP 0.05 D | SL 0.5 D | 60 min,143,27.2937,2.3678,71,11.9577,0.5523
+NQ|ny,123,TP 0.05 D | SL structure | 60 min,143,25.2727,2.1728,71,5.7887,0.2437
+NQ|ny,123,TP 0.05 D | SL aucun | flat,143,30.8881,2.0184,71,-13.3099,-0.2868
+NQ|ny,123,TP 0.05 D | SL aucun | 60 min,143,25.6434,2.0450,71,19.8873,1.0883
+NQ|ny,123,TP 0.1 D | SL 0.3 D | 60 min,143,34.7902,2.0487,71,-0.1972,-0.0064
+NQ|ny,123,TP 0.1 D | SL 3 x objectif | 60 min,143,34.8112,2.0504,71,-0.1831,-0.0059
+NQ|ny,123,TP 0.1 D | SL structure | flat,143,53.1329,2.9394,71,12.4507,0.3502
+NQ|ny,123,TP 0.1 D | SL aucun | flat,143,59.3217,2.6518,71,-8.1690,-0.1534
+NQ|ny,123,TP 0.2 D | SL structure | flat,143,73.4825,2.5312,71,-51.5493,-0.9321
+NQ|ny,123,TP 0.2 D | SL aucun | flat,143,75.3706,2.3273,71,-74.9718,-1.0630
+NQ|ny,123,TP 0.3 D | SL 3 x objectif | flat,143,90.1608,2.3971,71,-51.7183,-0.6543
+NQ|ny,123,TP 0.3 D | SL structure | flat,143,83.9510,2.4345,71,-20.0845,-0.3189
+NQ|ny,123,TP 0.3 D | SL aucun | flat,143,86.8182,2.2690,71,-49.1972,-0.6307
+NQ|ny,123,TP aucun | SL structure | flat,143,165.9650,2.2861,71,-28.2817,-0.3099
+NQ|ny,123,TP aucun | SL aucun | flat,143,167.3287,2.2442,71,-48.7324,-0.4758
+NQ|ny,124,TP bord | SL 1 x objectif | flat,115,117.4087,2.1521,58,-86.2241,-1.1889
+NQ|ny,124,TP bord | SL structure | flat,115,112.9217,2.0685,58,-90.3793,-1.2326
+NQ|ny,124,TP bord | SL aucun | flat,115,120.1739,2.1228,58,-123.2586,-1.3633
+NQ|ny,124,TP milieu | SL 2 x objectif | flat,115,138.1652,2.0355,58,-115.7241,-1.2512
+NQ|ny,124,TP milieu | SL 3 x objectif | flat,115,144.8783,2.1463,58,-117.6897,-1.2647
+NQ|ny,124,TP milieu | SL aucun | flat,115,144.8783,2.1463,58,-117.6897,-1.2647
+NQ|ny,124,TP autre bord | SL 2 x objectif | flat,115,151.3652,2.1738,58,-105.6034,-1.0756
+NQ|ny,124,TP autre bord | SL 3 x objectif | flat,115,151.3652,2.1738,58,-105.6034,-1.0756
+NQ|ny,124,TP autre bord | SL aucun | flat,115,151.3652,2.1738,58,-105.6034,-1.0756
+NQ|ny,124,TP 25 % du chemin | SL 3 x objectif | flat,115,62.5478,2.3094,58,-77.9138,-1.4150
+NQ|ny,124,TP 25 % du chemin | SL structure | flat,115,64.1043,2.2829,58,-65.6034,-1.1702
+NQ|ny,124,TP 25 % du chemin | SL aucun | flat,115,77.7043,2.5962,58,-110.8966,-1.4266
+NQ|ny,124,TP 50 % du chemin | SL 0.3 D | flat,115,95.7826,2.2545,58,-43.3448,-0.8404
+NQ|ny,124,TP 50 % du chemin | SL 0.5 D | flat,115,113.1826,2.4222,58,-102.0517,-1.5048
+NQ|ny,124,TP 50 % du chemin | SL 1 x objectif | flat,115,113.7739,2.7970,58,-53.0517,-1.0371
+NQ|ny,124,TP 50 % du chemin | SL 2 x objectif | flat,115,139.2696,3.2532,58,-70.3793,-1.1177
+NQ|ny,124,TP 50 % du chemin | SL 3 x objectif | flat,115,131.0522,2.8609,58,-85.2414,-1.2197
+NQ|ny,124,TP 50 % du chemin | SL structure | flat,115,142.4522,3.3920,58,-71.9138,-1.1626
+NQ|ny,124,TP 50 % du chemin | SL aucun | flat,115,153.0174,3.5093,58,-109.2759,-1.3342
+NQ|ny,124,TP 75 % du chemin | SL 1 x objectif | flat,115,98.5652,2.1264,58,-60.5000,-0.9120
+NQ|ny,124,TP 75 % du chemin | SL 2 x objectif | flat,115,103.9304,2.0433,58,-85.8448,-1.1106
+NQ|ny,124,TP 75 % du chemin | SL structure | flat,115,118.6174,2.5309,58,-50.8793,-0.7328
+NQ|ny,124,TP 75 % du chemin | SL aucun | flat,115,120.1913,2.4303,58,-88.3621,-1.0058
+NQ|ny,124,TP 0.05 D | SL 0.5 D | 60 min,115,32.7478,2.6151,58,12.2241,0.4901
+NQ|ny,124,TP 0.05 D | SL structure | 60 min,115,29.5565,2.2974,58,4.3103,0.1552
+NQ|ny,124,TP 0.05 D | SL aucun | flat,115,44.6870,3.2062,58,-28.1207,-0.4975
+NQ|ny,124,TP 0.05 D | SL aucun | 60 min,115,30.6957,2.1996,58,21.9310,1.0715
+NQ|ny,124,TP 0.1 D | SL structure | flat,115,52.0348,2.5273,58,8.2414,0.1969
+NQ|ny,124,TP 0.1 D | SL aucun | flat,115,65.0087,2.6900,58,-26.3621,-0.4095
+NQ|ny,124,TP 0.2 D | SL structure | flat,115,73.8522,2.2624,58,-64.9310,-0.9972
+NQ|ny,124,TP 0.2 D | SL aucun | flat,115,80.8174,2.2731,58,-93.8621,-1.1293
+NQ|ny,124,TP 0.3 D | SL 3 x objectif | flat,115,94.9478,2.3196,58,-68.9483,-0.7470
+NQ|ny,124,TP 0.3 D | SL aucun | flat,115,92.6087,2.2351,58,-65.8621,-0.7240
+NQ|ny,124,TP aucun | SL structure | flat,115,192.6174,2.1900,58,-45.7586,-0.4460
+NQ|ny,124,TP aucun | SL aucun | flat,115,207.8783,2.3366,58,-78.6379,-0.6799
+NQ|ny,125,TP 25 % du chemin | SL 2 x objectif | flat,77,78.1169,2.0127,43,-62.2558,-0.9992
+NQ|ny,125,TP 25 % du chemin | SL 3 x objectif | flat,77,95.5065,2.4735,43,-88.8837,-1.2196
+NQ|ny,125,TP 25 % du chemin | SL structure | flat,77,91.7403,2.2746,43,-76.3256,-1.0676
+NQ|ny,125,TP 25 % du chemin | SL aucun | flat,77,107.9481,2.6079,43,-130.8372,-1.3655
+NQ|ny,125,TP 50 % du chemin | SL 0.5 D | flat,77,141.9870,2.1073,43,-136.7907,-1.6293
+NQ|ny,125,TP 50 % du chemin | SL 1 x objectif | flat,77,161.9740,2.7393,43,-76.4884,-1.1404
+NQ|ny,125,TP 50 % du chemin | SL 2 x objectif | flat,77,193.4286,3.1511,43,-97.8605,-1.1952
+NQ|ny,125,TP 50 % du chemin | SL 3 x objectif | flat,77,175.3117,2.6649,43,-122.3721,-1.3547
+NQ|ny,125,TP 50 % du chemin | SL structure | flat,77,188.9221,3.1087,43,-107.5116,-1.3754
+NQ|ny,125,TP 50 % du chemin | SL aucun | flat,77,201.4805,3.2484,43,-152.9535,-1.5230
+NQ|ny,125,TP 75 % du chemin | SL 1 x objectif | flat,77,135.1688,2.0163,43,-85.9767,-0.9960
+NQ|ny,125,TP 75 % du chemin | SL structure | flat,77,146.2338,2.1600,43,-63.4884,-0.7287
+NQ|ny,125,TP 0.05 D | SL 0.5 D | 60 min,77,33.7143,2.0652,43,25.6047,1.1298
+NQ|ny,125,TP 0.05 D | SL aucun | flat,77,47.4935,3.6055,43,-23.2558,-0.3685
+NQ|ny,125,TP 0.3 D | SL 3 x objectif | flat,77,106.5974,2.0669,43,-108.4186,-1.0002
+NQ|ny,125,TP 0.3 D | SL structure | flat,77,100.4805,2.0786,43,-58.8140,-0.6917
+NQ|ny,126,TP 75 % du chemin | SL 0.2 D | flat,245,55.2816,2.0757,144,-36.0208,-1.1041
+NQ|ny,127,TP 75 % du chemin | SL 0.2 D | flat,199,68.6281,2.1165,117,-49.4530,-1.2447
+NQ|ny,128,TP bord | SL 0.2 D | flat,142,104.1972,2.3390,86,-84.9302,-1.6932
+NQ|ny,128,TP bord | SL 0.3 D | flat,142,97.3380,2.0019,86,-83.9535,-1.2489
+NQ|ny,128,TP bord | SL 0.5 D | flat,142,141.5634,2.3151,86,-40.0814,-0.5242
+NQ|ny,128,TP milieu | SL 0.2 D | flat,142,111.8099,2.1975,86,-47.8837,-0.8213
+NQ|ny,128,TP milieu | SL 0.5 D | flat,142,156.2958,2.2887,86,-11.7674,-0.1462
+NQ|ny,128,TP autre bord | SL 0.2 D | flat,142,119.8028,2.1601,86,-52.8140,-0.8309
+NQ|ny,128,TP autre bord | SL 0.5 D | flat,142,162.0915,2.1953,86,-11.9767,-0.1397
+NQ|ny,128,TP 75 % du chemin | SL 0.2 D | flat,142,104.7606,2.4752,86,-57.4651,-1.1362
+NQ|ny,128,TP 75 % du chemin | SL 0.2 D | 60 min,142,59.9296,2.0118,86,-29.7442,-0.6342
+NQ|ny,128,TP 75 % du chemin | SL 0.2 D | 120 min,142,73.4789,2.0292,86,-54.1860,-1.1104
+NQ|ny,128,TP 75 % du chemin | SL 0.3 D | flat,142,104.0211,2.2106,86,-66.5000,-1.0443
+NQ|ny,128,TP 75 % du chemin | SL 0.5 D | flat,142,125.3239,2.2150,86,-13.6047,-0.1868
+NQ|ny,128,TP 0.2 D | SL 0.2 D | 60 min,142,47.6197,2.0698,86,-29.5349,-0.7938
+NQ|ny,128,TP 0.2 D | SL 1 x objectif | 60 min,142,47.6197,2.0698,86,-29.5349,-0.7938
+NQ|ny,128,TP aucun | SL 0.2 D | flat,142,156.1901,2.0250,86,-37.6512,-0.5046
+NQ|ny,128,TP aucun | SL 0.5 D | flat,142,179.2254,2.1054,86,22.7674,0.2300
+NQ|ny,129,TP milieu | SL structure | 120 min,256,42.4609,2.0001,150,-31.8867,-1.0231
+NQ|ny,129,TP 25 % du chemin | SL 2 x objectif | 60 min,256,26.1172,2.1155,150,-6.4200,-0.3083
+NQ|ny,129,TP 25 % du chemin | SL 2 x objectif | 120 min,256,30.1562,2.1604,150,-1.9867,-0.0869
+NQ|ny,129,TP 25 % du chemin | SL structure | flat,256,29.9414,2.5173,150,-32.1800,-1.5475
+NQ|ny,129,TP 25 % du chemin | SL structure | 60 min,256,20.6484,2.1431,150,-35.3467,-1.8180
+NQ|ny,129,TP 25 % du chemin | SL structure | 120 min,256,32.0273,3.0984,150,-29.8867,-1.5956
+NQ|ny,129,TP 50 % du chemin | SL structure | flat,256,51.4023,2.7661,150,-58.1533,-2.2006
+NQ|ny,129,TP 50 % du chemin | SL structure | 120 min,256,44.0664,2.7742,150,-49.0267,-2.0088
+NQ|ny,129,TP 75 % du chemin | SL structure | flat,256,48.8633,2.1930,150,-40.3133,-1.3204
+NQ|ny,129,TP 75 % du chemin | SL structure | 120 min,256,44.4922,2.2758,150,-35.1600,-1.3149
+NQ|ny,129,TP 0.05 D | SL 0.1 D | flat,256,13.5859,2.0670,150,-6.9933,-0.6633
+NQ|ny,129,TP 0.05 D | SL 0.1 D | 60 min,256,13.3984,2.0533,150,-6.9933,-0.6652
+NQ|ny,129,TP 0.05 D | SL 0.1 D | 120 min,256,13.1836,2.0085,150,-6.9933,-0.6633
+NQ|ny,129,TP 0.05 D | SL 2 x objectif | flat,256,13.5781,2.0654,150,-7.0133,-0.6650
+NQ|ny,129,TP 0.05 D | SL 2 x objectif | 60 min,256,13.3867,2.0510,150,-7.0133,-0.6670
+NQ|ny,129,TP 0.05 D | SL 2 x objectif | 120 min,256,13.1758,2.0070,150,-7.0133,-0.6650
+NQ|ny,129,TP 0.05 D | SL structure | 120 min,256,14.6289,2.1700,150,-25.9133,-1.7963
+NQ|ny,129,TP 0.1 D | SL structure | flat,256,26.0625,2.5633,150,-31.7533,-1.5176
+NQ|ny,129,TP 0.1 D | SL structure | 60 min,256,20.7148,2.2247,150,-37.8733,-1.9024
+NQ|ny,129,TP 0.1 D | SL structure | 120 min,256,25.8828,2.6948,150,-31.1600,-1.6209
+NQ|ny,130,TP 25 % du chemin | SL 2 x objectif | 60 min,215,31.1349,2.1251,133,-4.7293,-0.2015
+NQ|ny,130,TP 25 % du chemin | SL 2 x objectif | 120 min,215,35.9442,2.1691,133,0.2707,0.0105
+NQ|ny,130,TP 25 % du chemin | SL 3 x objectif | 60 min,215,30.4140,2.0046,133,-8.2406,-0.3301
+NQ|ny,130,TP 25 % du chemin | SL structure | flat,215,36.1302,2.5707,133,-28.5188,-1.2364
+NQ|ny,130,TP 25 % du chemin | SL structure | 60 min,215,25.0651,2.2062,133,-32.0902,-1.4914
+NQ|ny,130,TP 25 % du chemin | SL structure | 120 min,215,38.6140,3.1711,133,-25.9323,-1.2534
+NQ|ny,130,TP 50 % du chemin | SL structure | flat,215,63.1070,2.8884,133,-56.0226,-1.9039
+NQ|ny,130,TP 50 % du chemin | SL structure | 60 min,215,30.7023,2.1121,133,-57.0150,-2.1329
+NQ|ny,130,TP 50 % du chemin | SL structure | 120 min,215,53.8419,2.8833,133,-45.7293,-1.6871
+NQ|ny,130,TP 75 % du chemin | SL structure | flat,215,58.6512,2.2305,133,-36.8797,-1.0822
+NQ|ny,130,TP 75 % du chemin | SL structure | 120 min,215,53.4605,2.3175,133,-31.0677,-1.0446
+NQ|ny,130,TP 0.05 D | SL 0.1 D | flat,215,15.9860,2.2557,133,-2.0977,-0.1884
+NQ|ny,130,TP 0.05 D | SL 0.1 D | 60 min,215,15.7628,2.2440,133,-2.0977,-0.1891
+NQ|ny,130,TP 0.05 D | SL 0.1 D | 120 min,215,15.5070,2.1915,133,-2.0977,-0.1884
+NQ|ny,130,TP 0.05 D | SL 2 x objectif | flat,215,15.9814,2.2549,133,-2.1353,-0.1918
+NQ|ny,130,TP 0.05 D | SL 2 x objectif | 60 min,215,15.7535,2.2423,133,-2.1353,-0.1924
+NQ|ny,130,TP 0.05 D | SL 2 x objectif | 120 min,215,15.5023,2.1907,133,-2.1353,-0.1918
+NQ|ny,130,TP 0.05 D | SL structure | flat,215,19.8651,3.0389,133,-21.3910,-1.2033
+NQ|ny,130,TP 0.05 D | SL structure | 60 min,215,18.5721,2.9811,133,-30.7293,-1.7679
+NQ|ny,130,TP 0.05 D | SL structure | 120 min,215,19.9581,3.1056,133,-19.6015,-1.3016
+NQ|ny,130,TP 0.1 D | SL structure | flat,215,29.1070,2.7772,133,-29.4211,-1.3024
+NQ|ny,130,TP 0.1 D | SL structure | 60 min,215,24.9349,2.6292,133,-36.3233,-1.6977
+NQ|ny,130,TP 0.1 D | SL structure | 120 min,215,29.0140,2.9378,133,-28.7519,-1.3973
+NQ|ny,131,TP bord | SL structure | flat,152,64.1711,2.0451,101,-60.4554,-1.4213
+NQ|ny,131,TP bord | SL structure | 120 min,152,69.1711,2.3244,101,-34.9109,-0.9155
+NQ|ny,131,TP milieu | SL structure | flat,152,80.0592,2.2274,101,-65.7228,-1.4217
+NQ|ny,131,TP milieu | SL structure | 120 min,152,77.5000,2.5285,101,-30.8713,-0.7433
+NQ|ny,131,TP autre bord | SL structure | flat,152,85.2566,2.1404,101,-78.1386,-1.7519
+NQ|ny,131,TP autre bord | SL structure | 120 min,152,65.4671,2.1769,101,-31.8119,-0.7712
+NQ|ny,131,TP 25 % du chemin | SL structure | flat,152,40.1513,2.0860,101,-30.7822,-1.0660
+NQ|ny,131,TP 25 % du chemin | SL structure | 120 min,152,43.6645,2.6499,101,-25.3861,-0.9968
+NQ|ny,131,TP 50 % du chemin | SL structure | flat,152,72.0855,2.4128,101,-69.6931,-1.8839
+NQ|ny,131,TP 50 % du chemin | SL structure | 120 min,152,60.8618,2.4135,101,-54.1485,-1.6034
+NQ|ny,131,TP 75 % du chemin | SL structure | flat,152,85.9934,2.4722,101,-46.5941,-1.0839
+NQ|ny,131,TP 75 % du chemin | SL structure | 120 min,152,75.8158,2.4697,101,-38.8911,-1.0502
+NQ|ny,131,TP 0.05 D | SL structure | 120 min,152,15.0395,2.0241,101,-18.5743,-1.0797
+NQ|ny,131,TP 0.1 D | SL structure | 120 min,152,24.3026,2.2439,101,-35.3267,-1.4551
+NQ|ny,131,TP 0.2 D | SL structure | flat,152,43.9342,2.3323,101,-21.0000,-0.5651
+NQ|ny,131,TP 0.2 D | SL structure | 120 min,152,38.2632,2.3795,101,-18.1287,-0.5263
+NQ|ny,131,TP 0.3 D | SL structure | flat,152,64.3026,2.6480,101,-47.1782,-1.1405
+NQ|ny,131,TP 0.3 D | SL structure | 120 min,152,50.5855,2.4679,101,-37.0990,-1.0149
+NQ|ny,131,TP aucun | SL structure | 120 min,152,65.4671,2.1769,101,-31.8119,-0.7712
+NQ|ny,132,TP 50 % du chemin | SL aucun | flat,89,84.8315,2.0608,44,-23.2500,-0.3092
+NQ|ny,132,TP 0.05 D | SL aucun | flat,89,40.6067,2.4771,44,20.7273,0.3585
+NQ|ny,135,TP 0.3 D | SL 0.1 D | flat,302,43.8477,2.6251,173,-31.5145,-1.4022
+NQ|ny,135,TP 0.3 D | SL 0.1 D | 60 min,302,30.0464,2.0532,173,-25.5607,-1.1580
+NQ|ny,135,TP 0.3 D | SL 0.1 D | 120 min,302,35.8974,2.2847,173,-25.4798,-1.1305
+NQ|ny,135,TP 0.3 D | SL 0.2 D | flat,302,46.6258,2.1544,173,-48.3064,-1.4801
+NQ|ny,135,TP 0.3 D | SL 0.3 D | flat,302,54.2152,2.1654,173,-66.4566,-1.6588
+NQ|ny,135,TP 0.3 D | SL 0.5 x objectif | flat,302,45.0497,2.3216,173,-23.5723,-0.8256
+NQ|ny,135,TP 0.3 D | SL 1 x objectif | flat,302,54.2152,2.1654,173,-66.4566,-1.6588
+NQ|ny,135,TP aucun | SL 0.05 D | 120 min,302,32.1258,2.0293,173,-40.8439,-2.8201
+NQ|ny,135,TP aucun | SL 0.1 D | flat,302,69.5861,2.6341,173,-31.5087,-1.0674
+NQ|ny,135,TP aucun | SL 0.1 D | 60 min,302,38.4934,2.1419,173,-27.4624,-1.0788
+NQ|ny,135,TP aucun | SL 0.1 D | 120 min,302,56.9536,2.6240,173,-26.3237,-0.9581
+NQ|ny,135,TP aucun | SL 0.2 D | flat,302,78.0795,2.3235,173,-55.0405,-1.1938
+NQ|ny,135,TP aucun | SL 0.2 D | 120 min,302,55.1556,2.0868,173,-58.7457,-1.6065
+NQ|ny,135,TP aucun | SL 0.3 D | flat,302,75.3742,2.0249,173,-52.5087,-0.9027
+NQ|ny,136,TP aucun | SL 0.1 D | flat,198,81.2273,2.3368,104,-18.9423,-0.5085
+NQ|ny,136,TP aucun | SL 0.2 D | flat,198,106.9747,2.3488,104,-50.9904,-1.0600
+NQ|ny,136,TP aucun | SL 0.3 D | flat,198,107.2475,2.1548,104,-51.1827,-0.8478
+NQ|ny,138,TP 0.3 D | SL 0.5 x objectif | flat,314,41.9363,2.2018,182,-22.4560,-0.8359
+NQ|ny,141,TP bord | SL 1 x objectif | flat,130,48.0615,2.0937,72,-49.1667,-1.3360
+NQ|ny,141,TP bord | SL structure | 120 min,130,43.4692,2.0118,72,-101.3889,-2.3597
+NQ|ny,141,TP milieu | SL 1 x objectif | flat,130,54.9769,2.0888,72,-58.6806,-1.3496
+NQ|ny,141,TP 50 % du chemin | SL 2 x objectif | flat,130,34.8000,2.3115,72,-31.7222,-1.0090
+NQ|ny,141,TP 50 % du chemin | SL 2 x objectif | 120 min,130,30.1231,2.1877,72,-47.0694,-1.5068
+NQ|ny,141,TP 50 % du chemin | SL 3 x objectif | flat,130,43.1692,2.8247,72,-43.0417,-1.1865
+NQ|ny,141,TP 50 % du chemin | SL 3 x objectif | 120 min,130,34.7000,2.4535,72,-58.0417,-1.6310
+NQ|ny,141,TP 75 % du chemin | SL 0.2 D | flat,130,40.8231,2.0184,72,-72.2083,-2.3457
+NQ|ny,141,TP 75 % du chemin | SL 1 x objectif | flat,130,43.4615,2.3718,72,-44.6528,-1.5804
+NQ|ny,141,TP 75 % du chemin | SL 1 x objectif | 120 min,130,34.4538,2.0315,72,-37.8194,-1.2865
+NQ|ny,141,TP 75 % du chemin | SL 2 x objectif | flat,130,46.8846,2.2959,72,-90.0417,-2.3047
+NQ|ny,141,TP 75 % du chemin | SL 2 x objectif | 120 min,130,44.3923,2.4424,72,-85.3611,-2.2082
+NQ|ny,141,TP 75 % du chemin | SL 3 x objectif | 120 min,130,43.2385,2.2172,72,-90.6250,-2.0502
+NQ|ny,141,TP 75 % du chemin | SL structure | 120 min,130,39.0231,2.0587,72,-87.9444,-2.1622
+NQ|ny,141,TP 0.2 D | SL 0.2 D | flat,130,55.3000,2.0033,72,-42.0278,-1.0379
+NQ|ny,141,TP 0.2 D | SL 1 x objectif | flat,130,55.3000,2.0033,72,-42.0278,-1.0379
+NQ|ny,142,TP bord | SL 1 x objectif | flat,71,82.5775,2.0453,40,-78.4250,-1.2043
+NQ|ny,142,TP milieu | SL 1 x objectif | flat,71,92.3803,2.0563,40,-87.4250,-1.1575
+NQ|ny,142,TP 50 % du chemin | SL 0.2 D | flat,71,66.3380,2.7828,40,-96.7500,-2.1640
+NQ|ny,142,TP 50 % du chemin | SL 0.2 D | 120 min,71,50.7183,2.1557,40,-79.6750,-1.8241
+NQ|ny,142,TP 50 % du chemin | SL 0.3 D | flat,71,74.1408,2.8905,40,-69.5000,-1.1835
+NQ|ny,142,TP 50 % du chemin | SL 0.3 D | 60 min,71,46.6620,2.1128,40,-63.6500,-1.1933
+NQ|ny,142,TP 50 % du chemin | SL 0.3 D | 120 min,71,57.6479,2.3316,40,-68.0000,-1.2091
+NQ|ny,142,TP 50 % du chemin | SL 0.5 D | flat,71,80.7324,3.0642,40,-112.0750,-1.4481
+NQ|ny,142,TP 50 % du chemin | SL 0.5 D | 120 min,71,55.2394,2.0864,40,-96.2250,-1.3475
+NQ|ny,142,TP 50 % du chemin | SL 2 x objectif | flat,71,66.1549,2.5508,40,-51.7250,-0.9245
+NQ|ny,142,TP 50 % du chemin | SL 2 x objectif | 60 min,71,46.6056,2.1108,40,-64.1250,-1.2566
+NQ|ny,142,TP 50 % du chemin | SL 2 x objectif | 120 min,71,57.5915,2.4452,40,-79.3500,-1.4363
+NQ|ny,142,TP 50 % du chemin | SL 3 x objectif | flat,71,85.1831,3.4175,40,-77.1750,-1.2014
+NQ|ny,142,TP 50 % du chemin | SL 3 x objectif | 60 min,71,54.2817,2.5223,40,-93.4750,-1.5422
+NQ|ny,142,TP 50 % du chemin | SL 3 x objectif | 120 min,71,69.6761,3.0403,40,-104.1750,-1.6663
+NQ|ny,142,TP 50 % du chemin | SL structure | flat,71,66.0986,2.5554,40,-71.3000,-1.1010
+NQ|ny,142,TP 50 % du chemin | SL structure | 120 min,71,54.6479,2.2622,40,-96.2000,-1.5277
+NQ|ny,142,TP 50 % du chemin | SL aucun | 120 min,71,57.3662,2.1635,40,-112.4500,-1.4563
+NQ|ny,142,TP 75 % du chemin | SL 0.2 D | flat,71,76.5775,2.3816,40,-131.6000,-2.5722
+NQ|ny,142,TP 75 % du chemin | SL 0.2 D | 120 min,71,61.2958,2.0519,40,-108.0250,-2.1616
+NQ|ny,142,TP 75 % du chemin | SL 0.3 D | 120 min,71,67.0986,2.0840,40,-132.7500,-2.1318
+NQ|ny,142,TP 75 % du chemin | SL 1 x objectif | flat,71,78.5915,2.4475,40,-79.3500,-1.5991
+NQ|ny,142,TP 75 % du chemin | SL 1 x objectif | 120 min,71,62.0986,2.0892,40,-67.0500,-1.2908
+NQ|ny,142,TP 75 % du chemin | SL 2 x objectif | flat,71,86.1549,2.4646,40,-159.6500,-2.3705
+NQ|ny,142,TP 75 % du chemin | SL 2 x objectif | 60 min,71,56.0000,2.0625,40,-131.5250,-2.1017
+NQ|ny,142,TP 75 % du chemin | SL 2 x objectif | 120 min,71,81.5915,2.6690,40,-151.2250,-2.2644
+NQ|ny,142,TP 75 % du chemin | SL 3 x objectif | 120 min,71,72.0986,2.1983,40,-160.8000,-2.1042
+NQ|ny,142,TP 75 % du chemin | SL structure | 120 min,71,67.6056,2.1806,40,-149.0750,-2.1312
+NQ|ny,142,TP 75 % du chemin | SL aucun | 120 min,71,68.8310,2.0389,40,-166.1750,-2.0288
+NQ|ny,142,TP 0.05 D | SL 0.3 D | 60 min,71,31.0141,2.2958,40,-62.6250,-1.5003
+NQ|ny,142,TP 0.05 D | SL structure | 60 min,71,28.8028,2.1532,40,-57.7000,-1.4198
+NQ|ny,142,TP 0.05 D | SL aucun | 60 min,71,31.6479,2.1683,40,-49.3000,-1.1383
+NQ|ny,142,TP 0.1 D | SL 0.3 D | flat,71,51.3239,2.1509,40,-56.4750,-1.0565
+NQ|ny,142,TP 0.1 D | SL 0.3 D | 60 min,71,50.6901,2.3512,40,-45.7250,-0.9113
+NQ|ny,142,TP 0.1 D | SL 0.3 D | 120 min,71,50.3944,2.1875,40,-45.4750,-0.9003
+NQ|ny,142,TP 0.1 D | SL 0.5 D | 60 min,71,49.0563,2.1324,40,-58.4500,-1.0329
+NQ|ny,142,TP 0.1 D | SL 3 x objectif | flat,71,51.2535,2.1463,40,-56.4750,-1.0564
+NQ|ny,142,TP 0.1 D | SL 3 x objectif | 60 min,71,50.6197,2.3460,40,-45.7750,-0.9120
+NQ|ny,142,TP 0.1 D | SL 3 x objectif | 120 min,71,50.3099,2.1817,40,-45.5000,-0.9006
+NQ|ny,142,TP 0.1 D | SL structure | 120 min,71,46.0282,2.0041,40,-59.9250,-1.0817
+NQ|ny,142,TP 0.1 D | SL aucun | 60 min,71,51.0704,2.2748,40,-67.9250,-1.1181
+NQ|ny,142,TP 0.1 D | SL aucun | 120 min,71,50.2535,2.0353,40,-94.1500,-1.2915
+NQ|ny,144,TP 0.3 D | SL 0.1 D | flat,281,42.8114,2.4515,168,-30.2500,-1.3196
+NQ|ny,144,TP 0.3 D | SL 0.1 D | 120 min,281,35.3132,2.1517,168,-24.0357,-1.0456
+NQ|ny,144,TP 0.3 D | SL 0.5 x objectif | flat,281,42.3737,2.0916,168,-19.8452,-0.6815
+NQ|ny,144,TP aucun | SL 0.1 D | flat,281,75.8505,2.6982,168,-30.2976,-1.0024
+NQ|ny,144,TP aucun | SL 0.1 D | 120 min,281,58.7224,2.5649,168,-26.5595,-0.9514
+NQ|ny,144,TP aucun | SL 0.2 D | flat,281,84.1922,2.3581,168,-50.0893,-1.0604
+NQ|ny,144,TP aucun | SL 0.3 D | flat,281,83.9893,2.1279,168,-44.7976,-0.7518
+NQ|ny,145,TP aucun | SL 0.1 D | flat,182,98.6538,2.6332,98,-10.6735,-0.2710
+NQ|ny,145,TP aucun | SL 0.2 D | flat,182,129.1813,2.6757,98,-49.8469,-0.9900
+NQ|ny,145,TP aucun | SL 0.3 D | flat,182,129.0879,2.4554,98,-51.4082,-0.8117
+NQ|ny,150,TP bord | SL 0.3 D | 120 min,82,60.8171,2.4300,44,-13.5909,-0.3102
+NQ|ny,150,TP bord | SL 0.5 D | 60 min,82,48.6098,2.3443,44,-19.7273,-0.4725
+NQ|ny,150,TP bord | SL 0.5 D | 120 min,82,64.7561,2.5311,44,-42.1136,-0.7840
+NQ|ny,150,TP bord | SL 2 x objectif | 120 min,82,56.4268,2.2245,44,-48.9545,-0.9860
+NQ|ny,150,TP bord | SL 3 x objectif | 120 min,82,54.4268,2.0448,44,-47.6591,-0.8828
+NQ|ny,150,TP bord | SL structure | 60 min,82,47.8780,2.3077,44,-20.5682,-0.4978
+NQ|ny,150,TP bord | SL structure | 120 min,82,62.0732,2.4032,44,-50.9091,-0.9739
+NQ|ny,150,TP bord | SL aucun | flat,82,66.3293,2.1237,44,-52.7955,-0.7822
+NQ|ny,150,TP bord | SL aucun | 60 min,82,48.3171,2.3205,44,-26.2727,-0.5740
+NQ|ny,150,TP bord | SL aucun | 120 min,82,67.1585,2.7189,44,-57.1364,-0.9527
+NQ|ny,150,TP 50 % du chemin | SL 0.3 D | flat,82,43.6341,2.2076,44,-29.3636,-0.7214
+NQ|ny,150,TP 50 % du chemin | SL 0.5 D | flat,82,54.3171,3.0061,44,-32.9545,-0.6671
+NQ|ny,150,TP 50 % du chemin | SL 0.5 D | 60 min,82,34.7317,2.0658,44,-6.0227,-0.1576
+NQ|ny,150,TP 50 % du chemin | SL 3 x objectif | flat,82,45.3415,2.3899,44,-33.9545,-0.8710
+NQ|ny,150,TP 50 % du chemin | SL structure | flat,82,45.4878,2.3063,44,-17.8182,-0.3963
+NQ|ny,150,TP 50 % du chemin | SL structure | 60 min,82,34.0000,2.0215,44,-4.6818,-0.1252
+NQ|ny,150,TP 50 % du chemin | SL aucun | flat,82,46.8293,2.1540,44,-31.2955,-0.5151
+NQ|ny,150,TP 50 % du chemin | SL aucun | 60 min,82,34.4390,2.0360,44,-12.5682,-0.2949
+NQ|ny,150,TP 75 % du chemin | SL 0.3 D | flat,82,55.7683,2.2312,44,-57.6364,-1.2800
+NQ|ny,150,TP 75 % du chemin | SL 0.5 D | flat,82,60.7683,2.3819,44,-66.2500,-1.2217
+NQ|ny,150,TP 75 % du chemin | SL 0.5 D | 60 min,82,42.9024,2.2940,44,-20.1818,-0.4848
+NQ|ny,150,TP 75 % du chemin | SL 0.5 D | 120 min,82,47.3659,2.0386,44,-46.2500,-0.8909
+NQ|ny,150,TP 75 % du chemin | SL 2 x objectif | flat,82,55.2317,2.3012,44,-64.2727,-1.5019
+NQ|ny,150,TP 75 % du chemin | SL 3 x objectif | flat,82,55.9268,2.1807,44,-47.9091,-1.0349
+NQ|ny,150,TP 75 % du chemin | SL structure | flat,82,57.0244,2.1599,44,-60.9545,-1.2064
+NQ|ny,150,TP 75 % du chemin | SL structure | 60 min,82,42.1707,2.2537,44,-21.0227,-0.5103
+NQ|ny,150,TP 75 % du chemin | SL aucun | flat,82,64.9268,2.4703,44,-60.9091,-0.9477
+NQ|ny,150,TP 75 % du chemin | SL aucun | 60 min,82,42.6098,2.2670,44,-26.7273,-0.5854
+NQ|ny,150,TP 75 % du chemin | SL aucun | 120 min,82,49.7683,2.2336,44,-61.2727,-1.0503
+NQ|ny,150,TP 0.05 D | SL 0.5 D | flat,82,36.8171,2.3777,44,3.7955,0.0957
+NQ|ny,150,TP 0.05 D | SL aucun | flat,82,35.0122,2.0989,44,-1.4091,-0.0269
+NQ|ny,150,TP 0.1 D | SL 0.3 D | flat,82,52.3537,2.0793,44,2.4091,0.0534
+NQ|ny,150,TP 0.1 D | SL 0.3 D | 60 min,82,46.6098,2.1718,44,0.3864,0.0097
+NQ|ny,150,TP 0.1 D | SL 0.3 D | 120 min,82,49.1707,2.1762,44,16.4318,0.4015
+NQ|ny,150,TP 0.1 D | SL 0.5 D | flat,82,71.4146,2.9546,44,-12.6364,-0.2263
+NQ|ny,150,TP 0.1 D | SL 0.5 D | 60 min,82,54.6585,2.6837,44,19.1136,0.4821
+NQ|ny,150,TP 0.1 D | SL 0.5 D | 120 min,82,53.1829,2.1713,44,5.2727,0.1052
+NQ|ny,150,TP 0.1 D | SL 3 x objectif | flat,82,52.3537,2.0792,44,2.4545,0.0544
+NQ|ny,150,TP 0.1 D | SL 3 x objectif | 60 min,82,46.5976,2.1708,44,0.3864,0.0097
+NQ|ny,150,TP 0.1 D | SL 3 x objectif | 120 min,82,49.1585,2.1753,44,16.4545,0.4020
+NQ|ny,150,TP 0.1 D | SL structure | 60 min,82,50.6220,2.4285,44,18.2727,0.4660
+NQ|ny,150,TP 0.1 D | SL structure | 120 min,82,49.7195,2.0539,44,-0.4773,-0.0099
+NQ|ny,150,TP 0.1 D | SL aucun | flat,82,70.1829,2.6115,44,-7.8182,-0.1190
+NQ|ny,150,TP 0.1 D | SL aucun | 60 min,82,54.3659,2.6578,44,12.5682,0.2857
+NQ|ny,150,TP 0.1 D | SL aucun | 120 min,82,55.9268,2.3899,44,-9.7500,-0.1709
+NQ|ny,153,TP aucun | SL 0.05 D | 120 min,256,37.1914,2.0661,150,-46.8267,-3.5958
+NQ|ny,153,TP aucun | SL 0.1 D | flat,256,78.1172,2.6262,150,-42.8533,-1.5176
+NQ|ny,153,TP aucun | SL 0.1 D | 120 min,256,61.4961,2.5237,150,-33.9600,-1.2250
+NQ|ny,153,TP aucun | SL 0.2 D | flat,256,82.2656,2.1757,150,-51.5000,-1.0561
+NQ|ny,154,TP aucun | SL 0.1 D | flat,164,90.0244,2.3780,86,1.5349,0.0351
+NQ|ny,154,TP aucun | SL 0.2 D | flat,164,101.5854,2.1306,86,-42.9651,-0.7965
+NQ|ny,155,TP 0.2 D | SL 0.5 D | flat,53,113.5094,2.2469,41,-28.6829,-0.3475
+NQ|ny,155,TP 0.2 D | SL 0.5 D | 120 min,53,107.4151,2.3347,41,-20.3415,-0.2638
+NQ|ny,155,TP 0.2 D | SL 3 x objectif | 120 min,53,102.1321,2.1043,41,-36.4390,-0.4253
+NQ|ny,155,TP 0.2 D | SL aucun | 120 min,53,104.7358,2.1957,41,-39.2439,-0.4250
+NQ|ny,158,TP 0.05 D | SL 0.1 D | 60 min,134,16.8955,2.0022,89,-5.7416,-0.4346
+ES|ny,270,TP bord | SL 0.3 D | flat,310,15.8323,2.0977,168,-4.1881,-0.5695
+ES|ny,270,TP bord | SL 0.5 x objectif | flat,310,18.0161,2.1110,168,-3.9679,-0.5387
+ES|ny,270,TP autre bord | SL 0.3 D | flat,310,19.7129,2.4215,168,-6.9798,-0.8019
+ES|ny,270,TP autre bord | SL 0.3 D | 120 min,310,10.4710,2.0471,168,-3.7417,-0.4805
+ES|ny,270,TP autre bord | SL 0.5 x objectif | flat,310,20.2032,2.3090,168,-2.6048,-0.2718
+ES|ny,270,TP 50 % du chemin | SL 0.3 D | flat,310,12.7323,2.2653,168,-6.2952,-0.9956
+ES|ny,270,TP 50 % du chemin | SL 1 x objectif | flat,310,13.1387,2.1700,168,-4.5036,-0.6683
+ES|ny,270,TP 50 % du chemin | SL aucun | flat,310,14.5419,2.0474,168,-3.9024,-0.4456
+ES|ny,270,TP 75 % du chemin | SL 0.3 D | flat,310,13.0871,2.0601,168,-4.2833,-0.6143
+ES|ny,270,TP 0.2 D | SL 0.2 D | flat,310,7.6710,2.0465,168,-2.7417,-0.5087
+ES|ny,270,TP 0.2 D | SL 0.2 D | 120 min,310,7.0774,2.0243,168,-2.8012,-0.5489
+ES|ny,270,TP 0.2 D | SL 0.3 D | flat,310,8.7710,2.0417,168,-0.4679,-0.0733
+ES|ny,270,TP 0.2 D | SL 0.3 D | 120 min,310,8.1710,2.1437,168,-0.4321,-0.0735
+ES|ny,270,TP 0.2 D | SL 1 x objectif | flat,310,7.6710,2.0465,168,-2.7417,-0.5087
+ES|ny,270,TP 0.2 D | SL 1 x objectif | 120 min,310,7.0774,2.0243,168,-2.8012,-0.5489
+ES|ny,270,TP 0.2 D | SL 2 x objectif | 120 min,310,8.2677,2.0359,168,-1.4500,-0.2257
+ES|ny,270,TP 0.3 D | SL 0.3 D | flat,310,11.7903,2.2666,168,0.3000,0.0397
+ES|ny,270,TP 0.3 D | SL 0.3 D | 120 min,310,8.9484,2.0236,168,0.0381,0.0057
+ES|ny,270,TP 0.3 D | SL 1 x objectif | flat,310,11.7903,2.2666,168,0.3000,0.0397
+ES|ny,270,TP 0.3 D | SL 1 x objectif | 120 min,310,8.9484,2.0236,168,0.0381,0.0057
+ES|ny,270,TP aucun | SL 0.3 D | 120 min,310,11.3710,2.1263,168,-1.5929,-0.1972
+ES|ny,271,TP bord | SL 0.3 D | flat,258,19.0442,2.1144,144,-4.2903,-0.5068
+ES|ny,271,TP bord | SL 0.5 x objectif | flat,258,22.6527,2.2146,144,-4.1167,-0.4795
+ES|ny,271,TP bord | SL 1 x objectif | 120 min,258,15.1411,2.0304,144,-1.3458,-0.1664
+ES|ny,271,TP bord | SL 3 x objectif | 120 min,258,15.4085,2.0016,144,4.8208,0.5894
+ES|ny,271,TP milieu | SL 0.3 D | flat,258,19.9705,2.2180,144,-9.9361,-1.0871
+ES|ny,271,TP milieu | SL 0.3 D | 120 min,258,12.1954,2.1126,144,-6.1375,-0.7371
+ES|ny,271,TP milieu | SL 0.5 x objectif | flat,258,22.1643,2.0760,144,-3.6306,-0.3739
+ES|ny,271,TP milieu | SL 1 x objectif | 120 min,258,17.6411,2.1698,144,0.6264,0.0727
+ES|ny,271,TP milieu | SL 2 x objectif | 120 min,258,17.1140,2.0696,144,0.2861,0.0320
+ES|ny,271,TP milieu | SL 3 x objectif | flat,258,25.1488,2.1700,144,-5.3806,-0.4367
+ES|ny,271,TP milieu | SL 3 x objectif | 120 min,258,16.9667,2.0491,144,0.6958,0.0782
+ES|ny,271,TP milieu | SL aucun | flat,258,23.9473,2.0443,144,-6.6097,-0.5238
+ES|ny,271,TP autre bord | SL 0.3 D | flat,258,24.1643,2.5308,144,-10.6444,-1.1043
+ES|ny,271,TP autre bord | SL 0.3 D | 120 min,258,12.2690,2.0727,144,-6.5056,-0.7553
+ES|ny,271,TP autre bord | SL 0.5 D | flat,258,23.9783,2.2806,144,-13.4847,-1.0943
+ES|ny,271,TP autre bord | SL 0.5 x objectif | flat,258,24.1954,2.3257,144,-4.9847,-0.4564
+ES|ny,271,TP autre bord | SL 2 x objectif | flat,258,26.1915,2.3426,144,-5.7556,-0.4397
+ES|ny,271,TP autre bord | SL 3 x objectif | flat,258,26.0287,2.3246,144,-8.3181,-0.6173
+ES|ny,271,TP autre bord | SL aucun | flat,258,26.5054,2.3595,144,-10.6236,-0.7364
+ES|ny,271,TP 50 % du chemin | SL 0.3 D | flat,258,15.2884,2.2789,144,-7.8944,-1.0743
+ES|ny,271,TP 50 % du chemin | SL 1 x objectif | flat,258,16.6333,2.2934,144,-5.0403,-0.6414
+ES|ny,271,TP 50 % du chemin | SL aucun | flat,258,18.2225,2.1761,144,-5.4361,-0.5323
+ES|ny,271,TP 0.2 D | SL 0.2 D | flat,258,8.9047,2.1678,144,-5.8944,-1.0088
+ES|ny,271,TP 0.2 D | SL 0.2 D | 120 min,258,8.5364,2.1975,144,-5.5958,-1.0032
+ES|ny,271,TP 0.2 D | SL 0.3 D | flat,258,10.2457,2.1812,144,-3.2694,-0.4694
+ES|ny,271,TP 0.2 D | SL 0.3 D | 120 min,258,9.4744,2.2149,144,-3.1028,-0.4818
+ES|ny,271,TP 0.2 D | SL 1 x objectif | flat,258,8.9047,2.1678,144,-5.8944,-1.0088
+ES|ny,271,TP 0.2 D | SL 1 x objectif | 120 min,258,8.5364,2.1975,144,-5.5958,-1.0032
+ES|ny,271,TP 0.2 D | SL 2 x objectif | 120 min,258,10.1101,2.2247,144,-3.5056,-0.4976
+ES|ny,271,TP 0.2 D | SL aucun | flat,258,12.7806,2.2191,144,-0.6792,-0.0705
+ES|ny,271,TP 0.3 D | SL 0.3 D | flat,258,14.0946,2.4429,144,-3.7486,-0.4613
+ES|ny,271,TP 0.3 D | SL 0.3 D | 120 min,258,10.1760,2.0391,144,-2.7903,-0.3852
+ES|ny,271,TP 0.3 D | SL 1 x objectif | flat,258,14.0946,2.4429,144,-3.7486,-0.4613
+ES|ny,271,TP 0.3 D | SL 1 x objectif | 120 min,258,10.1760,2.0391,144,-2.7903,-0.3852
+ES|ny,271,TP aucun | SL aucun | flat,258,26.8465,2.0038,144,-8.5750,-0.5574
+ES|ny,272,TP bord | SL 0.3 D | flat,201,22.9244,2.0396,105,-10.5143,-0.9597
+ES|ny,272,TP bord | SL 0.5 x objectif | flat,201,26.3920,2.0328,105,-4.1524,-0.3596
+ES|ny,272,TP 50 % du chemin | SL 0.3 D | flat,201,18.8796,2.2615,105,-12.2286,-1.2630
+ES|ny,272,TP 50 % du chemin | SL 1 x objectif | flat,201,19.2129,2.0842,105,-5.2762,-0.4952
+ES|ny,272,TP 50 % du chemin | SL aucun | flat,201,21.6955,2.0823,105,-9.0000,-0.6582
+ES|ny,272,TP 75 % du chemin | SL 0.3 D | flat,201,18.8746,2.0019,105,-13.8000,-1.3015
+ES|ny,273,TP bord | SL 0.5 x objectif | flat,309,17.8259,2.0765,174,5.9092,0.8027
+ES|ny,274,TP bord | SL 0.5 x objectif | flat,258,21.5519,2.1009,148,8.1108,0.9388
+ES|ny,275,TP bord | SL 0.5 x objectif | flat,200,26.7800,2.0570,108,8.1519,0.7064
+ES|ny,276,TP bord | SL 1 x objectif | flat,202,23.1416,2.1074,109,-7.9615,-0.7642
+ES|ny,276,TP bord | SL 3 x objectif | flat,202,24.0970,2.1328,109,-12.8330,-1.0342
+ES|ny,276,TP bord | SL aucun | flat,202,24.2406,2.1305,109,-14.5853,-1.1303
+ES|ny,276,TP milieu | SL 0.5 D | 120 min,202,19.3248,2.0910,109,-8.8605,-0.8526
+ES|ny,276,TP milieu | SL 0.5 x objectif | flat,202,23.6515,2.1640,109,-6.0349,-0.6085
+ES|ny,276,TP milieu | SL 2 x objectif | flat,202,25.2010,2.1313,109,-13.8055,-1.0107
+ES|ny,276,TP milieu | SL 3 x objectif | flat,202,27.4535,2.3396,109,-18.0807,-1.2655
+ES|ny,276,TP milieu | SL 3 x objectif | 120 min,202,19.4139,2.0928,109,-6.0807,-0.5831
+ES|ny,276,TP milieu | SL aucun | flat,202,27.6317,2.3598,109,-17.5211,-1.2214
+ES|ny,276,TP milieu | SL aucun | 120 min,202,19.4139,2.0928,109,-6.6495,-0.6352
+ES|ny,276,TP autre bord | SL 0.5 D | 120 min,202,15.1861,2.1462,109,-10.3101,-0.9270
+ES|ny,276,TP autre bord | SL 0.5 x objectif | flat,202,21.5277,2.1602,109,-4.4202,-0.3893
+ES|ny,276,TP autre bord | SL 1 x objectif | flat,202,23.3495,2.1587,109,-8.4569,-0.6097
+ES|ny,276,TP autre bord | SL 2 x objectif | flat,202,28.7703,2.6684,109,-16.8147,-1.1148
+ES|ny,276,TP autre bord | SL 2 x objectif | 120 min,202,15.2752,2.1451,109,-7.3927,-0.6637
+ES|ny,276,TP autre bord | SL 3 x objectif | flat,202,29.0327,2.7059,109,-19.3284,-1.2460
+ES|ny,276,TP autre bord | SL 3 x objectif | 120 min,202,15.2752,2.1451,109,-7.9706,-0.7126
+ES|ny,276,TP autre bord | SL aucun | flat,202,29.2455,2.7293,109,-19.1358,-1.2307
+ES|ny,276,TP autre bord | SL aucun | 120 min,202,15.2752,2.1451,109,-8.0991,-0.7234
+ES|ny,276,TP 25 % du chemin | SL 0.3 D | 120 min,202,9.1564,2.1005,109,-7.6862,-1.2899
+ES|ny,276,TP 25 % du chemin | SL 0.5 D | 120 min,202,9.7604,2.0924,109,-9.1174,-1.2978
+ES|ny,276,TP 25 % du chemin | SL 1 x objectif | 120 min,202,8.0475,2.0469,109,-4.2092,-0.9532
+ES|ny,276,TP 25 % du chemin | SL 2 x objectif | flat,202,9.2752,2.0117,109,-0.2183,-0.0360
+ES|ny,276,TP 25 % du chemin | SL 2 x objectif | 120 min,202,9.8446,2.2649,109,-1.7688,-0.3354
+ES|ny,276,TP 25 % du chemin | SL 3 x objectif | flat,202,10.9881,2.3529,109,-3.4110,-0.4952
+ES|ny,276,TP 25 % du chemin | SL 3 x objectif | 120 min,202,9.8347,2.2374,109,-5.8697,-0.9672
+ES|ny,276,TP 25 % du chemin | SL structure | 120 min,202,8.8545,2.0015,109,-6.6587,-1.1301
+ES|ny,276,TP 25 % du chemin | SL aucun | flat,202,12.1119,2.2627,109,-12.5028,-1.2340
+ES|ny,276,TP 25 % du chemin | SL aucun | 120 min,202,9.9089,2.1037,109,-8.0257,-1.0966
+ES|ny,276,TP 75 % du chemin | SL 1 x objectif | flat,202,18.1812,2.0494,109,-4.6587,-0.4903
+ES|ny,276,TP 75 % du chemin | SL 2 x objectif | flat,202,19.0475,2.0345,109,-11.6128,-0.9916
+ES|ny,276,TP 75 % du chemin | SL aucun | flat,202,22.1713,2.3487,109,-9.7046,-0.7620
+ES|ny,276,TP 0.05 D | SL 0.3 D | flat,202,5.3099,2.4497,109,1.3229,0.3418
+ES|ny,276,TP 0.05 D | SL 0.5 D | flat,202,8.4733,3.7659,109,-0.4018,-0.0789
+ES|ny,276,TP 0.05 D | SL 0.5 D | 120 min,202,5.6366,2.5132,109,-0.3284,-0.0699
+ES|ny,276,TP 0.05 D | SL aucun | flat,202,8.0030,2.9941,109,-3.5578,-0.5276
+ES|ny,276,TP 0.1 D | SL 0.5 D | 120 min,202,7.5574,2.2483,109,-10.0624,-1.4613
+ES|ny,276,TP 0.1 D | SL aucun | 120 min,202,7.2307,2.0124,109,-9.2642,-1.2930
+ES|ny,276,TP 0.2 D | SL 0.5 D | flat,202,13.0178,2.1319,109,-5.7688,-0.6051
+ES|ny,276,TP 0.2 D | SL 0.5 D | 120 min,202,10.9683,2.2540,109,-7.9248,-0.9733
+ES|ny,276,TP 0.2 D | SL 2 x objectif | flat,202,12.4436,2.1203,109,-6.4294,-0.7206
+ES|ny,276,TP 0.2 D | SL 2 x objectif | 120 min,202,10.3000,2.1688,109,-7.7229,-0.9965
+ES|ny,276,TP 0.2 D | SL 3 x objectif | flat,202,13.2257,2.0739,109,-7.1633,-0.6955
+ES|ny,276,TP 0.2 D | SL aucun | flat,202,18.5673,3.1840,109,-11.5303,-0.9861
+ES|ny,276,TP 0.2 D | SL aucun | 120 min,202,11.1168,2.2643,109,-7.1083,-0.8435
+ES|ny,276,TP 0.3 D | SL 0.5 D | 120 min,202,11.7307,2.1025,109,-15.2183,-1.6971
+ES|ny,276,TP 0.3 D | SL 3 x objectif | flat,202,16.3297,2.2191,109,-27.7321,-2.0569
+ES|ny,276,TP 0.3 D | SL aucun | flat,202,18.0129,2.5631,109,-26.8147,-1.9690
+ES|ny,276,TP 0.3 D | SL aucun | 120 min,202,11.7406,2.0786,109,-13.0073,-1.4342
+ES|ny,276,TP aucun | SL 0.5 D | 120 min,202,15.0327,2.0426,109,-7.7229,-0.6571
+ES|ny,276,TP aucun | SL aucun | flat,202,30.0673,2.2191,109,-14.3835,-0.8510
+ES|ny,276,TP aucun | SL aucun | 120 min,202,15.1218,2.0427,109,-5.5119,-0.4664
+ES|ny,277,TP bord | SL 1 x objectif | flat,174,26.3345,2.0710,94,-7.7106,-0.6386
+ES|ny,277,TP bord | SL 3 x objectif | flat,174,26.2770,2.0080,94,-16.6468,-1.1600
+ES|ny,277,TP milieu | SL 0.5 x objectif | flat,174,26.7885,2.1274,94,-7.9553,-0.6974
+ES|ny,277,TP autre bord | SL 3 x objectif | flat,174,24.5529,2.0107,94,-18.5298,-1.0558
+ES|ny,277,TP autre bord | SL aucun | flat,174,24.8000,2.0336,94,-18.1681,-1.0409
+ES|ny,277,TP 25 % du chemin | SL 0.3 D | 120 min,174,10.5184,2.0901,94,-9.3170,-1.3505
+ES|ny,277,TP 25 % du chemin | SL 0.5 D | 120 min,174,10.9552,2.0261,94,-10.9766,-1.3493
+ES|ny,277,TP 25 % du chemin | SL 1 x objectif | flat,174,9.8805,2.1062,94,-3.6574,-0.6571
+ES|ny,277,TP 25 % du chemin | SL 1 x objectif | 120 min,174,9.8747,2.1718,94,-3.9340,-0.7679
+ES|ny,277,TP 25 % du chemin | SL 2 x objectif | flat,174,11.2080,2.1015,94,0.4915,0.0699
+ES|ny,277,TP 25 % du chemin | SL 2 x objectif | 120 min,174,11.8690,2.3625,94,-1.3064,-0.2138
+ES|ny,277,TP 25 % du chemin | SL 3 x objectif | flat,174,13.1736,2.4417,94,-3.3596,-0.4208
+ES|ny,277,TP 25 % du chemin | SL 3 x objectif | 120 min,174,11.8345,2.3306,94,-6.2106,-0.8833
+ES|ny,277,TP 25 % du chemin | SL structure | 120 min,174,10.6333,2.0913,94,-8.1255,-1.1906
+ES|ny,277,TP 25 % du chemin | SL aucun | flat,174,13.4724,2.1696,94,-14.9021,-1.2696
+ES|ny,277,TP 25 % du chemin | SL aucun | 120 min,174,11.1276,2.0381,94,-9.7106,-1.1452
+ES|ny,277,TP 75 % du chemin | SL 1 x objectif | flat,174,21.0356,2.0479,94,-4.4660,-0.4054
+ES|ny,277,TP 75 % du chemin | SL 2 x objectif | flat,174,21.9667,2.0277,94,-13.9340,-1.0275
+ES|ny,277,TP 75 % du chemin | SL aucun | flat,174,23.6448,2.1585,94,-12.7426,-0.8638
+ES|ny,277,TP 0.05 D | SL 0.5 D | flat,174,7.1046,2.7611,94,-2.7957,-0.4766
+ES|ny,277,TP 0.05 D | SL aucun | flat,174,6.5586,2.1368,94,-6.4553,-0.8297
+ES|ny,277,TP 0.2 D | SL aucun | flat,174,13.9207,2.1734,94,-10.7319,-0.8423
+ES|ny,278,TP bord | SL 1 x objectif | flat,131,33.8153,2.0466,67,-12.7373,-0.7770
+ES|ny,278,TP milieu | SL 0.5 x objectif | flat,131,35.1969,2.1572,67,-8.0657,-0.5314
+ES|ny,278,TP autre bord | SL 0.5 x objectif | flat,131,29.5405,2.0544,67,-5.5582,-0.3311
+ES|ny,278,TP 25 % du chemin | SL 0.3 D | 120 min,131,13.8611,2.1528,67,-14.1552,-1.5252
+ES|ny,278,TP 25 % du chemin | SL 0.5 D | 120 min,131,15.2275,2.2520,67,-16.7075,-1.5056
+ES|ny,278,TP 25 % du chemin | SL 1 x objectif | 120 min,131,12.2122,2.0440,67,-4.0806,-0.5740
+ES|ny,278,TP 25 % du chemin | SL 2 x objectif | flat,131,14.2351,2.0358,67,-0.0806,-0.0083
+ES|ny,278,TP 25 % du chemin | SL 2 x objectif | 120 min,131,15.1130,2.2997,67,-2.6030,-0.3082
+ES|ny,278,TP 25 % du chemin | SL 3 x objectif | flat,131,17.0061,2.4187,67,-4.1254,-0.3740
+ES|ny,278,TP 25 % du chemin | SL 3 x objectif | 120 min,131,15.2275,2.3046,67,-8.1254,-0.8418
+ES|ny,278,TP 25 % du chemin | SL structure | 120 min,131,14.1206,2.1564,67,-10.9015,-1.1710
+ES|ny,278,TP 25 % du chemin | SL aucun | flat,131,17.9908,2.3628,67,-17.6925,-1.1419
+ES|ny,278,TP 25 % du chemin | SL aucun | 120 min,131,16.3344,2.4760,67,-14.9313,-1.2863
+ES|ny,278,TP 50 % du chemin | SL 1 x objectif | flat,131,20.7542,2.0094,67,-12.2000,-1.0462
+ES|ny,278,TP 50 % du chemin | SL 2 x objectif | flat,131,23.6168,2.1401,67,-21.1254,-1.4247
+ES|ny,278,TP 75 % du chemin | SL 1 x objectif | flat,131,28.5863,2.1405,67,-8.3045,-0.5503
+ES|ny,278,TP 75 % du chemin | SL aucun | flat,131,29.0366,2.0869,67,-20.3791,-1.0399
+ES|ny,278,TP 0.05 D | SL 0.5 D | flat,131,7.5481,2.9567,67,-4.1851,-0.5877
+ES|ny,278,TP 0.05 D | SL 0.5 D | 120 min,131,6.9450,3.0794,67,-5.2299,-0.7378
+ES|ny,278,TP 0.05 D | SL structure | flat,131,4.9908,2.3224,67,-4.7224,-0.8384
+ES|ny,278,TP 0.05 D | SL structure | 120 min,131,4.9908,2.3638,67,-4.7224,-0.8384
+ES|ny,278,TP 0.05 D | SL aucun | flat,131,8.0519,3.0998,67,-7.2000,-0.7720
+ES|ny,278,TP 0.05 D | SL aucun | 120 min,131,6.2962,2.4366,67,-5.4537,-0.6855
+ES|ny,278,TP 0.1 D | SL structure | 120 min,131,7.2351,2.1432,67,-9.4239,-1.1870
+ES|ny,278,TP 0.2 D | SL aucun | flat,131,14.6473,2.0455,67,-9.6627,-0.6133
+ES|ny,279,TP bord | SL 0.3 D | flat,290,17.3828,2.3395,151,-4.2199,-0.5443
+ES|ny,279,TP bord | SL 0.3 D | 120 min,290,9.5448,2.0048,151,-2.1934,-0.3098
+ES|ny,279,TP bord | SL 1 x objectif | flat,290,19.2448,2.0797,151,-6.2861,-0.6933
+ES|ny,279,TP bord | SL 1 x objectif | 120 min,290,14.1138,2.1719,151,-2.4384,-0.3301
+ES|ny,279,TP bord | SL aucun | flat,290,21.2172,2.2299,151,-2.9947,-0.2939
+ES|ny,279,TP milieu | SL 0.3 D | flat,290,17.4931,2.0475,151,-12.1603,-1.4045
+ES|ny,279,TP milieu | SL 0.5 x objectif | flat,290,20.9241,2.1183,151,-7.3656,-0.8178
+ES|ny,279,TP autre bord | SL 0.3 D | flat,290,18.8828,2.1824,151,-7.0146,-0.7378
+ES|ny,279,TP autre bord | SL 0.5 x objectif | flat,290,19.0414,2.0332,151,-6.2795,-0.5788
+ES|ny,279,TP 50 % du chemin | SL 0.3 D | flat,290,12.8241,2.2469,151,-5.6636,-0.8440
+ES|ny,279,TP 50 % du chemin | SL 0.3 D | 120 min,290,8.9552,2.0874,151,-3.1735,-0.5260
+ES|ny,279,TP 50 % du chemin | SL 1 x objectif | flat,290,12.5828,2.0303,151,-1.9815,-0.2816
+ES|ny,279,TP 50 % du chemin | SL 2 x objectif | 120 min,290,11.4000,2.2892,151,-1.6238,-0.2559
+ES|ny,279,TP 50 % du chemin | SL aucun | flat,290,14.5069,2.0347,151,-4.6768,-0.4987
+ES|ny,279,TP 75 % du chemin | SL 0.3 D | flat,290,13.5103,2.1399,151,-7.3192,-0.9898
+ES|ny,279,TP 0.2 D | SL 0.2 D | flat,290,7.8552,2.0265,151,-4.8755,-0.8535
+ES|ny,279,TP 0.2 D | SL 0.3 D | flat,290,9.3793,2.1161,151,-1.8887,-0.2783
+ES|ny,279,TP 0.2 D | SL 0.3 D | 120 min,290,8.4000,2.1227,151,-1.3060,-0.2094
+ES|ny,279,TP 0.2 D | SL 1 x objectif | flat,290,7.8552,2.0265,151,-4.8755,-0.8535
+ES|ny,279,TP 0.2 D | SL 2 x objectif | 120 min,290,8.4276,2.0040,151,-1.3921,-0.2059
+ES|ny,279,TP 0.3 D | SL 0.3 D | flat,290,12.0724,2.2294,151,-1.7497,-0.2184
+ES|ny,279,TP 0.3 D | SL 1 x objectif | flat,290,12.0724,2.2294,151,-1.7497,-0.2184
+ES|ny,279,TP aucun | SL 0.3 D | 120 min,290,11.5759,2.0796,151,-1.7497,-0.2035
+ES|ny,280,TP bord | SL 0.3 D | flat,243,20.0263,2.2734,131,-6.0550,-0.6817
+ES|ny,280,TP bord | SL 0.5 x objectif | flat,243,21.1416,2.0759,131,-4.4443,-0.5100
+ES|ny,280,TP bord | SL 1 x objectif | flat,243,22.6148,2.0523,131,-6.2840,-0.6020
+ES|ny,280,TP bord | SL 1 x objectif | 120 min,243,16.4914,2.1341,131,-1.8489,-0.2177
+ES|ny,280,TP bord | SL aucun | flat,243,24.0716,2.1278,131,-5.6427,-0.4812
+ES|ny,280,TP milieu | SL 0.3 D | flat,243,21.0593,2.1042,131,-13.7725,-1.4259
+ES|ny,280,TP milieu | SL 0.5 x objectif | flat,243,25.3062,2.1601,131,-7.3069,-0.7110
+ES|ny,280,TP autre bord | SL 0.3 D | flat,243,20.3638,2.0312,131,-11.1618,-1.0678
+ES|ny,280,TP 50 % du chemin | SL 0.3 D | flat,243,15.3391,2.2689,131,-7.5511,-0.9777
+ES|ny,280,TP 50 % du chemin | SL 0.3 D | 120 min,243,10.2074,2.0025,131,-4.6809,-0.6739
+ES|ny,280,TP 50 % du chemin | SL 1 x objectif | flat,243,15.8617,2.1509,131,-2.2687,-0.2799
+ES|ny,280,TP 50 % du chemin | SL 2 x objectif | 120 min,243,14.1786,2.3979,131,-1.9405,-0.2657
+ES|ny,280,TP 75 % du chemin | SL 0.3 D | flat,243,15.4584,2.0643,131,-10.0244,-1.1795
+ES|ny,280,TP 0.3 D | SL 0.3 D | flat,243,11.8700,2.0240,131,-5.6046,-0.6506
+ES|ny,280,TP 0.3 D | SL 1 x objectif | flat,243,11.8700,2.0240,131,-5.6046,-0.6506
+ES|ny,281,TP bord | SL 0.3 D | flat,174,25.8460,2.1981,95,-13.4947,-1.1732
+ES|ny,281,TP 25 % du chemin | SL 0.3 D | flat,174,12.0759,2.0737,95,-2.0105,-0.2449
+ES|ny,281,TP 50 % du chemin | SL 0.3 D | flat,174,21.4609,2.3738,95,-10.9474,-1.0743
+ES|ny,281,TP 50 % du chemin | SL 0.3 D | 120 min,174,13.7885,2.0639,95,-8.8632,-0.9650
+ES|ny,281,TP 50 % du chemin | SL 2 x objectif | 120 min,174,16.5586,2.0581,95,-2.6421,-0.2709
+ES|ny,281,TP 0.3 D | SL 0.3 D | flat,174,14.1851,2.0202,95,-8.4105,-0.8101
+ES|ny,281,TP 0.3 D | SL 1 x objectif | flat,174,14.1851,2.0202,95,-8.4105,-0.8101
+ES|ny,282,TP bord | SL 0.5 D | flat,291,16.9168,2.0688,166,-8.3325,-0.9940
+ES|ny,283,TP bord | SL 0.5 D | flat,252,19.4587,2.0794,141,-11.4766,-1.1684
+ES|ny,285,TP bord | SL 1 x objectif | flat,170,21.6471,2.0560,81,-14.7062,-1.4900
+ES|ny,285,TP bord | SL aucun | flat,170,24.7588,2.2513,81,-24.0395,-1.6898
+ES|ny,285,TP milieu | SL 0.5 x objectif | flat,170,27.2882,2.2538,81,-13.1136,-1.1849
+ES|ny,285,TP milieu | SL aucun | flat,170,27.2471,2.0878,81,-25.8420,-1.6452
+ES|ny,285,TP 25 % du chemin | SL 3 x objectif | flat,170,12.8647,2.8906,81,-11.1877,-1.4175
+ES|ny,285,TP 25 % du chemin | SL aucun | flat,170,11.1706,2.0676,81,-22.4716,-1.7879
+ES|ny,285,TP 75 % du chemin | SL 1 x objectif | flat,170,17.2706,2.0417,81,-12.6444,-1.2560
+ES|ny,285,TP 0.05 D | SL aucun | flat,170,5.9235,2.0881,81,-11.3235,-1.1581
+ES|ny,285,TP 0.2 D | SL aucun | flat,170,15.7059,2.4910,81,-20.9284,-1.5270
+ES|ny,286,TP bord | SL 1 x objectif | flat,138,29.3652,2.2831,67,-15.2000,-1.2772
+ES|ny,286,TP bord | SL aucun | flat,138,29.7275,2.2137,67,-30.8567,-1.8126
+ES|ny,286,TP milieu | SL 0.5 x objectif | flat,138,37.3652,2.5404,67,-16.2149,-1.2454
+ES|ny,286,TP autre bord | SL 0.5 x objectif | flat,138,26.7783,2.0833,67,-10.4687,-0.6855
+ES|ny,286,TP 25 % du chemin | SL 1 x objectif | flat,138,10.5536,2.1534,67,-10.0806,-1.6584
+ES|ny,286,TP 25 % du chemin | SL 1 x objectif | 120 min,138,10.0899,2.1186,67,-9.6179,-1.6504
+ES|ny,286,TP 25 % du chemin | SL 2 x objectif | 120 min,138,11.0319,2.0124,67,-7.4985,-1.0917
+ES|ny,286,TP 25 % du chemin | SL 3 x objectif | flat,138,17.9884,3.3524,67,-13.7522,-1.4452
+ES|ny,286,TP 25 % du chemin | SL 3 x objectif | 120 min,138,12.6333,2.3696,67,-12.1851,-1.5234
+ES|ny,286,TP 25 % du chemin | SL structure | flat,138,12.5899,2.1403,67,-16.1701,-1.7036
+ES|ny,286,TP 25 % du chemin | SL aucun | flat,138,14.2928,2.1852,67,-27.9164,-1.8453
+ES|ny,286,TP 50 % du chemin | SL 2 x objectif | flat,138,19.7710,2.1827,67,-14.7224,-1.3540
+ES|ny,286,TP 75 % du chemin | SL 1 x objectif | flat,138,23.5319,2.2769,67,-13.3493,-1.0979
+ES|ny,286,TP 0.05 D | SL 0.2 D | 60 min,138,4.9739,2.4010,67,-5.8119,-1.3209
+ES|ny,286,TP 0.05 D | SL 0.3 D | 60 min,138,4.6986,2.0075,67,-6.5134,-1.2626
+ES|ny,286,TP 0.05 D | SL structure | 60 min,138,5.0754,2.2676,67,-6.6776,-1.2790
+ES|ny,286,TP 0.2 D | SL aucun | flat,138,15.9087,2.2667,67,-24.9612,-1.5814
+ES|ny,287,TP bord | SL 1 x objectif | flat,96,44.8729,2.5074,44,-12.2682,-0.7014
+ES|ny,287,TP bord | SL 3 x objectif | flat,96,39.7688,2.1315,44,-17.4045,-0.8582
+ES|ny,287,TP bord | SL aucun | flat,96,39.7688,2.1315,44,-20.0864,-0.9454
+ES|ny,287,TP milieu | SL 0.5 x objectif | flat,96,53.1229,2.5817,44,-15.6318,-0.8417
+ES|ny,287,TP milieu | SL 1 x objectif | flat,96,45.4979,2.1159,44,-9.1318,-0.4571
+ES|ny,287,TP milieu | SL 2 x objectif | flat,96,43.5604,2.0072,44,-15.2909,-0.7113
+ES|ny,287,TP milieu | SL 3 x objectif | flat,96,43.5604,2.0072,44,-18.2682,-0.8126
+ES|ny,287,TP milieu | SL aucun | flat,96,43.5604,2.0072,44,-18.3591,-0.8153
+ES|ny,287,TP autre bord | SL 0.5 x objectif | flat,96,46.9667,2.6852,44,-6.5409,-0.3087
+ES|ny,287,TP autre bord | SL 1 x objectif | flat,96,37.6854,2.0181,44,-4.7227,-0.2056
+ES|ny,287,TP autre bord | SL 2 x objectif | flat,96,37.4146,2.0072,44,-9.9273,-0.4109
+ES|ny,287,TP autre bord | SL 3 x objectif | flat,96,37.4146,2.0072,44,-11.2682,-0.4577
+ES|ny,287,TP autre bord | SL aucun | flat,96,37.4146,2.0072,44,-11.2682,-0.4577
+ES|ny,287,TP 25 % du chemin | SL 1 x objectif | flat,96,15.1125,2.1791,44,-10.8364,-1.1773
+ES|ny,287,TP 25 % du chemin | SL 1 x objectif | 120 min,96,14.4458,2.1442,44,-10.1318,-1.1490
+ES|ny,287,TP 25 % du chemin | SL 2 x objectif | flat,96,16.8417,2.0819,44,-8.1318,-0.6780
+ES|ny,287,TP 25 % du chemin | SL 2 x objectif | 120 min,96,16.5604,2.1576,44,-7.4045,-0.7224
+ES|ny,287,TP 25 % du chemin | SL 3 x objectif | flat,96,26.1333,3.5710,44,-14.6545,-1.0311
+ES|ny,287,TP 25 % du chemin | SL 3 x objectif | 120 min,96,17.9250,2.4070,44,-12.2682,-1.0370
+ES|ny,287,TP 25 % du chemin | SL structure | flat,96,17.5083,2.1469,44,-13.1091,-0.9890
+ES|ny,287,TP 25 % du chemin | SL aucun | flat,96,19.4979,2.1703,44,-20.7682,-1.1066
+ES|ny,287,TP 50 % du chemin | SL 2 x objectif | flat,96,28.8313,2.2925,44,-15.7682,-0.9858
+ES|ny,287,TP 75 % du chemin | SL 1 x objectif | flat,96,38.4979,2.6852,44,-15.3364,-0.8466
+ES|ny,287,TP 0.05 D | SL 0.2 D | flat,96,5.5396,2.1454,44,-0.5182,-0.1001
+ES|ny,287,TP 0.05 D | SL 0.2 D | 60 min,96,5.1958,2.0271,44,-2.9273,-0.5566
+ES|ny,287,TP 0.05 D | SL 0.3 D | flat,96,6.1854,2.0803,44,2.4818,0.4410
+ES|ny,287,TP 0.05 D | SL structure | 60 min,96,5.5500,2.0100,44,-1.6545,-0.2781
+ES|ny,287,TP 0.1 D | SL structure | flat,96,10.5187,2.4035,44,1.0500,0.1088
+ES|ny,288,TP 50 % du chemin | SL 0.3 D | flat,258,11.4977,2.0925,139,-4.3295,-0.6454
+ES|ny,289,TP 50 % du chemin | SL 0.3 D | flat,210,14.7905,2.2164,115,-6.7217,-0.8305
+ES|ny,289,TP 0.2 D | SL 0.3 D | 120 min,210,9.8667,2.0702,115,-3.2435,-0.4443
+ES|ny,290,TP 50 % du chemin | SL 0.3 D | flat,146,19.9712,2.2118,77,-16.1480,-1.3893
+ES|ny,291,TP 25 % du chemin | SL 2 x objectif | 120 min,267,6.7775,2.3017,153,0.4536,0.1010
+ES|ny,291,TP 25 % du chemin | SL 3 x objectif | 120 min,267,6.7513,2.2353,153,1.6627,0.3672
+ES|ny,291,TP 25 % du chemin | SL structure | 120 min,267,5.4929,2.1956,153,-3.5922,-1.0367
+ES|ny,291,TP 25 % du chemin | SL aucun | 120 min,267,6.9011,2.1512,153,2.2967,0.4852
+ES|ny,291,TP 50 % du chemin | SL 1 x objectif | 120 min,267,9.2157,2.1475,153,1.2444,0.2263
+ES|ny,291,TP 50 % du chemin | SL structure | 120 min,267,8.8412,2.2310,153,-5.4549,-1.2238
+ES|ny,291,TP 50 % du chemin | SL aucun | 120 min,267,9.2082,2.0026,153,2.6301,0.4270
+ES|ny,291,TP 0.1 D | SL structure | flat,267,4.7401,2.2949,153,-10.7948,-2.6001
+ES|ny,291,TP 0.1 D | SL structure | 60 min,267,3.9348,2.0568,153,-8.7686,-2.3177
+ES|ny,291,TP 0.1 D | SL structure | 120 min,267,4.3768,2.2041,153,-9.6771,-2.4886
+ES|ny,292,TP 25 % du chemin | SL 0.5 D | 120 min,224,7.7286,2.0198,133,-0.4707,-0.0830
+ES|ny,292,TP 25 % du chemin | SL 2 x objectif | 120 min,224,8.3804,2.3988,133,1.4165,0.2746
+ES|ny,292,TP 25 % du chemin | SL 3 x objectif | 120 min,224,8.1393,2.2699,133,2.5293,0.4867
+ES|ny,292,TP 25 % du chemin | SL structure | 120 min,224,6.3625,2.1427,133,-3.7113,-0.9392
+ES|ny,292,TP 25 % du chemin | SL aucun | 120 min,224,8.0545,2.1160,133,2.8526,0.5271
+ES|ny,292,TP 50 % du chemin | SL 1 x objectif | 120 min,224,11.3179,2.2224,133,2.5143,0.3981
+ES|ny,292,TP 50 % du chemin | SL 2 x objectif | 120 min,224,10.7330,2.0225,133,1.7098,0.2602
+ES|ny,292,TP 50 % du chemin | SL structure | 120 min,224,10.4473,2.2401,133,-5.9444,-1.1689
+ES|ny,292,TP 50 % du chemin | SL aucun | 120 min,224,10.8759,2.0069,133,2.6947,0.3818
+ES|ny,293,TP bord | SL 0.5 x objectif | 120 min,164,16.0012,2.1157,89,1.3393,0.1299
+ES|ny,293,TP bord | SL 1 x objectif | 120 min,164,15.5561,2.0108,89,4.2831,0.4107
+ES|ny,293,TP bord | SL 2 x objectif | 120 min,164,15.6902,2.0082,89,7.1596,0.6997
+ES|ny,293,TP bord | SL 3 x objectif | 120 min,164,15.8671,2.0406,89,7.1596,0.6997
+ES|ny,293,TP bord | SL aucun | 120 min,164,15.8671,2.0406,89,7.1596,0.6997
+ES|ny,293,TP milieu | SL 0.5 x objectif | 120 min,164,16.1354,2.0541,89,1.7101,0.1493
+ES|ny,293,TP milieu | SL 2 x objectif | 120 min,164,15.9768,2.0054,89,7.5528,0.6822
+ES|ny,293,TP milieu | SL 3 x objectif | 120 min,164,15.9768,2.0054,89,7.5528,0.6822
+ES|ny,293,TP milieu | SL aucun | 120 min,164,15.9768,2.0054,89,7.5528,0.6822
+ES|ny,293,TP autre bord | SL 2 x objectif | 120 min,164,15.9951,2.0080,89,9.1708,0.7711
+ES|ny,293,TP autre bord | SL 3 x objectif | 120 min,164,15.9951,2.0080,89,9.1708,0.7711
+ES|ny,293,TP autre bord | SL aucun | 120 min,164,15.9951,2.0080,89,9.1708,0.7711
+ES|ny,293,TP 25 % du chemin | SL 2 x objectif | 120 min,164,10.3732,2.2178,89,2.7213,0.3617
+ES|ny,293,TP 25 % du chemin | SL 3 x objectif | 120 min,164,10.2695,2.1503,89,4.6202,0.6159
+ES|ny,293,TP 25 % du chemin | SL aucun | 120 min,164,10.2512,2.0616,89,8.0472,1.1037
+ES|ny,293,TP 50 % du chemin | SL 1 x objectif | 120 min,164,14.8732,2.1884,89,3.8112,0.4174
+ES|ny,293,TP 50 % du chemin | SL 2 x objectif | 120 min,164,14.7146,2.1004,89,6.2607,0.6808
+ES|ny,293,TP 50 % du chemin | SL 3 x objectif | 120 min,164,14.2268,2.0014,89,8.6652,0.9639
+ES|ny,293,TP 50 % du chemin | SL structure | 120 min,164,14.0256,2.2536,89,-4.2674,-0.6567
+ES|ny,293,TP 50 % du chemin | SL aucun | 120 min,164,14.9768,2.1237,89,11.0584,1.2577
+ES|ny,293,TP 75 % du chemin | SL 0.5 x objectif | 120 min,164,14.9829,2.0163,89,6.3843,0.6707
+ES|ny,293,TP 0.3 D | SL 3 x objectif | 120 min,164,12.5500,2.1225,89,7.5865,0.8853
+ES|ny,293,TP 0.3 D | SL aucun | 120 min,164,12.5500,2.1225,89,7.5865,0.8853
+ES|ny,294,TP 25 % du chemin | SL 2 x objectif | flat,112,10.6661,2.4444,50,-5.4600,-0.6647
+ES|ny,294,TP 25 % du chemin | SL 2 x objectif | 120 min,112,9.5589,2.3372,50,-1.2600,-0.1854
+ES|ny,294,TP 25 % du chemin | SL 3 x objectif | flat,112,9.7554,2.1015,50,-5.1400,-0.5478
+ES|ny,294,TP 25 % du chemin | SL 3 x objectif | 120 min,112,8.9696,2.0589,50,-2.0200,-0.2784
+ES|ny,295,TP 25 % du chemin | SL 0.5 D | flat,83,13.9446,2.0841,39,-2.7641,-0.2412
+ES|ny,295,TP 25 % du chemin | SL 0.5 D | 120 min,83,13.0410,2.1095,39,-2.1231,-0.2178
+ES|ny,295,TP 25 % du chemin | SL 2 x objectif | flat,83,15.0530,2.5963,39,-5.8410,-0.5535
+ES|ny,295,TP 25 % du chemin | SL 2 x objectif | 120 min,83,13.5590,2.4945,39,-0.4564,-0.0523
+ES|ny,295,TP 25 % du chemin | SL 3 x objectif | flat,83,13.9928,2.2674,39,-5.7897,-0.4805
+ES|ny,295,TP 25 % du chemin | SL 3 x objectif | 120 min,83,12.9325,2.2344,39,-1.7897,-0.1922
+ES|ny,295,TP 25 % du chemin | SL structure | flat,83,13.3301,2.0356,39,-3.8154,-0.3364
+ES|ny,295,TP 25 % du chemin | SL structure | 120 min,83,12.9084,2.1216,39,-2.6103,-0.2648
+ES|ny,295,TP 25 % du chemin | SL aucun | flat,83,14.8964,2.2310,39,-8.3026,-0.5950
+ES|ny,295,TP 25 % du chemin | SL aucun | 120 min,83,13.7398,2.2238,39,-2.3026,-0.2349
+ES|ny,295,TP 0.05 D | SL 0.5 D | 120 min,83,6.0530,2.0217,39,-1.5590,-0.2449
+ES|ny,295,TP 0.05 D | SL structure | 120 min,83,5.9807,2.1355,39,-2.0462,-0.3132
+ES|ny,296,TP 25 % du chemin | SL 2 x objectif | flat,60,19.1000,2.4233,22,-4.2455,-0.2307
+ES|ny,296,TP 25 % du chemin | SL 2 x objectif | 120 min,60,17.0333,2.3061,22,5.3000,0.3557
+ES|ny,296,TP 25 % du chemin | SL 3 x objectif | flat,60,16.9667,2.0093,22,-5.6545,-0.2694
+ES|ny,296,TP 25 % du chemin | SL structure | 120 min,60,16.6167,2.0328,22,0.2091,0.0129
+ES|ny,296,TP 25 % du chemin | SL aucun | flat,60,19.4833,2.2030,22,-12.3818,-0.5171
+ES|ny,303,TP bord | SL 0.2 D | flat,155,9.5355,2.0462,79,-13.3266,-2.1499
+ES|ny,303,TP bord | SL 0.3 D | flat,155,10.5419,2.0944,79,-24.1873,-3.0456
+ES|ny,303,TP bord | SL 1 x objectif | flat,155,10.1097,2.2298,79,-15.9722,-2.3107
+ES|ny,303,TP milieu | SL 0.3 D | flat,155,13.0258,2.2263,79,-27.0861,-3.2646
+ES|ny,303,TP milieu | SL 0.3 D | 120 min,155,11.2323,2.1343,79,-22.5165,-2.9026
+ES|ny,303,TP milieu | SL 0.5 x objectif | flat,155,12.2903,2.6486,79,-11.7443,-2.2717
+ES|ny,303,TP milieu | SL 0.5 x objectif | 120 min,155,10.9032,2.5397,79,-11.2000,-2.1617
+ES|ny,303,TP autre bord | SL 0.5 x objectif | flat,155,10.6516,2.0026,79,-12.7823,-2.0516
+ES|ny,303,TP 75 % du chemin | SL 0.2 D | flat,155,9.3613,2.3177,79,-11.5291,-2.0352
+ES|ny,303,TP 75 % du chemin | SL 0.3 D | flat,155,10.7677,2.4783,79,-20.9089,-2.8410
+ES|ny,303,TP 75 % du chemin | SL 0.5 D | flat,155,10.8839,2.2194,79,-18.7696,-1.9037
+ES|ny,303,TP 75 % du chemin | SL 1 x objectif | flat,155,9.0903,2.3722,79,-10.0861,-1.8673
+ES|ny,304,TP bord | SL 0.2 D | flat,90,19.0556,2.7488,47,-22.4128,-2.3171
+ES|ny,304,TP bord | SL 0.2 D | 60 min,90,11.2111,2.0583,47,-17.7319,-2.0702
+ES|ny,304,TP bord | SL 0.2 D | 120 min,90,16.4222,2.6016,47,-19.1362,-2.0355
+ES|ny,304,TP bord | SL 0.3 D | flat,90,16.6333,2.1065,47,-37.5830,-3.0856
+ES|ny,304,TP bord | SL 1 x objectif | flat,90,19.3111,2.6062,47,-25.4979,-2.2597
+ES|ny,304,TP bord | SL 1 x objectif | 120 min,90,14.8889,2.2058,47,-25.0298,-2.3861
+ES|ny,304,TP bord | SL structure | flat,90,14.6000,2.0543,47,-39.4553,-3.2503
+ES|ny,304,TP bord | SL structure | 120 min,90,14.8000,2.2289,47,-31.4553,-2.7501
+ES|ny,304,TP milieu | SL 0.2 D | flat,90,21.2222,2.7520,47,-29.0936,-3.1074
+ES|ny,304,TP milieu | SL 0.2 D | 60 min,90,11.8222,2.0288,47,-19.4553,-2.2118
+ES|ny,304,TP milieu | SL 0.2 D | 120 min,90,18.5111,2.6459,47,-22.9872,-2.5034
+ES|ny,304,TP milieu | SL 0.3 D | flat,90,19.8222,2.2699,47,-43.0723,-3.6350
+ES|ny,304,TP milieu | SL 0.3 D | 120 min,90,16.9889,2.1641,47,-35.1574,-3.1442
+ES|ny,304,TP milieu | SL 0.5 x objectif | flat,90,20.6667,2.7685,47,-18.1574,-2.2203
+ES|ny,304,TP milieu | SL 0.5 x objectif | 60 min,90,11.5889,2.0819,47,-14.7957,-1.8995
+ES|ny,304,TP milieu | SL 0.5 x objectif | 120 min,90,18.2778,2.6688,47,-17.2426,-2.0993
+ES|ny,304,TP milieu | SL 1 x objectif | flat,90,19.6889,2.2870,47,-34.4766,-2.7303
+ES|ny,304,TP milieu | SL structure | flat,90,16.0889,2.0158,47,-41.9234,-3.4924
+ES|ny,304,TP milieu | SL structure | 120 min,90,16.7222,2.2450,47,-34.9447,-3.1353
+ES|ny,304,TP autre bord | SL 0.2 D | flat,90,25.0444,2.9241,47,-25.9660,-2.5686
+ES|ny,304,TP autre bord | SL 0.2 D | 120 min,90,20.8889,2.7027,47,-20.0511,-2.0351
+ES|ny,304,TP autre bord | SL 0.3 D | flat,90,20.2222,2.1198,47,-39.3915,-3.1106
+ES|ny,304,TP autre bord | SL 0.3 D | 120 min,90,17.1111,2.0344,47,-32.2213,-2.7296
+ES|ny,304,TP autre bord | SL 0.5 x objectif | flat,90,21.1333,2.5239,47,-21.3277,-2.2561
+ES|ny,304,TP autre bord | SL 0.5 x objectif | 120 min,90,18.5778,2.4752,47,-19.9447,-2.1121
+ES|ny,304,TP autre bord | SL 1 x objectif | 120 min,90,17.3444,2.0424,47,-37.0085,-2.8412
+ES|ny,304,TP autre bord | SL structure | 120 min,90,17.1333,2.1544,47,-32.0085,-2.7197
+ES|ny,304,TP 50 % du chemin | SL 0.2 D | flat,90,9.5111,2.0379,47,-17.2851,-2.1275
+ES|ny,304,TP 50 % du chemin | SL 2 x objectif | flat,90,10.4889,2.0333,47,-21.9234,-2.2025
+ES|ny,304,TP 75 % du chemin | SL 0.2 D | flat,90,17.9000,2.9433,47,-18.8808,-2.1186
+ES|ny,304,TP 75 % du chemin | SL 0.2 D | 60 min,90,10.3556,2.1730,47,-16.2638,-1.9575
+ES|ny,304,TP 75 % du chemin | SL 0.2 D | 120 min,90,13.3889,2.4659,47,-15.9872,-1.8278
+ES|ny,304,TP 75 % du chemin | SL 0.3 D | flat,90,15.7222,2.2645,47,-32.0723,-2.8168
+ES|ny,304,TP 75 % du chemin | SL 1 x objectif | flat,90,16.6444,2.6347,47,-14.2851,-1.5974
+ES|ny,304,TP 75 % du chemin | SL structure | flat,90,14.7111,2.3743,47,-31.9234,-2.7635
+ES|ny,304,TP 75 % du chemin | SL structure | 60 min,90,10.0111,2.0205,47,-25.1787,-2.4708
+ES|ny,304,TP 75 % du chemin | SL structure | 120 min,90,12.1333,2.1599,47,-28.8383,-2.6182
+ES|ny,304,TP 0.05 D | SL 0.2 D | 60 min,90,4.9444,2.0054,47,-10.2426,-1.7166
+ES|ny,304,TP 0.05 D | SL structure | 60 min,90,4.9111,2.0864,47,-21.4979,-2.6123
+ES|ny,304,TP 0.1 D | SL 0.2 D | 120 min,90,8.1000,2.0858,47,-9.4128,-1.2177
+ES|ny,304,TP 0.1 D | SL 2 x objectif | 120 min,90,8.1444,2.1013,47,-9.4553,-1.2223
+ES|ny,304,TP 0.2 D | SL 0.2 D | flat,90,17.4333,2.8365,47,-15.4979,-1.5715
+ES|ny,304,TP 0.2 D | SL 0.2 D | 60 min,90,10.9222,2.0158,47,-15.8808,-1.7967
+ES|ny,304,TP 0.2 D | SL 0.2 D | 120 min,90,13.4556,2.3777,47,-16.9447,-1.8178
+ES|ny,304,TP 0.2 D | SL 0.3 D | flat,90,15.1222,2.1442,47,-25.9447,-2.0637
+ES|ny,304,TP 0.2 D | SL 1 x objectif | flat,90,17.4333,2.8365,47,-15.4979,-1.5715
+ES|ny,304,TP 0.2 D | SL 1 x objectif | 60 min,90,10.9222,2.0158,47,-15.8808,-1.7967
+ES|ny,304,TP 0.2 D | SL 1 x objectif | 120 min,90,13.4556,2.3777,47,-16.9447,-1.8178
+ES|ny,304,TP 0.2 D | SL structure | flat,90,13.4556,2.1364,47,-26.4766,-2.1279
+ES|ny,304,TP 0.3 D | SL 0.2 D | flat,90,20.4778,2.6531,47,-22.2638,-2.0275
+ES|ny,304,TP 0.3 D | SL 0.2 D | 120 min,90,14.3778,2.1823,47,-19.4766,-1.8983
+ES|ny,304,TP 0.3 D | SL 0.3 D | flat,90,18.4444,2.1249,47,-35.8170,-2.6474
+ES|ny,304,TP 0.3 D | SL 1 x objectif | flat,90,18.4444,2.1249,47,-35.8170,-2.6474
+ES|ny,304,TP aucun | SL 0.2 D | 60 min,90,14.5222,2.0674,47,-8.3702,-0.5848
+ES|ny,304,TP aucun | SL 0.2 D | 120 min,90,19.9333,2.2075,47,-8.8170,-0.4923
+ES|ny,310,TP 0.3 D | SL structure | 120 min,204,7.3686,2.0219,113,-6.8283,-1.4291
+ES|ny,312,TP bord | SL 0.3 D | 120 min,111,9.8631,2.0766,53,-14.8981,-1.7820
+ES|ny,312,TP bord | SL 2 x objectif | 120 min,111,9.8450,2.1201,53,-15.8415,-1.7328
+ES|ny,312,TP bord | SL 3 x objectif | flat,111,11.1063,2.1008,53,-17.2566,-1.5831
+ES|ny,312,TP bord | SL 3 x objectif | 120 min,111,10.1243,2.1393,53,-14.6151,-1.6011
+ES|ny,312,TP bord | SL aucun | flat,111,12.0973,2.1924,53,-15.0679,-1.0580
+ES|ny,312,TP bord | SL aucun | 120 min,111,10.4306,2.1158,53,-14.9547,-1.4061
+ES|ny,312,TP milieu | SL 0.2 D | flat,111,12.6108,2.0832,53,-14.9358,-1.8352
+ES|ny,312,TP milieu | SL 0.2 D | 120 min,111,12.0252,2.1543,53,-11.5962,-1.4400
+ES|ny,312,TP milieu | SL 0.3 D | flat,111,16.8811,2.6352,53,-22.8981,-2.2774
+ES|ny,312,TP milieu | SL 0.3 D | 120 min,111,17.1333,2.9975,53,-16.1057,-1.7048
+ES|ny,312,TP milieu | SL 0.5 D | flat,111,15.2865,2.1846,53,-14.8604,-1.2331
+ES|ny,312,TP milieu | SL 0.5 D | 120 min,111,17.5928,2.9329,53,-15.5019,-1.4772
+ES|ny,312,TP milieu | SL 0.5 x objectif | flat,111,11.0432,2.0707,53,-15.9547,-3.0089
+ES|ny,312,TP milieu | SL 0.5 x objectif | 120 min,111,10.2505,2.0634,53,-13.6528,-2.5119
+ES|ny,312,TP milieu | SL 1 x objectif | flat,111,14.9351,2.5042,53,-22.3887,-2.4638
+ES|ny,312,TP milieu | SL 1 x objectif | 120 min,111,14.3676,2.6505,53,-19.2189,-2.1265
+ES|ny,312,TP milieu | SL 2 x objectif | flat,111,15.3586,2.3201,53,-19.6528,-1.6704
+ES|ny,312,TP milieu | SL 2 x objectif | 120 min,111,16.0072,2.7802,53,-17.9358,-1.7166
+ES|ny,312,TP milieu | SL 3 x objectif | flat,111,15.1604,2.2390,53,-17.6340,-1.3366
+ES|ny,312,TP milieu | SL 3 x objectif | 120 min,111,15.2595,2.5518,53,-19.9736,-1.8267
+ES|ny,312,TP milieu | SL structure | 120 min,111,13.9351,2.3618,53,-20.5585,-2.0096
+ES|ny,312,TP milieu | SL aucun | flat,111,20.2865,3.0782,53,-20.2755,-1.1686
+ES|ny,312,TP milieu | SL aucun | 120 min,111,18.5658,3.1872,53,-15.8415,-1.4105
+ES|ny,312,TP autre bord | SL 0.5 D | 120 min,111,14.5838,2.1043,53,-16.6340,-1.4480
+ES|ny,312,TP autre bord | SL 3 x objectif | flat,111,16.7009,2.0847,53,-13.4075,-0.8794
+ES|ny,312,TP autre bord | SL aucun | flat,111,17.7009,2.1528,53,-18.9358,-1.0515
+ES|ny,312,TP autre bord | SL aucun | 120 min,111,15.4486,2.2713,53,-17.2189,-1.4082
+ES|ny,312,TP 75 % du chemin | SL 0.2 D | flat,111,8.8360,2.0082,53,-15.8604,-2.4880
+ES|ny,312,TP 75 % du chemin | SL 0.3 D | flat,111,11.5297,2.4522,53,-19.8038,-2.4333
+ES|ny,312,TP 75 % du chemin | SL 0.3 D | 120 min,111,9.0252,2.1988,53,-15.4075,-1.9413
+ES|ny,312,TP 75 % du chemin | SL 0.5 D | flat,111,11.5748,2.2660,53,-13.5962,-1.4023
+ES|ny,312,TP 75 % du chemin | SL 0.5 D | 120 min,111,9.6919,2.2715,53,-16.2189,-1.7061
+ES|ny,312,TP 75 % du chemin | SL 2 x objectif | flat,111,10.9081,2.4761,53,-17.9170,-2.3387
+ES|ny,312,TP 75 % du chemin | SL 3 x objectif | flat,111,11.2505,2.4477,53,-11.4264,-1.3009
+ES|ny,312,TP 75 % du chemin | SL 3 x objectif | 120 min,111,9.0883,2.2829,53,-16.3698,-1.8740
+ES|ny,312,TP 75 % du chemin | SL structure | flat,111,9.4216,2.0491,53,-27.0679,-2.8024
+ES|ny,312,TP 75 % du chemin | SL aucun | flat,111,12.7279,2.5852,53,-15.1057,-1.0900
+ES|ny,312,TP 75 % du chemin | SL aucun | 120 min,111,10.1874,2.4281,53,-16.5585,-1.6055
+ES|ny,312,TP 0.1 D | SL aucun | 120 min,111,9.4216,2.2026,53,-9.8981,-0.9661
+ES|ny,312,TP 0.2 D | SL 0.5 D | 120 min,111,12.2414,2.0436,53,-18.0113,-1.5159
+ES|ny,312,TP 0.2 D | SL aucun | 120 min,111,13.1063,2.2427,53,-19.0868,-1.5040
+ES|ny,312,TP 0.3 D | SL 0.3 D | 120 min,111,12.8180,2.0155,53,-15.0679,-1.2769
+ES|ny,312,TP 0.3 D | SL 0.5 D | 120 min,111,14.7369,2.2238,53,-14.8604,-1.1319
+ES|ny,312,TP 0.3 D | SL 1 x objectif | 120 min,111,12.8180,2.0155,53,-15.0679,-1.2769
+ES|ny,312,TP 0.3 D | SL 2 x objectif | 120 min,111,14.0523,2.0784,53,-14.9925,-1.1042
+ES|ny,312,TP 0.3 D | SL 3 x objectif | flat,111,18.2595,2.2231,53,-10.5396,-0.5640
+ES|ny,312,TP 0.3 D | SL 3 x objectif | 120 min,111,15.6018,2.4033,53,-15.9358,-1.1490
+ES|ny,312,TP 0.3 D | SL aucun | flat,111,17.6198,2.1099,53,-13.8038,-0.6935
+ES|ny,312,TP 0.3 D | SL aucun | 120 min,111,15.6018,2.4033,53,-15.9358,-1.1490
+ES|ny,313,TP bord | SL 0.2 D | 120 min,58,15.6966,2.0279,26,-16.7385,-1.4215
+ES|ny,313,TP bord | SL 0.3 D | flat,58,19.2138,2.0688,26,-33.5846,-2.2196
+ES|ny,313,TP bord | SL 0.3 D | 120 min,58,18.2138,2.1961,26,-21.8923,-1.5014
+ES|ny,313,TP bord | SL 2 x objectif | flat,58,19.3345,2.0346,26,-18.4692,-1.0643
+ES|ny,313,TP bord | SL 2 x objectif | 120 min,58,19.1103,2.2723,26,-25.3538,-1.4102
+ES|ny,313,TP bord | SL 3 x objectif | flat,58,20.8690,2.1728,26,-27.3923,-1.2806
+ES|ny,313,TP bord | SL 3 x objectif | 120 min,58,19.1448,2.2514,26,-22.0077,-1.2484
+ES|ny,313,TP bord | SL structure | flat,58,18.6621,2.0837,26,-47.9308,-2.8503
+ES|ny,313,TP bord | SL structure | 120 min,58,18.8000,2.3553,26,-34.2385,-2.1198
+ES|ny,313,TP bord | SL aucun | 120 min,58,18.3172,2.1077,26,-28.3538,-1.3832
+ES|ny,313,TP milieu | SL 0.2 D | flat,58,25.3345,2.5246,26,-25.2000,-1.9038
+ES|ny,313,TP milieu | SL 0.2 D | 120 min,58,23.0069,2.5066,26,-18.3923,-1.3944
+ES|ny,313,TP milieu | SL 0.3 D | flat,58,28.0759,2.6158,26,-40.3923,-2.5449
+ES|ny,313,TP milieu | SL 0.3 D | 120 min,58,26.0759,2.7040,26,-28.7769,-1.8803
+ES|ny,313,TP milieu | SL 0.5 D | 120 min,58,25.2310,2.4927,26,-33.8923,-1.8521
+ES|ny,313,TP milieu | SL 0.5 x objectif | flat,58,22.4207,2.3344,26,-29.0462,-3.2778
+ES|ny,313,TP milieu | SL 0.5 x objectif | 120 min,58,20.9034,2.3530,26,-24.3538,-2.5811
+ES|ny,313,TP milieu | SL 1 x objectif | flat,58,29.6966,2.8458,26,-40.7769,-2.4766
+ES|ny,313,TP milieu | SL 1 x objectif | 120 min,58,26.4379,2.7835,26,-34.3154,-2.0657
+ES|ny,313,TP milieu | SL 2 x objectif | flat,58,28.8862,2.5656,26,-35.9308,-1.6871
+ES|ny,313,TP milieu | SL 2 x objectif | 120 min,58,27.0069,2.7469,26,-32.4308,-1.7750
+ES|ny,313,TP milieu | SL 3 x objectif | flat,58,29.5931,2.6368,26,-35.6615,-1.4816
+ES|ny,313,TP milieu | SL 3 x objectif | 120 min,58,26.5586,2.6808,26,-35.0077,-1.8244
+ES|ny,313,TP milieu | SL structure | flat,58,26.8862,2.5590,26,-52.5846,-2.9060
+ES|ny,313,TP milieu | SL structure | 60 min,58,14.8000,2.0429,26,-28.1231,-2.0571
+ES|ny,313,TP milieu | SL structure | 120 min,58,26.9034,2.8711,26,-36.5462,-2.1272
+ES|ny,313,TP milieu | SL aucun | flat,58,29.1103,2.5612,26,-44.4692,-1.5675
+ES|ny,313,TP milieu | SL aucun | 120 min,58,26.1793,2.6217,26,-37.7769,-1.8351
+ES|ny,313,TP autre bord | SL 0.2 D | flat,58,27.1448,2.3822,26,-27.7000,-2.1380
+ES|ny,313,TP autre bord | SL 0.2 D | 120 min,58,22.1966,2.1923,26,-18.3538,-1.3954
+ES|ny,313,TP autre bord | SL 0.3 D | flat,58,29.5241,2.4084,26,-42.8923,-2.7600
+ES|ny,313,TP autre bord | SL 0.3 D | 120 min,58,25.7310,2.4136,26,-28.7385,-1.8817
+ES|ny,313,TP autre bord | SL 0.5 D | 120 min,58,24.8862,2.2430,26,-33.8538,-1.8526
+ES|ny,313,TP autre bord | SL 0.5 x objectif | flat,58,25.1621,2.2423,26,-29.5846,-2.5875
+ES|ny,313,TP autre bord | SL 0.5 x objectif | 120 min,58,21.4379,2.1054,26,-22.2769,-1.8554
+ES|ny,313,TP autre bord | SL 1 x objectif | flat,58,27.6103,2.1347,26,-29.1231,-1.5453
+ES|ny,313,TP autre bord | SL 1 x objectif | 120 min,58,27.1276,2.5546,26,-33.2000,-1.9829
+ES|ny,313,TP autre bord | SL 2 x objectif | flat,58,32.5586,2.5877,26,-32.2769,-1.4679
+ES|ny,313,TP autre bord | SL 2 x objectif | 120 min,58,26.4552,2.4358,26,-34.0846,-1.8148
+ES|ny,313,TP autre bord | SL 3 x objectif | flat,58,30.9207,2.3870,26,-40.9308,-1.5755
+ES|ny,313,TP autre bord | SL 3 x objectif | 120 min,58,25.9034,2.3640,26,-38.4308,-1.8339
+ES|ny,313,TP autre bord | SL structure | flat,58,27.4724,2.2552,26,-55.0846,-3.1057
+ES|ny,313,TP autre bord | SL structure | 120 min,58,26.5586,2.5500,26,-36.5077,-2.1284
+ES|ny,313,TP autre bord | SL aucun | flat,58,31.3172,2.4333,26,-45.6615,-1.6034
+ES|ny,313,TP autre bord | SL aucun | 120 min,58,25.8345,2.3547,26,-37.7385,-1.8352
+ES|ny,313,TP 25 % du chemin | SL 0.2 D | flat,58,7.4034,2.0212,26,-9.4692,-1.0568
+ES|ny,313,TP 50 % du chemin | SL 3 x objectif | flat,58,13.6103,2.2128,26,-26.6231,-1.8965
+ES|ny,313,TP 50 % du chemin | SL structure | flat,58,12.7138,2.1073,26,-32.0846,-2.0811
+ES|ny,313,TP 50 % du chemin | SL structure | 120 min,58,11.5241,2.0678,26,-33.8538,-2.1935
+ES|ny,313,TP 75 % du chemin | SL 0.2 D | flat,58,19.2828,2.5661,26,-23.0846,-2.0924
+ES|ny,313,TP 75 % du chemin | SL 0.2 D | 60 min,58,13.0069,2.1846,26,-19.8154,-1.9994
+ES|ny,313,TP 75 % du chemin | SL 0.2 D | 120 min,58,15.2310,2.2739,26,-16.0077,-1.4537
+ES|ny,313,TP 75 % du chemin | SL 0.3 D | flat,58,20.9552,2.5386,26,-32.2385,-2.2762
+ES|ny,313,TP 75 % du chemin | SL 0.3 D | 120 min,58,16.7483,2.3187,26,-23.2769,-1.6708
+ES|ny,313,TP 75 % du chemin | SL 0.5 D | flat,58,19.7828,2.1501,26,-23.0846,-1.3248
+ES|ny,313,TP 75 % du chemin | SL 0.5 D | 120 min,58,16.7655,2.1874,26,-26.5077,-1.5176
+ES|ny,313,TP 75 % du chemin | SL 1 x objectif | flat,58,18.8172,2.4054,26,-22.7000,-2.3253
+ES|ny,313,TP 75 % du chemin | SL 1 x objectif | 120 min,58,14.6621,2.1192,26,-17.5077,-1.7368
+ES|ny,313,TP 75 % du chemin | SL 2 x objectif | flat,58,22.4207,2.8179,26,-29.4692,-1.9651
+ES|ny,313,TP 75 % du chemin | SL 2 x objectif | 120 min,58,16.3517,2.2784,26,-29.2769,-1.8659
+ES|ny,313,TP 75 % du chemin | SL 3 x objectif | flat,58,23.5069,2.8614,26,-15.9692,-0.9168
+ES|ny,313,TP 75 % du chemin | SL 3 x objectif | 120 min,58,19.3690,2.7494,26,-26.0462,-1.5188
+ES|ny,313,TP 75 % du chemin | SL structure | flat,58,20.7310,2.6238,26,-40.6615,-2.4767
+ES|ny,313,TP 75 % du chemin | SL structure | 60 min,58,12.5586,2.0787,26,-29.4692,-2.3003
+ES|ny,313,TP 75 % du chemin | SL structure | 120 min,58,17.4207,2.5351,26,-33.6615,-2.1507
+ES|ny,313,TP 75 % du chemin | SL aucun | flat,58,21.3690,2.3879,26,-31.0846,-1.1648
+ES|ny,313,TP 75 % du chemin | SL aucun | 120 min,58,17.7138,2.3611,26,-30.3923,-1.5267
+ES|ny,313,TP 0.05 D | SL structure | flat,58,6.4034,2.2219,26,-20.7769,-1.5756
+ES|ny,313,TP 0.05 D | SL structure | 60 min,58,7.6276,2.9798,26,-19.4692,-1.7500
+ES|ny,313,TP 0.05 D | SL structure | 120 min,58,6.4034,2.2219,26,-19.8923,-1.5413
+ES|ny,313,TP 0.1 D | SL 0.2 D | flat,58,11.6966,2.4742,26,-10.3923,-1.0076
+ES|ny,313,TP 0.1 D | SL 0.2 D | 60 min,58,9.6103,2.1074,26,-13.8538,-1.3855
+ES|ny,313,TP 0.1 D | SL 0.2 D | 120 min,58,11.0931,2.3649,26,-10.3923,-1.0076
+ES|ny,313,TP 0.1 D | SL 0.3 D | 120 min,58,10.6103,2.0027,26,-17.5462,-1.3171
+ES|ny,313,TP 0.1 D | SL 2 x objectif | flat,58,10.3690,2.1385,26,-10.4308,-1.0105
+ES|ny,313,TP 0.1 D | SL 2 x objectif | 120 min,58,9.7655,2.0302,26,-10.4308,-1.0105
+ES|ny,313,TP 0.1 D | SL 3 x objectif | 120 min,58,10.6621,2.0160,26,-17.5462,-1.3165
+ES|ny,313,TP 0.1 D | SL structure | flat,58,12.2828,2.5758,26,-25.0077,-1.6013
+ES|ny,313,TP 0.1 D | SL structure | 60 min,58,9.5931,2.1028,26,-22.6231,-1.7463
+ES|ny,313,TP 0.1 D | SL structure | 120 min,58,11.6793,2.4674,26,-24.7000,-1.6674
+ES|ny,313,TP 0.2 D | SL 0.2 D | flat,58,24.6793,3.2197,26,-18.3538,-1.4218
+ES|ny,313,TP 0.2 D | SL 0.2 D | 60 min,58,16.0241,2.4288,26,-18.2769,-1.6501
+ES|ny,313,TP 0.2 D | SL 0.2 D | 120 min,58,20.5414,2.9493,26,-20.1615,-1.6156
+ES|ny,313,TP 0.2 D | SL 0.3 D | flat,58,23.6793,2.7739,26,-29.8923,-1.8140
+ES|ny,313,TP 0.2 D | SL 0.3 D | 120 min,58,19.6276,2.5675,26,-25.7000,-1.6862
+ES|ny,313,TP 0.2 D | SL 0.5 D | 120 min,58,18.9552,2.2893,26,-28.7769,-1.5523
+ES|ny,313,TP 0.2 D | SL 1 x objectif | flat,58,24.6793,3.2197,26,-18.3538,-1.4218
+ES|ny,313,TP 0.2 D | SL 1 x objectif | 60 min,58,16.0241,2.4288,26,-18.2769,-1.6501
+ES|ny,313,TP 0.2 D | SL 1 x objectif | 120 min,58,20.5414,2.9493,26,-20.1615,-1.6156
+ES|ny,313,TP 0.2 D | SL 2 x objectif | 120 min,58,17.3690,2.1087,26,-28.8923,-1.7462
+ES|ny,313,TP 0.2 D | SL 3 x objectif | flat,58,21.1448,2.0828,26,-27.9308,-1.3189
+ES|ny,313,TP 0.2 D | SL 3 x objectif | 120 min,58,18.3690,2.1795,26,-30.1231,-1.5165
+ES|ny,313,TP 0.2 D | SL structure | flat,58,23.6793,2.9103,26,-43.5462,-2.4120
+ES|ny,313,TP 0.2 D | SL structure | 60 min,58,15.5931,2.3371,26,-27.9308,-2.0275
+ES|ny,313,TP 0.2 D | SL structure | 120 min,58,19.9552,2.7134,26,-38.3154,-2.3133
+ES|ny,313,TP 0.2 D | SL aucun | flat,58,24.8690,2.6902,26,-37.9308,-1.3318
+ES|ny,313,TP 0.2 D | SL aucun | 120 min,58,19.9034,2.4495,26,-32.6615,-1.5675
+ES|ny,313,TP 0.3 D | SL 0.2 D | flat,58,23.0931,2.3207,26,-21.7769,-1.5164
+ES|ny,313,TP 0.3 D | SL 0.2 D | 120 min,58,16.9379,2.1241,26,-15.5077,-1.0995
+ES|ny,313,TP 0.3 D | SL 0.3 D | flat,58,25.7138,2.3751,26,-36.9692,-2.1818
+ES|ny,313,TP 0.3 D | SL 0.3 D | 120 min,58,20.7310,2.4304,26,-25.8923,-1.6010
+ES|ny,313,TP 0.3 D | SL 0.5 D | 120 min,58,19.6103,2.1553,26,-27.8538,-1.4259
+ES|ny,313,TP 0.3 D | SL 1 x objectif | flat,58,25.7138,2.3751,26,-36.9692,-2.1818
+ES|ny,313,TP 0.3 D | SL 1 x objectif | 120 min,58,20.7310,2.4304,26,-25.8923,-1.6010
+ES|ny,313,TP 0.3 D | SL 2 x objectif | 120 min,58,19.0586,2.0657,26,-29.0462,-1.4006
+ES|ny,313,TP 0.3 D | SL 3 x objectif | flat,58,27.2310,2.3750,26,-37.5077,-1.3716
+ES|ny,313,TP 0.3 D | SL 3 x objectif | 120 min,58,20.5586,2.2952,26,-31.7385,-1.4603
+ES|ny,313,TP 0.3 D | SL structure | flat,58,24.2655,2.2682,26,-49.1615,-2.5699
+ES|ny,313,TP 0.3 D | SL structure | 120 min,58,21.2828,2.5720,26,-33.6615,-1.8692
+ES|ny,313,TP 0.3 D | SL aucun | flat,58,26.6448,2.2896,26,-40.9692,-1.4138
+ES|ny,313,TP 0.3 D | SL aucun | 120 min,58,20.5586,2.2952,26,-31.7385,-1.4603
+GC|asia,366,TP 0.3 D | SL 0.5 D | 120 min,162,10.1173,2.0505,88,-7.3636,-0.3939
+GC|asia,366,TP 0.3 D | SL 2 x objectif | 120 min,162,10.1173,2.0505,88,-9.1591,-0.4664
+GC|asia,366,TP 0.3 D | SL 3 x objectif | 120 min,162,10.1173,2.0505,88,-9.6477,-0.4844
+GC|asia,366,TP 0.3 D | SL aucun | 120 min,162,10.1173,2.0505,88,-9.6477,-0.4844
+GC|asia,372,TP milieu | SL 0.1 D | 120 min,231,11.4048,2.6344,151,-27.4801,-3.2511
+GC|asia,372,TP milieu | SL structure | 120 min,231,9.3485,2.2704,151,-28.9305,-2.9289
+GC|asia,372,TP autre bord | SL 0.1 D | 120 min,231,10.8723,2.5052,151,-25.0430,-2.7525
+GC|asia,372,TP autre bord | SL structure | 120 min,231,8.5433,2.0959,151,-27.2417,-2.6323
+GC|asia,372,TP 0.2 D | SL 0.1 D | 120 min,231,8.0541,2.1686,151,-23.6192,-2.5658
+GC|asia,372,TP 0.2 D | SL 0.5 x objectif | 120 min,231,8.0931,2.1806,151,-23.1358,-2.5163
+GC|asia,372,TP 0.3 D | SL 0.1 D | 120 min,231,9.4784,2.3337,151,-25.9967,-2.8607
+GC|asia,372,TP aucun | SL 0.1 D | flat,231,14.5693,2.1664,151,-37.0166,-3.4995
+GC|asia,372,TP aucun | SL 0.1 D | 120 min,231,11.4567,2.5639,151,-27.7053,-3.1597
+GC|asia,372,TP aucun | SL structure | 120 min,231,9.1277,2.1660,151,-27.7781,-2.7311
+GC|asia,373,TP milieu | SL 0.1 D | 120 min,165,12.5606,2.2781,115,-34.6652,-3.8838
+GC|asia,373,TP milieu | SL structure | 120 min,165,11.6636,2.2114,115,-31.5870,-2.7985
+GC|asia,373,TP autre bord | SL 0.1 D | 120 min,165,12.4273,2.2631,115,-34.6652,-3.8838
+GC|asia,373,TP autre bord | SL structure | 120 min,165,11.1485,2.1554,115,-31.5870,-2.7985
+GC|asia,373,TP 0.2 D | SL 0.1 D | flat,165,11.1121,2.0789,115,-37.1870,-3.1999
+GC|asia,373,TP 0.2 D | SL 0.5 x objectif | flat,165,11.4030,2.1376,115,-37.2304,-3.2031
+GC|asia,373,TP 0.3 D | SL 0.1 D | 120 min,165,10.7424,2.1056,115,-32.4217,-3.4219
+GC|asia,373,TP 0.3 D | SL structure | 120 min,165,9.7121,2.0175,115,-29.3870,-2.5143
+GC|asia,373,TP aucun | SL 0.1 D | 120 min,165,12.4273,2.2631,115,-34.6652,-3.8838
+GC|asia,373,TP aucun | SL structure | 120 min,165,11.1485,2.1554,115,-31.5870,-2.7985
+GC|asia,375,TP 0.3 D | SL structure | 120 min,105,12.8333,2.0322,64,-22.7656,-1.1140
+GC|europe,428,TP 0.05 D | SL 0.5 D | flat,74,11.0541,2.6806,42,-19.1667,-0.7794
+GC|europe,428,TP 0.05 D | SL aucun | flat,74,11.0541,2.6806,42,-25.0714,-0.8915
+BTC|asia,532,TP milieu | SL 0.2 D | flat,193,25.2850,2.0692,105,-14.5143,-0.9972
+BTC|asia,532,TP autre bord | SL 0.2 D | flat,193,27.3057,2.1454,105,-12.2095,-0.8182
+BTC|asia,532,TP aucun | SL 0.2 D | flat,193,32.5959,2.2173,105,-10.6667,-0.7012
+BTC|asia,532,TP aucun | SL 0.3 D | flat,193,31.9326,2.0859,105,-9.3905,-0.5569
+BTC|asia,534,TP autre bord | SL structure | flat,257,16.3424,2.1129,152,-16.8750,-2.2728
+BTC|asia,534,TP 0.3 D | SL structure | flat,257,14.3619,2.1632,152,-18.9408,-2.7579
+BTC|asia,534,TP aucun | SL structure | flat,257,20.3424,2.1721,152,-16.2697,-2.1242
+BTC|ny,602,TP 50 % du chemin | SL structure | 120 min,132,27.2652,2.0431,64,-44.7500,-2.6881
+BTC|ny,602,TP 75 % du chemin | SL 0.3 D | 120 min,132,36.3106,2.2519,64,-53.3125,-2.7056
+BTC|ny,602,TP 75 % du chemin | SL 0.5 D | 120 min,132,34.4848,2.0718,64,-54.1719,-2.4330
+BTC|ny,602,TP 75 % du chemin | SL 1 x objectif | 120 min,132,34.3864,2.0614,64,-41.7812,-2.2213
+BTC|ny,602,TP 75 % du chemin | SL structure | 120 min,132,32.8561,2.2111,64,-41.8438,-2.3781
+BTC|ny,621,TP bord | SL 0.3 D | 60 min,310,14.9839,2.0299,186,-15.0538,-1.7171
+BTC|ny,621,TP bord | SL 0.5 D | 60 min,310,17.0323,2.2274,186,-16.1505,-1.7686
+BTC|ny,621,TP bord | SL aucun | 60 min,310,16.7774,2.1723,186,-17.7366,-1.8671
+BTC|ny,621,TP autre bord | SL 0.5 D | 60 min,310,17.4161,2.0545,186,-12.9140,-1.2811
+BTC|ny,621,TP autre bord | SL aucun | 60 min,310,17.3935,2.0405,186,-16.1398,-1.4918
+BTC|ny,621,TP aucun | SL 0.3 D | 60 min,310,20.5355,2.0504,186,-18.4462,-1.5844
+BTC|ny,621,TP aucun | SL 0.5 D | 60 min,310,22.2968,2.1744,186,-20.3495,-1.6837
+BTC|ny,621,TP aucun | SL aucun | 60 min,310,22.5355,2.1951,186,-24.0591,-1.8803
+BTC|ny,622,TP bord | SL 0.2 D | 60 min,205,22.1268,2.3147,124,-11.0726,-0.9859
+BTC|ny,622,TP bord | SL 0.3 D | 60 min,205,27.1317,2.6480,124,-8.9113,-0.7508
+BTC|ny,622,TP bord | SL 0.5 D | 60 min,205,26.8878,2.4617,124,-10.1855,-0.8262
+BTC|ny,622,TP bord | SL 3 x objectif | 60 min,205,26.1073,2.3478,124,-10.1048,-0.8189
+BTC|ny,622,TP bord | SL aucun | 60 min,205,26.3659,2.3825,124,-10.1855,-0.8240
+BTC|ny,622,TP milieu | SL 0.2 D | 60 min,205,22.8146,2.2448,124,-15.2661,-1.3392
+BTC|ny,622,TP milieu | SL 0.3 D | 60 min,205,26.7122,2.4662,124,-13.2339,-1.0891
+BTC|ny,622,TP milieu | SL 0.5 D | 60 min,205,25.8829,2.2432,124,-15.5887,-1.2200
+BTC|ny,622,TP milieu | SL 1 x objectif | 60 min,205,24.0683,2.1736,124,-12.0484,-1.0113
+BTC|ny,622,TP milieu | SL 3 x objectif | 60 min,205,25.5512,2.1968,124,-17.8468,-1.3325
+BTC|ny,622,TP milieu | SL aucun | 60 min,205,25.3610,2.1724,124,-18.0484,-1.3332
+BTC|ny,622,TP autre bord | SL 0.2 D | 60 min,205,20.6634,2.0178,124,-13.4597,-1.1394
+BTC|ny,622,TP autre bord | SL 0.3 D | 60 min,205,24.2537,2.2257,124,-11.0161,-0.8739
+BTC|ny,622,TP autre bord | SL 0.5 D | 60 min,205,23.4244,2.0195,124,-13.3710,-1.0119
+BTC|ny,622,TP 75 % du chemin | SL 0.3 D | 60 min,205,19.8878,2.0952,124,-1.5484,-0.1424
+BTC|ny,622,TP aucun | SL 0.2 D | 60 min,205,25.0927,2.1686,124,-15.2661,-1.2005
+BTC|ny,622,TP aucun | SL 0.3 D | 60 min,205,29.0585,2.3875,124,-12.6855,-0.9507
+BTC|ny,622,TP aucun | SL 0.5 D | 60 min,205,28.2293,2.2046,124,-15.0403,-1.0807
+BTC|ny,622,TP aucun | SL aucun | 60 min,205,27.7073,2.1432,124,-17.5000,-1.1972
+BTC|ny,623,TP bord | SL 0.2 D | 60 min,82,37.9756,2.0827,49,-21.3469,-1.0410
+BTC|ny,623,TP milieu | SL 0.2 D | 60 min,82,42.3293,2.2259,49,-20.0816,-0.9674
+BTC|ny,623,TP autre bord | SL 0.2 D | 60 min,82,40.1707,2.1332,49,-18.3878,-0.8683
+BTC|ny,626,TP bord | SL 0.3 D | 60 min,101,33.1089,2.0987,54,-14.9074,-0.7535
+BTC|ny,626,TP milieu | SL 0.3 D | 60 min,101,31.9901,2.0272,54,-18.6481,-0.9577
+BTC|ny,626,TP 0.3 D | SL 0.3 D | 60 min,101,31.5347,2.0935,54,-8.7407,-0.4377
+BTC|ny,626,TP 0.3 D | SL 1 x objectif | 60 min,101,31.5347,2.0935,54,-8.7407,-0.4377
+BTC|ny,630,TP milieu | SL 0.3 D | 60 min,295,18.4814,2.2569,175,-16.1086,-1.6835
+BTC|ny,630,TP milieu | SL 0.5 D | 60 min,295,19.7797,2.3127,175,-17.3886,-1.7467
+BTC|ny,630,TP milieu | SL 3 x objectif | 60 min,295,19.2373,2.2421,175,-19.9086,-1.9271
+BTC|ny,630,TP milieu | SL aucun | 60 min,295,19.7559,2.2962,175,-20.2914,-1.9000
+BTC|ny,630,TP autre bord | SL 0.3 D | 60 min,295,18.1864,2.0835,175,-18.2514,-1.7826
+BTC|ny,630,TP autre bord | SL 0.5 D | 60 min,295,19.4847,2.1457,175,-20.5143,-1.9026
+BTC|ny,630,TP autre bord | SL 0.5 x objectif | 60 min,295,15.2746,2.0146,175,-21.7314,-2.5640
+BTC|ny,630,TP autre bord | SL 3 x objectif | 60 min,295,18.6814,2.0319,175,-22.8171,-2.0216
+BTC|ny,630,TP autre bord | SL aucun | 60 min,295,19.4610,2.1317,175,-23.9314,-2.0682
+BTC|ny,630,TP 0.2 D | SL 2 x objectif | 60 min,295,16.7458,2.0428,175,-21.0857,-1.9563
+BTC|ny,630,TP 0.3 D | SL 0.3 D | 60 min,295,18.6237,2.0876,175,-23.7429,-2.2358
+BTC|ny,630,TP 0.3 D | SL 0.5 D | 60 min,295,19.5593,2.1040,175,-26.0000,-2.3346
+BTC|ny,630,TP 0.3 D | SL 1 x objectif | 60 min,295,18.6237,2.0876,175,-23.7429,-2.2358
+BTC|ny,630,TP 0.3 D | SL aucun | 60 min,295,19.8102,2.1276,175,-29.4171,-2.4734
+BTC|ny,630,TP aucun | SL 0.2 D | 60 min,295,21.5661,2.1830,175,-22.3943,-2.0555
+BTC|ny,630,TP aucun | SL 0.3 D | 60 min,295,23.6475,2.2843,175,-20.8629,-1.7944
+BTC|ny,630,TP aucun | SL 0.5 D | 60 min,295,25.1288,2.3616,175,-23.1200,-1.9101
+BTC|ny,630,TP aucun | SL aucun | 60 min,295,25.3797,2.3823,175,-26.5371,-2.0719
+BTC|ny,631,TP milieu | SL 0.2 D | 60 min,187,21.8877,2.0189,111,-19.5586,-1.5783
+BTC|ny,631,TP autre bord | SL 0.5 x objectif | 60 min,187,25.2781,2.2937,111,-24.1261,-1.9447
+BTC|ny,631,TP aucun | SL 0.2 D | 60 min,187,27.4439,2.2343,111,-22.4865,-1.7055
+BTC|ny,631,TP aucun | SL 0.3 D | 60 min,187,29.3316,2.2460,111,-19.3423,-1.3890
+BTC|ny,631,TP aucun | SL 0.5 D | 60 min,187,28.4278,2.0647,111,-22.7928,-1.5551
+BTC|ny,631,TP aucun | SL aucun | 60 min,187,27.8556,2.0031,111,-25.5405,-1.6506
+BTC|ny,634,TP 0.3 D | SL 0.1 D | 60 min,201,19.0746,2.2426,132,-25.3561,-3.3061
+BTC|ny,634,TP aucun | SL 0.1 D | 60 min,201,20.9005,2.1118,132,-27.1970,-3.7159
+BTC|ny,636,TP 0.1 D | SL 0.2 D | flat,117,19.0085,2.3169,64,-11.4844,-0.9080
+BTC|ny,636,TP 0.1 D | SL 2 x objectif | flat,117,19.0171,2.3183,64,-11.4062,-0.9029
+BTC|ny,639,TP milieu | SL 0.3 D | 60 min,274,18.3285,2.1331,162,-12.7901,-1.2645
+BTC|ny,639,TP milieu | SL 0.5 D | 60 min,274,18.7226,2.0733,162,-15.3704,-1.4405
+BTC|ny,639,TP milieu | SL aucun | 60 min,274,18.6971,2.0576,162,-18.5062,-1.6145
+BTC|ny,639,TP autre bord | SL 0.2 D | 60 min,274,19.0219,2.1728,162,-20.8580,-2.0386
+BTC|ny,639,TP autre bord | SL 0.3 D | 60 min,274,22.3321,2.4146,162,-18.4753,-1.6671
+BTC|ny,639,TP autre bord | SL 0.5 D | 60 min,274,22.7226,2.3531,162,-22.1173,-1.8778
+BTC|ny,639,TP autre bord | SL 0.5 x objectif | 60 min,274,19.7920,2.3970,162,-17.2099,-1.8324
+BTC|ny,639,TP autre bord | SL 1 x objectif | 60 min,274,19.3139,2.0431,162,-18.9506,-1.7468
+BTC|ny,639,TP autre bord | SL 3 x objectif | 60 min,274,22.1204,2.2662,162,-24.3704,-1.9819
+BTC|ny,639,TP autre bord | SL aucun | 60 min,274,22.6971,2.3377,162,-25.8086,-2.0452
+BTC|ny,639,TP 0.2 D | SL 0.3 D | 60 min,274,16.6460,2.0408,162,-17.5802,-1.6375
+BTC|ny,639,TP 0.2 D | SL 2 x objectif | 60 min,274,17.5438,2.1009,162,-22.2346,-1.9397
+BTC|ny,639,TP 0.3 D | SL 0.3 D | 60 min,274,18.7737,2.0758,162,-21.7901,-1.9362
+BTC|ny,639,TP 0.3 D | SL 1 x objectif | 60 min,274,18.7737,2.0758,162,-21.7901,-1.9362
+BTC|ny,639,TP aucun | SL 0.2 D | 60 min,274,21.3723,2.1547,162,-20.1111,-1.7347
+BTC|ny,639,TP aucun | SL 0.3 D | 60 min,274,24.5036,2.3597,162,-18.6790,-1.5114
+BTC|ny,639,TP aucun | SL 0.5 D | 60 min,274,24.9672,2.3215,162,-22.3148,-1.7185
+BTC|ny,639,TP aucun | SL aucun | 60 min,274,25.2372,2.3435,162,-26.0062,-1.8910
+BTC|ny,640,TP milieu | SL 0.3 D | 60 min,162,26.0000,2.0306,96,-17.1146,-1.1572
+BTC|ny,640,TP milieu | SL 0.5 D | 60 min,162,27.5370,2.0511,96,-21.1042,-1.3432
+BTC|ny,640,TP milieu | SL 1 x objectif | 60 min,162,26.6235,2.0368,96,-16.4583,-1.1156
+BTC|ny,640,TP milieu | SL 3 x objectif | 60 min,162,27.3765,2.0251,96,-24.4479,-1.4559
+BTC|ny,640,TP autre bord | SL 0.3 D | 60 min,162,27.3951,2.0474,96,-19.8333,-1.3025
+BTC|ny,640,TP autre bord | SL 0.5 D | 60 min,162,28.9321,2.0702,96,-23.8229,-1.4780
+BTC|ny,640,TP autre bord | SL 0.5 x objectif | 60 min,162,29.1852,2.3485,96,-22.6771,-1.6239
+BTC|ny,640,TP autre bord | SL 3 x objectif | 60 min,162,28.3210,2.0015,96,-27.0000,-1.5783
+BTC|ny,640,TP autre bord | SL aucun | 60 min,162,28.3210,2.0015,96,-27.0000,-1.5783
+BTC|ny,640,TP aucun | SL 0.3 D | 60 min,162,29.0617,2.0636,96,-22.6667,-1.4728
+BTC|ny,640,TP aucun | SL 0.5 D | 60 min,162,30.5988,2.0888,96,-26.6562,-1.6389
+BTC|ny,640,TP aucun | SL aucun | 60 min,162,29.9877,2.0241,96,-29.8333,-1.7306
+BTC|ny,645,TP 0.05 D | SL 0.5 D | flat,58,14.5690,2.0318,32,-10.1875,-0.5792
+BTC|ny,645,TP 0.05 D | SL aucun | flat,58,15.0172,2.1869,32,0.1875,0.0148

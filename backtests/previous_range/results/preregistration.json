@@ -1,0 +1,92 @@
+{
+ "title": "Previous range : à l'ouverture, le prix retourne-t-il dans la range de l'ancienne ouverture ?",
+ "written_at": "2026-11-20T22:43:00+01:00",
+ "written_before": "tout résultat de trade et toute statistique de retour vers la range (seuls vus avant : le nombre d'ouvertures et d'événements par actif, et un test du moteur sur un chemin inventé)",
+ "hypothesis": "Quand le prix est hors de la range d'ouverture précédente au moment d'une ouverture (Asie, Europe, New York), il y retourne plus souvent qu'il ne s'en éloigne de la même distance. On trade donc vers cette range.",
+ "assets": {
+  "search": [
+   "NQ",
+   "ES",
+   "GC",
+   "BTC"
+  ],
+  "transfer_only": [
+   "CL",
+   "6E",
+   "RTY"
+  ],
+  "why": "CL et 6E n'ont des données que depuis juin 2026, RTY depuis septembre 2026 : trop court pour chercher. Ils servent seulement à tester les réglages gelés (information).",
+  "bars": "NQ : barres range de 4 ticks (NQ_4R_1000D) ; ES, GC, BTC, CL, 6E, RTY : barres range de 1 tick (l'ES a quelques jours en 4 ticks). Heure de New York. Prix en ticks."
+ },
+ "calendar": {
+  "discovery": [
+   "2024-02-26",
+   "2025-08-25"
+  ],
+  "validation": [
+   "2025-08-26",
+   "2026-06-23"
+  ],
+  "holdout": [
+   "2026-06-24",
+   "2026-11-17"
+  ],
+  "date_of_an_open": "jour de trading Globex (18:00 la veille -> 17:00)"
+ },
+ "sessions": {
+  "asia": "Chine 09:30 Pékin ; dernier signal 14:00, flat 14:55 Pékin",
+  "europe": "Londres 08:00 (= Francfort 09:00) ; dernier signal 12:00, flat 13:25 Londres",
+  "ny": "New York 09:30 ; dernier signal 15:00, flat 15:55 ; jours fériés NYSE exclus ; demi-journées : 13:00 / 13:10",
+  "data_check": "au moins 10 barres de open - 30 min au flat, une barre avant l'ouverture, aucun trou de plus de 60 min"
+ },
+ "definitions": {
+  "opening_range": "OR(L) = plus haut / plus bas des barres qui commencent dans [ouverture, ouverture + L), L = 15, 30 ou 60 min",
+  "reference_range": {
+   "same": "même session, ouverture précédente (le NY d'hier pour le NY d'aujourd'hui)",
+   "prev": "l'ouverture juste avant dans le temps (NY <- Europe du jour, Europe <- Asie, Asie <- NY de la veille)",
+   "max_age": "5 jours, sinon pas de référence"
+  },
+  "D": "moyenne du range (haut - bas) des 20 jours Globex précédents, en ticks : l'échelle de l'actif"
+ },
+ "entry_modes": {
+  "open": "décision à l'ouverture, avec le dernier prix avant l'ouverture",
+  "after": "décision à la fin de l'opening range (ouverture + L)",
+  "break": "l'opening range du jour est entièrement au-dessus (au-dessous) de la range de référence ; on attend la première cassure de son plus bas (plus haut) après ouverture + L, avant le dernier signal",
+  "direction": "vers la range de référence : short si le prix est au-dessus, long s'il est au-dessous ; rien si le prix est dedans",
+  "entry": "au marché, première barre qui commence à la décision + 1 s (break : la barre après la barre de cassure), ouverture +/- 1 tick du micro",
+  "min_distance": "distance du prix de décision au bord de la range >= 0, 0,1 D ou 0,25 D"
+ },
+ "signals_per_cell": "2 références x 3 longueurs L x 3 modes x 3 distances minimum = 54",
+ "exits": {
+  "targets": "bord de la range de référence (y entrer de 1 tick), son milieu, son autre bord, 25 / 50 / 75 % du chemin jusqu'au bord, 0,05 / 0,1 / 0,2 / 0,3 D, aucun",
+  "stops": "0,05 / 0,1 / 0,2 / 0,3 / 0,5 D, 0,5 / 1 / 2 / 3 x la distance de l'objectif, l'autre côté de l'opening range du jour + 1 tick (structure, pas pour le mode open), aucun",
+  "time": "flat de la session, 60 min, 120 min après l'entrée",
+  "slots": "11 x 11 x 3 = 363, dont 351 possibles",
+  "fills": "stop : min(stop, ouverture de la barre) - 1 tick ; objectif : rempli si le prix le dépasse de 1 tick ; stop et objectif dans la même barre : stop ; sortie au temps : ouverture de la barre suivante -/+ 1 tick"
+ },
+ "costs": "1 tick du micro par ordre au marché ou stop ; commission par micro aller-retour : 1,50 $ (BTC 3,50 $)",
+ "statistics": {
+  "cells": "actif x session = 12 (NQ, ES, GC, BTC x Asie, Europe, New York). Les deux côtés (vers la range) ensemble ; longs et shorts séparés pour information.",
+  "evaluable": ">= 50 trades",
+  "null": "2000 tirages, graine 53 : pour chaque ouverture, une pièce remplace les trades de tous les réglages par leurs trades miroirs (sens opposé, mêmes distances)",
+  "cell_test": "nombre de réglages avec t > 2 dans la cellule contre le hasard (test principal) ; meilleur t pour information",
+  "multiple_testing": "Benjamini-Hochberg sur les 12 cellules, seuil 0,05",
+  "selection": "dans une cellule qui passe : meilleur t lissé (sorties voisines : même limite de temps, objectif et stop voisins de la même famille), moyenne > 0, au moins 3 blocs de découverte positifs sur 4",
+  "deflated_sharpe": "pour le meilleur réglage et les sélections",
+  "info": "si aucune cellule ne passe : les 3 meilleures cellules (t lissé) vont en validation pour information, verdict au mieux A_SURVEILLER"
+ },
+ "descriptive": "pour les modes open et after : part des ouvertures où le prix touche la range de référence avant le flat, part où il touche le niveau miroir (même distance de l'autre côté), et qui est touché en premier",
+ "validation": {
+  "confirme": "sélection officielle ET moyenne > 0 ET t > 2 ET meilleure que les mêmes trades en sens inverse (miroir) ET, si le réglage a un objectif et un stop, taux de gain meilleur que la marche au hasard (stop / (objectif + stop), binomial p < 0,05)",
+  "a_surveiller": "moyenne > 0 et t >= 1, sans le reste",
+  "rejete": "sinon"
+ },
+ "holdout": "ouvert une seule fois, seulement pour un réglage CONFIRME, sans changement",
+ "transfer": "les réglages gelés (officiels ou pour information) sont joués tels quels sur CL, 6E et RTY, sur toutes leurs données (information)",
+ "controls": [
+  "recodage à la main du meilleur réglage, sans lib/",
+  "2 ticks par ordre",
+  "par année, par côté"
+ ],
+ "amendments": []
+}

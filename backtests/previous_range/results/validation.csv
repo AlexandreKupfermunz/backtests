@@ -1,0 +1,7 @@
+cell,why,period,sig,ref,L,mode,min_dist_D,exit,trades,mean_ticks,mean_usd_1micro,mean_in_D,t,win_rate,total_usd_1micro,max_drawdown_usd,mirror_mean_ticks,trades_per_open,rw_win_rate,rw_p,verdict
+NQ|ny,info (top 3),discovery,123,same,30,break,0.0000,TP 25 % du chemin | SL aucun | flat,143,64.6713,32.3357,0.0412,2.6776,0.8531,4624.0000,-1048.5000,-55.9580,0.4017,,,
+NQ|ny,info (top 3),validation,123,same,30,break,0.0000,TP 25 % du chemin | SL aucun | flat,71,-87.9014,-43.9507,-0.0376,-1.3806,0.7606,-3120.5000,-3793.0000,15.5352,0.3430,,,REJETE
+ES|ny,info (top 3),discovery,276,same,15,break,0.0000,TP 0.3 D | SL aucun | flat,202,18.0129,22.5161,0.0613,2.5631,0.6485,4548.2504,-760.0000,-18.6010,0.5565,,,
+ES|ny,info (top 3),validation,276,same,15,break,0.0000,TP 0.3 D | SL aucun | flat,109,-26.8147,-33.5183,-0.0712,-1.9690,0.5138,-3653.4999,-4372.0000,1.4147,0.5396,,,REJETE
+BTC|ny,info (top 3),discovery,622,prev,15,open,0.1000,TP bord | SL 0.5 D | 60 min,205,26.8878,13.4439,0.0353,2.4617,0.6293,2756.0000,-687.5000,-45.5512,0.5726,0.6766,0.9327,
+BTC|ny,info (top 3),validation,622,prev,15,open,0.1000,TP bord | SL 0.5 D | 60 min,124,-10.1855,-5.0927,-0.0193,-0.8262,0.4839,-631.5000,-1146.5000,-6.9435,0.5990,0.6806,1.0000,REJETE

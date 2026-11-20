@@ -1,0 +1,26 @@
+kind,value,evaluable,share_mean>0,configs_t>2
+objectif,bord,19074,0.3302,122
+objectif,milieu,19074,0.3245,130
+objectif,autre bord,19074,0.3130,118
+objectif,25 % du chemin,19074,0.2006,126
+objectif,50 % du chemin,19074,0.2792,151
+objectif,75 % du chemin,19074,0.3225,145
+objectif,0.05 D,19074,0.1196,80
+objectif,0.1 D,19074,0.1635,62
+objectif,0.2 D,19074,0.2642,99
+objectif,0.3 D,19074,0.3167,89
+objectif,aucun,11910,0.3101,75
+stop,0.05 D,19701,0.1663,5
+stop,0.1 D,19701,0.2338,35
+stop,0.2 D,19701,0.2804,98
+stop,0.3 D,19701,0.2988,145
+stop,0.5 D,19701,0.2879,111
+stop,0.5 x objectif,17910,0.2539,58
+stop,1 x objectif,17910,0.2730,120
+stop,2 x objectif,17910,0.2696,121
+stop,3 x objectif,17910,0.2702,130
+stop,structure,12804,0.3305,184
+stop,aucun,19701,0.2859,190
+temps,flat,67550,0.2822,616
+temps,60 min,67550,0.2284,175
+temps,120 min,67550,0.2878,406

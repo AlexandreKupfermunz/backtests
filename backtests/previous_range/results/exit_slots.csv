@@ -1,0 +1,364 @@
+slot,tp_i,sl_i,time_i,label,tp,sl,time,possible
+0,0,0,0,TP bord | SL 0.05 D | flat,bord,0.05 D,flat,True
+1,0,0,1,TP bord | SL 0.05 D | 60 min,bord,0.05 D,60 min,True
+2,0,0,2,TP bord | SL 0.05 D | 120 min,bord,0.05 D,120 min,True
+3,0,1,0,TP bord | SL 0.1 D | flat,bord,0.1 D,flat,True
+4,0,1,1,TP bord | SL 0.1 D | 60 min,bord,0.1 D,60 min,True
+5,0,1,2,TP bord | SL 0.1 D | 120 min,bord,0.1 D,120 min,True
+6,0,2,0,TP bord | SL 0.2 D | flat,bord,0.2 D,flat,True
+7,0,2,1,TP bord | SL 0.2 D | 60 min,bord,0.2 D,60 min,True
+8,0,2,2,TP bord | SL 0.2 D | 120 min,bord,0.2 D,120 min,True
+9,0,3,0,TP bord | SL 0.3 D | flat,bord,0.3 D,flat,True
+10,0,3,1,TP bord | SL 0.3 D | 60 min,bord,0.3 D,60 min,True
+11,0,3,2,TP bord | SL 0.3 D | 120 min,bord,0.3 D,120 min,True
+12,0,4,0,TP bord | SL 0.5 D | flat,bord,0.5 D,flat,True
+13,0,4,1,TP bord | SL 0.5 D | 60 min,bord,0.5 D,60 min,True
+14,0,4,2,TP bord | SL 0.5 D | 120 min,bord,0.5 D,120 min,True
+15,0,5,0,TP bord | SL 0.5 x objectif | flat,bord,0.5 x objectif,flat,True
+16,0,5,1,TP bord | SL 0.5 x objectif | 60 min,bord,0.5 x objectif,60 min,True
+17,0,5,2,TP bord | SL 0.5 x objectif | 120 min,bord,0.5 x objectif,120 min,True
+18,0,6,0,TP bord | SL 1 x objectif | flat,bord,1 x objectif,flat,True
+19,0,6,1,TP bord | SL 1 x objectif | 60 min,bord,1 x objectif,60 min,True
+20,0,6,2,TP bord | SL 1 x objectif | 120 min,bord,1 x objectif,120 min,True
+21,0,7,0,TP bord | SL 2 x objectif | flat,bord,2 x objectif,flat,True
+22,0,7,1,TP bord | SL 2 x objectif | 60 min,bord,2 x objectif,60 min,True
+23,0,7,2,TP bord | SL 2 x objectif | 120 min,bord,2 x objectif,120 min,True
+24,0,8,0,TP bord | SL 3 x objectif | flat,bord,3 x objectif,flat,True
+25,0,8,1,TP bord | SL 3 x objectif | 60 min,bord,3 x objectif,60 min,True
+26,0,8,2,TP bord | SL 3 x objectif | 120 min,bord,3 x objectif,120 min,True
+27,0,9,0,TP bord | SL structure | flat,bord,structure,flat,True
+28,0,9,1,TP bord | SL structure | 60 min,bord,structure,60 min,True
+29,0,9,2,TP bord | SL structure | 120 min,bord,structure,120 min,True
+30,0,10,0,TP bord | SL aucun | flat,bord,aucun,flat,True
+31,0,10,1,TP bord | SL aucun | 60 min,bord,aucun,60 min,True
+32,0,10,2,TP bord | SL aucun | 120 min,bord,aucun,120 min,True
+33,1,0,0,TP milieu | SL 0.05 D | flat,milieu,0.05 D,flat,True
+34,1,0,1,TP milieu | SL 0.05 D | 60 min,milieu,0.05 D,60 min,True
+35,1,0,2,TP milieu | SL 0.05 D | 120 min,milieu,0.05 D,120 min,True
+36,1,1,0,TP milieu | SL 0.1 D | flat,milieu,0.1 D,flat,True
+37,1,1,1,TP milieu | SL 0.1 D | 60 min,milieu,0.1 D,60 min,True
+38,1,1,2,TP milieu | SL 0.1 D | 120 min,milieu,0.1 D,120 min,True
+39,1,2,0,TP milieu | SL 0.2 D | flat,milieu,0.2 D,flat,True
+40,1,2,1,TP milieu | SL 0.2 D | 60 min,milieu,0.2 D,60 min,True
+41,1,2,2,TP milieu | SL 0.2 D | 120 min,milieu,0.2 D,120 min,True
+42,1,3,0,TP milieu | SL 0.3 D | flat,milieu,0.3 D,flat,True
+43,1,3,1,TP milieu | SL 0.3 D | 60 min,milieu,0.3 D,60 min,True
+44,1,3,2,TP milieu | SL 0.3 D | 120 min,milieu,0.3 D,120 min,True
+45,1,4,0,TP milieu | SL 0.5 D | flat,milieu,0.5 D,flat,True
+46,1,4,1,TP milieu | SL 0.5 D | 60 min,milieu,0.5 D,60 min,True
+47,1,4,2,TP milieu | SL 0.5 D | 120 min,milieu,0.5 D,120 min,True
+48,1,5,0,TP milieu | SL 0.5 x objectif | flat,milieu,0.5 x objectif,flat,True
+49,1,5,1,TP milieu | SL 0.5 x objectif | 60 min,milieu,0.5 x objectif,60 min,True
+50,1,5,2,TP milieu | SL 0.5 x objectif | 120 min,milieu,0.5 x objectif,120 min,True
+51,1,6,0,TP milieu | SL 1 x objectif | flat,milieu,1 x objectif,flat,True
+52,1,6,1,TP milieu | SL 1 x objectif | 60 min,milieu,1 x objectif,60 min,True
+53,1,6,2,TP milieu | SL 1 x objectif | 120 min,milieu,1 x objectif,120 min,True
+54,1,7,0,TP milieu | SL 2 x objectif | flat,milieu,2 x objectif,flat,True
+55,1,7,1,TP milieu | SL 2 x objectif | 60 min,milieu,2 x objectif,60 min,True
+56,1,7,2,TP milieu | SL 2 x objectif | 120 min,milieu,2 x objectif,120 min,True
+57,1,8,0,TP milieu | SL 3 x objectif | flat,milieu,3 x objectif,flat,True
+58,1,8,1,TP milieu | SL 3 x objectif | 60 min,milieu,3 x objectif,60 min,True
+59,1,8,2,TP milieu | SL 3 x objectif | 120 min,milieu,3 x objectif,120 min,True
+60,1,9,0,TP milieu | SL structure | flat,milieu,structure,flat,True
+61,1,9,1,TP milieu | SL structure | 60 min,milieu,structure,60 min,True
+62,1,9,2,TP milieu | SL structure | 120 min,milieu,structure,120 min,True
+63,1,10,0,TP milieu | SL aucun | flat,milieu,aucun,flat,True
+64,1,10,1,TP milieu | SL aucun | 60 min,milieu,aucun,60 min,True
+65,1,10,2,TP milieu | SL aucun | 120 min,milieu,aucun,120 min,True
+66,2,0,0,TP autre bord | SL 0.05 D | flat,autre bord,0.05 D,flat,True
+67,2,0,1,TP autre bord | SL 0.05 D | 60 min,autre bord,0.05 D,60 min,True
+68,2,0,2,TP autre bord | SL 0.05 D | 120 min,autre bord,0.05 D,120 min,True
+69,2,1,0,TP autre bord | SL 0.1 D | flat,autre bord,0.1 D,flat,True
+70,2,1,1,TP autre bord | SL 0.1 D | 60 min,autre bord,0.1 D,60 min,True
+71,2,1,2,TP autre bord | SL 0.1 D | 120 min,autre bord,0.1 D,120 min,True
+72,2,2,0,TP autre bord | SL 0.2 D | flat,autre bord,0.2 D,flat,True
+73,2,2,1,TP autre bord | SL 0.2 D | 60 min,autre bord,0.2 D,60 min,True
+74,2,2,2,TP autre bord | SL 0.2 D | 120 min,autre bord,0.2 D,120 min,True
+75,2,3,0,TP autre bord | SL 0.3 D | flat,autre bord,0.3 D,flat,True
+76,2,3,1,TP autre bord | SL 0.3 D | 60 min,autre bord,0.3 D,60 min,True
+77,2,3,2,TP autre bord | SL 0.3 D | 120 min,autre bord,0.3 D,120 min,True
+78,2,4,0,TP autre bord | SL 0.5 D | flat,autre bord,0.5 D,flat,True
+79,2,4,1,TP autre bord | SL 0.5 D | 60 min,autre bord,0.5 D,60 min,True
+80,2,4,2,TP autre bord | SL 0.5 D | 120 min,autre bord,0.5 D,120 min,True
+81,2,5,0,TP autre bord | SL 0.5 x objectif | flat,autre bord,0.5 x objectif,flat,True
+82,2,5,1,TP autre bord | SL 0.5 x objectif | 60 min,autre bord,0.5 x objectif,60 min,True
+83,2,5,2,TP autre bord | SL 0.5 x objectif | 120 min,autre bord,0.5 x objectif,120 min,True
+84,2,6,0,TP autre bord | SL 1 x objectif | flat,autre bord,1 x objectif,flat,True
+85,2,6,1,TP autre bord | SL 1 x objectif | 60 min,autre bord,1 x objectif,60 min,True
+86,2,6,2,TP autre bord | SL 1 x objectif | 120 min,autre bord,1 x objectif,120 min,True
+87,2,7,0,TP autre bord | SL 2 x objectif | flat,autre bord,2 x objectif,flat,True
+88,2,7,1,TP autre bord | SL 2 x objectif | 60 min,autre bord,2 x objectif,60 min,True
+89,2,7,2,TP autre bord | SL 2 x objectif | 120 min,autre bord,2 x objectif,120 min,True
+90,2,8,0,TP autre bord | SL 3 x objectif | flat,autre bord,3 x objectif,flat,True
+91,2,8,1,TP autre bord | SL 3 x objectif | 60 min,autre bord,3 x objectif,60 min,True
+92,2,8,2,TP autre bord | SL 3 x objectif | 120 min,autre bord,3 x objectif,120 min,True
+93,2,9,0,TP autre bord | SL structure | flat,autre bord,structure,flat,True
+94,2,9,1,TP autre bord | SL structure | 60 min,autre bord,structure,60 min,True
+95,2,9,2,TP autre bord | SL structure | 120 min,autre bord,structure,120 min,True
+96,2,10,0,TP autre bord | SL aucun | flat,autre bord,aucun,flat,True
+97,2,10,1,TP autre bord | SL aucun | 60 min,autre bord,aucun,60 min,True
+98,2,10,2,TP autre bord | SL aucun | 120 min,autre bord,aucun,120 min,True
+99,3,0,0,TP 25 % du chemin | SL 0.05 D | flat,25 % du chemin,0.05 D,flat,True
+100,3,0,1,TP 25 % du chemin | SL 0.05 D | 60 min,25 % du chemin,0.05 D,60 min,True
+101,3,0,2,TP 25 % du chemin | SL 0.05 D | 120 min,25 % du chemin,0.05 D,120 min,True
+102,3,1,0,TP 25 % du chemin | SL 0.1 D | flat,25 % du chemin,0.1 D,flat,True
+103,3,1,1,TP 25 % du chemin | SL 0.1 D | 60 min,25 % du chemin,0.1 D,60 min,True
+104,3,1,2,TP 25 % du chemin | SL 0.1 D | 120 min,25 % du chemin,0.1 D,120 min,True
+105,3,2,0,TP 25 % du chemin | SL 0.2 D | flat,25 % du chemin,0.2 D,flat,True
+106,3,2,1,TP 25 % du chemin | SL 0.2 D | 60 min,25 % du chemin,0.2 D,60 min,True
+107,3,2,2,TP 25 % du chemin | SL 0.2 D | 120 min,25 % du chemin,0.2 D,120 min,True
+108,3,3,0,TP 25 % du chemin | SL 0.3 D | flat,25 % du chemin,0.3 D,flat,True
+109,3,3,1,TP 25 % du chemin | SL 0.3 D | 60 min,25 % du chemin,0.3 D,60 min,True
+110,3,3,2,TP 25 % du chemin | SL 0.3 D | 120 min,25 % du chemin,0.3 D,120 min,True
+111,3,4,0,TP 25 % du chemin | SL 0.5 D | flat,25 % du chemin,0.5 D,flat,True
+112,3,4,1,TP 25 % du chemin | SL 0.5 D | 60 min,25 % du chemin,0.5 D,60 min,True
+113,3,4,2,TP 25 % du chemin | SL 0.5 D | 120 min,25 % du chemin,0.5 D,120 min,True
+114,3,5,0,TP 25 % du chemin | SL 0.5 x objectif | flat,25 % du chemin,0.5 x objectif,flat,True
+115,3,5,1,TP 25 % du chemin | SL 0.5 x objectif | 60 min,25 % du chemin,0.5 x objectif,60 min,True
+116,3,5,2,TP 25 % du chemin | SL 0.5 x objectif | 120 min,25 % du chemin,0.5 x objectif,120 min,True
+117,3,6,0,TP 25 % du chemin | SL 1 x objectif | flat,25 % du chemin,1 x objectif,flat,True
+118,3,6,1,TP 25 % du chemin | SL 1 x objectif | 60 min,25 % du chemin,1 x objectif,60 min,True
+119,3,6,2,TP 25 % du chemin | SL 1 x objectif | 120 min,25 % du chemin,1 x objectif,120 min,True
+120,3,7,0,TP 25 % du chemin | SL 2 x objectif | flat,25 % du chemin,2 x objectif,flat,True
+121,3,7,1,TP 25 % du chemin | SL 2 x objectif | 60 min,25 % du chemin,2 x objectif,60 min,True
+122,3,7,2,TP 25 % du chemin | SL 2 x objectif | 120 min,25 % du chemin,2 x objectif,120 min,True
+123,3,8,0,TP 25 % du chemin | SL 3 x objectif | flat,25 % du chemin,3 x objectif,flat,True
+124,3,8,1,TP 25 % du chemin | SL 3 x objectif | 60 min,25 % du chemin,3 x objectif,60 min,True
+125,3,8,2,TP 25 % du chemin | SL 3 x objectif | 120 min,25 % du chemin,3 x objectif,120 min,True
+126,3,9,0,TP 25 % du chemin | SL structure | flat,25 % du chemin,structure,flat,True
+127,3,9,1,TP 25 % du chemin | SL structure | 60 min,25 % du chemin,structure,60 min,True
+128,3,9,2,TP 25 % du chemin | SL structure | 120 min,25 % du chemin,structure,120 min,True
+129,3,10,0,TP 25 % du chemin | SL aucun | flat,25 % du chemin,aucun,flat,True
+130,3,10,1,TP 25 % du chemin | SL aucun | 60 min,25 % du chemin,aucun,60 min,True
+131,3,10,2,TP 25 % du chemin | SL aucun | 120 min,25 % du chemin,aucun,120 min,True
+132,4,0,0,TP 50 % du chemin | SL 0.05 D | flat,50 % du chemin,0.05 D,flat,True
+133,4,0,1,TP 50 % du chemin | SL 0.05 D | 60 min,50 % du chemin,0.05 D,60 min,True
+134,4,0,2,TP 50 % du chemin | SL 0.05 D | 120 min,50 % du chemin,0.05 D,120 min,True
+135,4,1,0,TP 50 % du chemin | SL 0.1 D | flat,50 % du chemin,0.1 D,flat,True
+136,4,1,1,TP 50 % du chemin | SL 0.1 D | 60 min,50 % du chemin,0.1 D,60 min,True
+137,4,1,2,TP 50 % du chemin | SL 0.1 D | 120 min,50 % du chemin,0.1 D,120 min,True
+138,4,2,0,TP 50 % du chemin | SL 0.2 D | flat,50 % du chemin,0.2 D,flat,True
+139,4,2,1,TP 50 % du chemin | SL 0.2 D | 60 min,50 % du chemin,0.2 D,60 min,True
+140,4,2,2,TP 50 % du chemin | SL 0.2 D | 120 min,50 % du chemin,0.2 D,120 min,True
+141,4,3,0,TP 50 % du chemin | SL 0.3 D | flat,50 % du chemin,0.3 D,flat,True
+142,4,3,1,TP 50 % du chemin | SL 0.3 D | 60 min,50 % du chemin,0.3 D,60 min,True
+143,4,3,2,TP 50 % du chemin | SL 0.3 D | 120 min,50 % du chemin,0.3 D,120 min,True
+144,4,4,0,TP 50 % du chemin | SL 0.5 D | flat,50 % du chemin,0.5 D,flat,True
+145,4,4,1,TP 50 % du chemin | SL 0.5 D | 60 min,50 % du chemin,0.5 D,60 min,True
+146,4,4,2,TP 50 % du chemin | SL 0.5 D | 120 min,50 % du chemin,0.5 D,120 min,True
+147,4,5,0,TP 50 % du chemin | SL 0.5 x objectif | flat,50 % du chemin,0.5 x objectif,flat,True
+148,4,5,1,TP 50 % du chemin | SL 0.5 x objectif | 60 min,50 % du chemin,0.5 x objectif,60 min,True
+149,4,5,2,TP 50 % du chemin | SL 0.5 x objectif | 120 min,50 % du chemin,0.5 x objectif,120 min,True
+150,4,6,0,TP 50 % du chemin | SL 1 x objectif | flat,50 % du chemin,1 x objectif,flat,True
+151,4,6,1,TP 50 % du chemin | SL 1 x objectif | 60 min,50 % du chemin,1 x objectif,60 min,True
+152,4,6,2,TP 50 % du chemin | SL 1 x objectif | 120 min,50 % du chemin,1 x objectif,120 min,True
+153,4,7,0,TP 50 % du chemin | SL 2 x objectif | flat,50 % du chemin,2 x objectif,flat,True
+154,4,7,1,TP 50 % du chemin | SL 2 x objectif | 60 min,50 % du chemin,2 x objectif,60 min,True
+155,4,7,2,TP 50 % du chemin | SL 2 x objectif | 120 min,50 % du chemin,2 x objectif,120 min,True
+156,4,8,0,TP 50 % du chemin | SL 3 x objectif | flat,50 % du chemin,3 x objectif,flat,True
+157,4,8,1,TP 50 % du chemin | SL 3 x objectif | 60 min,50 % du chemin,3 x objectif,60 min,True
+158,4,8,2,TP 50 % du chemin | SL 3 x objectif | 120 min,50 % du chemin,3 x objectif,120 min,True
+159,4,9,0,TP 50 % du chemin | SL structure | flat,50 % du chemin,structure,flat,True
+160,4,9,1,TP 50 % du chemin | SL structure | 60 min,50 % du chemin,structure,60 min,True
+161,4,9,2,TP 50 % du chemin | SL structure | 120 min,50 % du chemin,structure,120 min,True
+162,4,10,0,TP 50 % du chemin | SL aucun | flat,50 % du chemin,aucun,flat,True
+163,4,10,1,TP 50 % du chemin | SL aucun | 60 min,50 % du chemin,aucun,60 min,True
+164,4,10,2,TP 50 % du chemin | SL aucun | 120 min,50 % du chemin,aucun,120 min,True
+165,5,0,0,TP 75 % du chemin | SL 0.05 D | flat,75 % du chemin,0.05 D,flat,True
+166,5,0,1,TP 75 % du chemin | SL 0.05 D | 60 min,75 % du chemin,0.05 D,60 min,True
+167,5,0,2,TP 75 % du chemin | SL 0.05 D | 120 min,75 % du chemin,0.05 D,120 min,True
+168,5,1,0,TP 75 % du chemin | SL 0.1 D | flat,75 % du chemin,0.1 D,flat,True
+169,5,1,1,TP 75 % du chemin | SL 0.1 D | 60 min,75 % du chemin,0.1 D,60 min,True
+170,5,1,2,TP 75 % du chemin | SL 0.1 D | 120 min,75 % du chemin,0.1 D,120 min,True
+171,5,2,0,TP 75 % du chemin | SL 0.2 D | flat,75 % du chemin,0.2 D,flat,True
+172,5,2,1,TP 75 % du chemin | SL 0.2 D | 60 min,75 % du chemin,0.2 D,60 min,True
+173,5,2,2,TP 75 % du chemin | SL 0.2 D | 120 min,75 % du chemin,0.2 D,120 min,True
+174,5,3,0,TP 75 % du chemin | SL 0.3 D | flat,75 % du chemin,0.3 D,flat,True
+175,5,3,1,TP 75 % du chemin | SL 0.3 D | 60 min,75 % du chemin,0.3 D,60 min,True
+176,5,3,2,TP 75 % du chemin | SL 0.3 D | 120 min,75 % du chemin,0.3 D,120 min,True
+177,5,4,0,TP 75 % du chemin | SL 0.5 D | flat,75 % du chemin,0.5 D,flat,True
+178,5,4,1,TP 75 % du chemin | SL 0.5 D | 60 min,75 % du chemin,0.5 D,60 min,True
+179,5,4,2,TP 75 % du chemin | SL 0.5 D | 120 min,75 % du chemin,0.5 D,120 min,True
+180,5,5,0,TP 75 % du chemin | SL 0.5 x objectif | flat,75 % du chemin,0.5 x objectif,flat,True
+181,5,5,1,TP 75 % du chemin | SL 0.5 x objectif | 60 min,75 % du chemin,0.5 x objectif,60 min,True
+182,5,5,2,TP 75 % du chemin | SL 0.5 x objectif | 120 min,75 % du chemin,0.5 x objectif,120 min,True
+183,5,6,0,TP 75 % du chemin | SL 1 x objectif | flat,75 % du chemin,1 x objectif,flat,True
+184,5,6,1,TP 75 % du chemin | SL 1 x objectif | 60 min,75 % du chemin,1 x objectif,60 min,True
+185,5,6,2,TP 75 % du chemin | SL 1 x objectif | 120 min,75 % du chemin,1 x objectif,120 min,True
+186,5,7,0,TP 75 % du chemin | SL 2 x objectif | flat,75 % du chemin,2 x objectif,flat,True
+187,5,7,1,TP 75 % du chemin | SL 2 x objectif | 60 min,75 % du chemin,2 x objectif,60 min,True
+188,5,7,2,TP 75 % du chemin | SL 2 x objectif | 120 min,75 % du chemin,2 x objectif,120 min,True
+189,5,8,0,TP 75 % du chemin | SL 3 x objectif | flat,75 % du chemin,3 x objectif,flat,True
+190,5,8,1,TP 75 % du chemin | SL 3 x objectif | 60 min,75 % du chemin,3 x objectif,60 min,True
+191,5,8,2,TP 75 % du chemin | SL 3 x objectif | 120 min,75 % du chemin,3 x objectif,120 min,True
+192,5,9,0,TP 75 % du chemin | SL structure | flat,75 % du chemin,structure,flat,True
+193,5,9,1,TP 75 % du chemin | SL structure | 60 min,75 % du chemin,structure,60 min,True
+194,5,9,2,TP 75 % du chemin | SL structure | 120 min,75 % du chemin,structure,120 min,True
+195,5,10,0,TP 75 % du chemin | SL aucun | flat,75 % du chemin,aucun,flat,True
+196,5,10,1,TP 75 % du chemin | SL aucun | 60 min,75 % du chemin,aucun,60 min,True
+197,5,10,2,TP 75 % du chemin | SL aucun | 120 min,75 % du chemin,aucun,120 min,True
+198,6,0,0,TP 0.05 D | SL 0.05 D | flat,0.05 D,0.05 D,flat,True
+199,6,0,1,TP 0.05 D | SL 0.05 D | 60 min,0.05 D,0.05 D,60 min,True
+200,6,0,2,TP 0.05 D | SL 0.05 D | 120 min,0.05 D,0.05 D,120 min,True
+201,6,1,0,TP 0.05 D | SL 0.1 D | flat,0.05 D,0.1 D,flat,True
+202,6,1,1,TP 0.05 D | SL 0.1 D | 60 min,0.05 D,0.1 D,60 min,True
+203,6,1,2,TP 0.05 D | SL 0.1 D | 120 min,0.05 D,0.1 D,120 min,True
+204,6,2,0,TP 0.05 D | SL 0.2 D | flat,0.05 D,0.2 D,flat,True
+205,6,2,1,TP 0.05 D | SL 0.2 D | 60 min,0.05 D,0.2 D,60 min,True
+206,6,2,2,TP 0.05 D | SL 0.2 D | 120 min,0.05 D,0.2 D,120 min,True
+207,6,3,0,TP 0.05 D | SL 0.3 D | flat,0.05 D,0.3 D,flat,True
+208,6,3,1,TP 0.05 D | SL 0.3 D | 60 min,0.05 D,0.3 D,60 min,True
+209,6,3,2,TP 0.05 D | SL 0.3 D | 120 min,0.05 D,0.3 D,120 min,True
+210,6,4,0,TP 0.05 D | SL 0.5 D | flat,0.05 D,0.5 D,flat,True
+211,6,4,1,TP 0.05 D | SL 0.5 D | 60 min,0.05 D,0.5 D,60 min,True
+212,6,4,2,TP 0.05 D | SL 0.5 D | 120 min,0.05 D,0.5 D,120 min,True
+213,6,5,0,TP 0.05 D | SL 0.5 x objectif | flat,0.05 D,0.5 x objectif,flat,True
+214,6,5,1,TP 0.05 D | SL 0.5 x objectif | 60 min,0.05 D,0.5 x objectif,60 min,True
+215,6,5,2,TP 0.05 D | SL 0.5 x objectif | 120 min,0.05 D,0.5 x objectif,120 min,True
+216,6,6,0,TP 0.05 D | SL 1 x objectif | flat,0.05 D,1 x objectif,flat,True
+217,6,6,1,TP 0.05 D | SL 1 x objectif | 60 min,0.05 D,1 x objectif,60 min,True
+218,6,6,2,TP 0.05 D | SL 1 x objectif | 120 min,0.05 D,1 x objectif,120 min,True
+219,6,7,0,TP 0.05 D | SL 2 x objectif | flat,0.05 D,2 x objectif,flat,True
+220,6,7,1,TP 0.05 D | SL 2 x objectif | 60 min,0.05 D,2 x objectif,60 min,True
+221,6,7,2,TP 0.05 D | SL 2 x objectif | 120 min,0.05 D,2 x objectif,120 min,True
+222,6,8,0,TP 0.05 D | SL 3 x objectif | flat,0.05 D,3 x objectif,flat,True
+223,6,8,1,TP 0.05 D | SL 3 x objectif | 60 min,0.05 D,3 x objectif,60 min,True
+224,6,8,2,TP 0.05 D | SL 3 x objectif | 120 min,0.05 D,3 x objectif,120 min,True
+225,6,9,0,TP 0.05 D | SL structure | flat,0.05 D,structure,flat,True
+226,6,9,1,TP 0.05 D | SL structure | 60 min,0.05 D,structure,60 min,True
+227,6,9,2,TP 0.05 D | SL structure | 120 min,0.05 D,structure,120 min,True
+228,6,10,0,TP 0.05 D | SL aucun | flat,0.05 D,aucun,flat,True
+229,6,10,1,TP 0.05 D | SL aucun | 60 min,0.05 D,aucun,60 min,True
+230,6,10,2,TP 0.05 D | SL aucun | 120 min,0.05 D,aucun,120 min,True
+231,7,0,0,TP 0.1 D | SL 0.05 D | flat,0.1 D,0.05 D,flat,True
+232,7,0,1,TP 0.1 D | SL 0.05 D | 60 min,0.1 D,0.05 D,60 min,True
+233,7,0,2,TP 0.1 D | SL 0.05 D | 120 min,0.1 D,0.05 D,120 min,True
+234,7,1,0,TP 0.1 D | SL 0.1 D | flat,0.1 D,0.1 D,flat,True
+235,7,1,1,TP 0.1 D | SL 0.1 D | 60 min,0.1 D,0.1 D,60 min,True
+236,7,1,2,TP 0.1 D | SL 0.1 D | 120 min,0.1 D,0.1 D,120 min,True
+237,7,2,0,TP 0.1 D | SL 0.2 D | flat,0.1 D,0.2 D,flat,True
+238,7,2,1,TP 0.1 D | SL 0.2 D | 60 min,0.1 D,0.2 D,60 min,True
+239,7,2,2,TP 0.1 D | SL 0.2 D | 120 min,0.1 D,0.2 D,120 min,True
+240,7,3,0,TP 0.1 D | SL 0.3 D | flat,0.1 D,0.3 D,flat,True
+241,7,3,1,TP 0.1 D | SL 0.3 D | 60 min,0.1 D,0.3 D,60 min,True
+242,7,3,2,TP 0.1 D | SL 0.3 D | 120 min,0.1 D,0.3 D,120 min,True
+243,7,4,0,TP 0.1 D | SL 0.5 D | flat,0.1 D,0.5 D,flat,True
+244,7,4,1,TP 0.1 D | SL 0.5 D | 60 min,0.1 D,0.5 D,60 min,True
+245,7,4,2,TP 0.1 D | SL 0.5 D | 120 min,0.1 D,0.5 D,120 min,True
+246,7,5,0,TP 0.1 D | SL 0.5 x objectif | flat,0.1 D,0.5 x objectif,flat,True
+247,7,5,1,TP 0.1 D | SL 0.5 x objectif | 60 min,0.1 D,0.5 x objectif,60 min,True
+248,7,5,2,TP 0.1 D | SL 0.5 x objectif | 120 min,0.1 D,0.5 x objectif,120 min,True
+249,7,6,0,TP 0.1 D | SL 1 x objectif | flat,0.1 D,1 x objectif,flat,True
+250,7,6,1,TP 0.1 D | SL 1 x objectif | 60 min,0.1 D,1 x objectif,60 min,True
+251,7,6,2,TP 0.1 D | SL 1 x objectif | 120 min,0.1 D,1 x objectif,120 min,True
+252,7,7,0,TP 0.1 D | SL 2 x objectif | flat,0.1 D,2 x objectif,flat,True
+253,7,7,1,TP 0.1 D | SL 2 x objectif | 60 min,0.1 D,2 x objectif,60 min,True
+254,7,7,2,TP 0.1 D | SL 2 x objectif | 120 min,0.1 D,2 x objectif,120 min,True
+255,7,8,0,TP 0.1 D | SL 3 x objectif | flat,0.1 D,3 x objectif,flat,True
+256,7,8,1,TP 0.1 D | SL 3 x objectif | 60 min,0.1 D,3 x objectif,60 min,True
+257,7,8,2,TP 0.1 D | SL 3 x objectif | 120 min,0.1 D,3 x objectif,120 min,True
+258,7,9,0,TP 0.1 D | SL structure | flat,0.1 D,structure,flat,True
+259,7,9,1,TP 0.1 D | SL structure | 60 min,0.1 D,structure,60 min,True
+260,7,9,2,TP 0.1 D | SL structure | 120 min,0.1 D,structure,120 min,True
+261,7,10,0,TP 0.1 D | SL aucun | flat,0.1 D,aucun,flat,True
+262,7,10,1,TP 0.1 D | SL aucun | 60 min,0.1 D,aucun,60 min,True
+263,7,10,2,TP 0.1 D | SL aucun | 120 min,0.1 D,aucun,120 min,True
+264,8,0,0,TP 0.2 D | SL 0.05 D | flat,0.2 D,0.05 D,flat,True
+265,8,0,1,TP 0.2 D | SL 0.05 D | 60 min,0.2 D,0.05 D,60 min,True
+266,8,0,2,TP 0.2 D | SL 0.05 D | 120 min,0.2 D,0.05 D,120 min,True
+267,8,1,0,TP 0.2 D | SL 0.1 D | flat,0.2 D,0.1 D,flat,True
+268,8,1,1,TP 0.2 D | SL 0.1 D | 60 min,0.2 D,0.1 D,60 min,True
+269,8,1,2,TP 0.2 D | SL 0.1 D | 120 min,0.2 D,0.1 D,120 min,True
+270,8,2,0,TP 0.2 D | SL 0.2 D | flat,0.2 D,0.2 D,flat,True
+271,8,2,1,TP 0.2 D | SL 0.2 D | 60 min,0.2 D,0.2 D,60 min,True
+272,8,2,2,TP 0.2 D | SL 0.2 D | 120 min,0.2 D,0.2 D,120 min,True
+273,8,3,0,TP 0.2 D | SL 0.3 D | flat,0.2 D,0.3 D,flat,True
+274,8,3,1,TP 0.2 D | SL 0.3 D | 60 min,0.2 D,0.3 D,60 min,True
+275,8,3,2,TP 0.2 D | SL 0.3 D | 120 min,0.2 D,0.3 D,120 min,True
+276,8,4,0,TP 0.2 D | SL 0.5 D | flat,0.2 D,0.5 D,flat,True
+277,8,4,1,TP 0.2 D | SL 0.5 D | 60 min,0.2 D,0.5 D,60 min,True
+278,8,4,2,TP 0.2 D | SL 0.5 D | 120 min,0.2 D,0.5 D,120 min,True
+279,8,5,0,TP 0.2 D | SL 0.5 x objectif | flat,0.2 D,0.5 x objectif,flat,True
+280,8,5,1,TP 0.2 D | SL 0.5 x objectif | 60 min,0.2 D,0.5 x objectif,60 min,True
+281,8,5,2,TP 0.2 D | SL 0.5 x objectif | 120 min,0.2 D,0.5 x objectif,120 min,True
+282,8,6,0,TP 0.2 D | SL 1 x objectif | flat,0.2 D,1 x objectif,flat,True
+283,8,6,1,TP 0.2 D | SL 1 x objectif | 60 min,0.2 D,1 x objectif,60 min,True
+284,8,6,2,TP 0.2 D | SL 1 x objectif | 120 min,0.2 D,1 x objectif,120 min,True
+285,8,7,0,TP 0.2 D | SL 2 x objectif | flat,0.2 D,2 x objectif,flat,True
+286,8,7,1,TP 0.2 D | SL 2 x objectif | 60 min,0.2 D,2 x objectif,60 min,True
+287,8,7,2,TP 0.2 D | SL 2 x objectif | 120 min,0.2 D,2 x objectif,120 min,True
+288,8,8,0,TP 0.2 D | SL 3 x objectif | flat,0.2 D,3 x objectif,flat,True
+289,8,8,1,TP 0.2 D | SL 3 x objectif | 60 min,0.2 D,3 x objectif,60 min,True
+290,8,8,2,TP 0.2 D | SL 3 x objectif | 120 min,0.2 D,3 x objectif,120 min,True
+291,8,9,0,TP 0.2 D | SL structure | flat,0.2 D,structure,flat,True
+292,8,9,1,TP 0.2 D | SL structure | 60 min,0.2 D,structure,60 min,True
+293,8,9,2,TP 0.2 D | SL structure | 120 min,0.2 D,structure,120 min,True
+294,8,10,0,TP 0.2 D | SL aucun | flat,0.2 D,aucun,flat,True
+295,8,10,1,TP 0.2 D | SL aucun | 60 min,0.2 D,aucun,60 min,True
+296,8,10,2,TP 0.2 D | SL aucun | 120 min,0.2 D,aucun,120 min,True
+297,9,0,0,TP 0.3 D | SL 0.05 D | flat,0.3 D,0.05 D,flat,True
+298,9,0,1,TP 0.3 D | SL 0.05 D | 60 min,0.3 D,0.05 D,60 min,True
+299,9,0,2,TP 0.3 D | SL 0.05 D | 120 min,0.3 D,0.05 D,120 min,True
+300,9,1,0,TP 0.3 D | SL 0.1 D | flat,0.3 D,0.1 D,flat,True
+301,9,1,1,TP 0.3 D | SL 0.1 D | 60 min,0.3 D,0.1 D,60 min,True
+302,9,1,2,TP 0.3 D | SL 0.1 D | 120 min,0.3 D,0.1 D,120 min,True
+303,9,2,0,TP 0.3 D | SL 0.2 D | flat,0.3 D,0.2 D,flat,True
+304,9,2,1,TP 0.3 D | SL 0.2 D | 60 min,0.3 D,0.2 D,60 min,True
+305,9,2,2,TP 0.3 D | SL 0.2 D | 120 min,0.3 D,0.2 D,120 min,True
+306,9,3,0,TP 0.3 D | SL 0.3 D | flat,0.3 D,0.3 D,flat,True
+307,9,3,1,TP 0.3 D | SL 0.3 D | 60 min,0.3 D,0.3 D,60 min,True
+308,9,3,2,TP 0.3 D | SL 0.3 D | 120 min,0.3 D,0.3 D,120 min,True
+309,9,4,0,TP 0.3 D | SL 0.5 D | flat,0.3 D,0.5 D,flat,True
+310,9,4,1,TP 0.3 D | SL 0.5 D | 60 min,0.3 D,0.5 D,60 min,True
+311,9,4,2,TP 0.3 D | SL 0.5 D | 120 min,0.3 D,0.5 D,120 min,True
+312,9,5,0,TP 0.3 D | SL 0.5 x objectif | flat,0.3 D,0.5 x objectif,flat,True
+313,9,5,1,TP 0.3 D | SL 0.5 x objectif | 60 min,0.3 D,0.5 x objectif,60 min,True
+314,9,5,2,TP 0.3 D | SL 0.5 x objectif | 120 min,0.3 D,0.5 x objectif,120 min,True
+315,9,6,0,TP 0.3 D | SL 1 x objectif | flat,0.3 D,1 x objectif,flat,True
+316,9,6,1,TP 0.3 D | SL 1 x objectif | 60 min,0.3 D,1 x objectif,60 min,True
+317,9,6,2,TP 0.3 D | SL 1 x objectif | 120 min,0.3 D,1 x objectif,120 min,True
+318,9,7,0,TP 0.3 D | SL 2 x objectif | flat,0.3 D,2 x objectif,flat,True
+319,9,7,1,TP 0.3 D | SL 2 x objectif | 60 min,0.3 D,2 x objectif,60 min,True
+320,9,7,2,TP 0.3 D | SL 2 x objectif | 120 min,0.3 D,2 x objectif,120 min,True
+321,9,8,0,TP 0.3 D | SL 3 x objectif | flat,0.3 D,3 x objectif,flat,True
+322,9,8,1,TP 0.3 D | SL 3 x objectif | 60 min,0.3 D,3 x objectif,60 min,True
+323,9,8,2,TP 0.3 D | SL 3 x objectif | 120 min,0.3 D,3 x objectif,120 min,True
+324,9,9,0,TP 0.3 D | SL structure | flat,0.3 D,structure,flat,True
+325,9,9,1,TP 0.3 D | SL structure | 60 min,0.3 D,structure,60 min,True
+326,9,9,2,TP 0.3 D | SL structure | 120 min,0.3 D,structure,120 min,True
+327,9,10,0,TP 0.3 D | SL aucun | flat,0.3 D,aucun,flat,True
+328,9,10,1,TP 0.3 D | SL aucun | 60 min,0.3 D,aucun,60 min,True
+329,9,10,2,TP 0.3 D | SL aucun | 120 min,0.3 D,aucun,120 min,True
+330,10,0,0,TP aucun | SL 0.05 D | flat,aucun,0.05 D,flat,True
+331,10,0,1,TP aucun | SL 0.05 D | 60 min,aucun,0.05 D,60 min,True
+332,10,0,2,TP aucun | SL 0.05 D | 120 min,aucun,0.05 D,120 min,True
+333,10,1,0,TP aucun | SL 0.1 D | flat,aucun,0.1 D,flat,True
+334,10,1,1,TP aucun | SL 0.1 D | 60 min,aucun,0.1 D,60 min,True
+335,10,1,2,TP aucun | SL 0.1 D | 120 min,aucun,0.1 D,120 min,True
+336,10,2,0,TP aucun | SL 0.2 D | flat,aucun,0.2 D,flat,True
+337,10,2,1,TP aucun | SL 0.2 D | 60 min,aucun,0.2 D,60 min,True
+338,10,2,2,TP aucun | SL 0.2 D | 120 min,aucun,0.2 D,120 min,True
+339,10,3,0,TP aucun | SL 0.3 D | flat,aucun,0.3 D,flat,True
+340,10,3,1,TP aucun | SL 0.3 D | 60 min,aucun,0.3 D,60 min,True
+341,10,3,2,TP aucun | SL 0.3 D | 120 min,aucun,0.3 D,120 min,True
+342,10,4,0,TP aucun | SL 0.5 D | flat,aucun,0.5 D,flat,True
+343,10,4,1,TP aucun | SL 0.5 D | 60 min,aucun,0.5 D,60 min,True
+344,10,4,2,TP aucun | SL 0.5 D | 120 min,aucun,0.5 D,120 min,True
+345,10,5,0,TP aucun | SL 0.5 x objectif | flat,aucun,0.5 x objectif,flat,False
+346,10,5,1,TP aucun | SL 0.5 x objectif | 60 min,aucun,0.5 x objectif,60 min,False
+347,10,5,2,TP aucun | SL 0.5 x objectif | 120 min,aucun,0.5 x objectif,120 min,False
+348,10,6,0,TP aucun | SL 1 x objectif | flat,aucun,1 x objectif,flat,False
+349,10,6,1,TP aucun | SL 1 x objectif | 60 min,aucun,1 x objectif,60 min,False
+350,10,6,2,TP aucun | SL 1 x objectif | 120 min,aucun,1 x objectif,120 min,False
+351,10,7,0,TP aucun | SL 2 x objectif | flat,aucun,2 x objectif,flat,False
+352,10,7,1,TP aucun | SL 2 x objectif | 60 min,aucun,2 x objectif,60 min,False
+353,10,7,2,TP aucun | SL 2 x objectif | 120 min,aucun,2 x objectif,120 min,False
+354,10,8,0,TP aucun | SL 3 x objectif | flat,aucun,3 x objectif,flat,False
+355,10,8,1,TP aucun | SL 3 x objectif | 60 min,aucun,3 x objectif,60 min,False
+356,10,8,2,TP aucun | SL 3 x objectif | 120 min,aucun,3 x objectif,120 min,False
+357,10,9,0,TP aucun | SL structure | flat,aucun,structure,flat,True
+358,10,9,1,TP aucun | SL structure | 60 min,aucun,structure,60 min,True
+359,10,9,2,TP aucun | SL structure | 120 min,aucun,structure,120 min,True
+360,10,10,0,TP aucun | SL aucun | flat,aucun,aucun,flat,True
+361,10,10,1,TP aucun | SL aucun | 60 min,aucun,aucun,60 min,True
+362,10,10,2,TP aucun | SL aucun | 120 min,aucun,aucun,120 min,True
