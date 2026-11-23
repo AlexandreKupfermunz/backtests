@@ -1,0 +1,2 @@
+kind,setting,days,trades,trades_per_day,gross_ticks_per_trade,net_ticks_per_trade,usd_per_day,t,opposite_side_usd_per_day,same_trades_all_long_usd_per_day,max_drawdown_usd,verdict
+for information,T4 ES th2 | F6 T180,97,288,2.97,-7.92,-8.24,-305.7,-2.28,133.5,-94.6,-29652.0,REJECTED

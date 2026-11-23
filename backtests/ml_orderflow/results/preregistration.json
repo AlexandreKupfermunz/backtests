@@ -1,0 +1,25 @@
+{
+ "written": "2026-11-24, before any model is trained. Validation and hold-out labels not looked at.",
+ "project": "ml_orderflow: one ML model per market (NQ, ES), trades of 3 minutes max",
+ "data": {
+  "NQ": "NQ_4R_1000D (4 tick range bars), bid / ask volume and number of trades",
+  "ES": "ES_1R_1000D inside 1000D_DATA.zip (1 tick range bars). Months missing: 2025-06 to 2025-08, 2025-11 to 2026-02; 2025-09, 2025-10, 2026-03 incomplete"
+ },
+ "calendar": {"discovery": ["2024-02-26", "2025-08-25"], "validation": ["2025-08-26", "2026-06-23"], "holdout": ["2026-06-24", "end"],
+              "kept_days": {"NQ": [372, 205, 104], "ES": [313, 97, 103]}},
+ "day_filter": "weekday, bars until 15:50 or later, first bar after 03:00 before 03:05, no hole > 20 min after 03:00",
+ "window": "events 03:10-15:52 New York, flat 15:55, max hold 180 s",
+ "events": {"method": "symmetric CUSUM on the bar close, reset at each event and each day",
+            "rule": "smallest h with median events per discovery day <= 300",
+            "h_ticks": {"NQ": 56, "ES": 11}},
+ "entry": "event known at the open of the next bar (j0); entry at open(j0) + 1 tick (long) / - 1 tick (short)",
+ "fills": {"tp": "limit, no slippage, price must trade 1 tick through the level",
+           "stop": "market, filled at min(stop, open of the bar) - 1 tick (long), mirror for short",
+           "same_bar": "stop first",
+           "time_exit": "open of the first bar at or after T0 + horizon, 1 tick of slippage"},
+ "costs_commission_per_round_trip_usd": {"NQ": 4.0, "MNQ": 1.5, "ES": 4.0, "MES": 1.5},
+ "path_table": "first bar touching P0 +/- 1..64 ticks within 180 s, price and excursions at 30/60/120/180 s",
+ "features": "137 per market, lib/features.py (own bars <= j0 - 1, other market only bars closed at T0)",
+ "feature_screening_measure": "Spearman with GLOBAL ranks, t from daily means. The within-day rank measure is biased for level features and is not used.",
+ "next_steps_not_yet_frozen": ["exit families and their grids", "model (LightGBM), targets, walk-forward with purge and embargo", "selection rule, chance test, Deflated Sharpe"]
+}

@@ -1,0 +1,7 @@
+{
+ "rule": "smallest h with median events per discovery day <= 300",
+ "h": {
+  "NQ": 56,
+  "ES": 11
+ }
+}

@@ -1,0 +1,4 @@
+kind,setting,days,trades,trades_per_day,gross_ticks_per_trade,net_ticks_per_trade,usd_per_day,t,opposite_side_usd_per_day,same_trades_all_long_usd_per_day,max_drawdown_usd,verdict
+for information,T1 ES th4.0 | F2 TP48 TR32,97,14,0.14,-5.93,-6.25,-11.3,-0.81,-2.5,-11.3,-1690.0,REJECTED
+for information,T1 ES th4.0 | F3 TR32,97,14,0.14,-5.64,-5.96,-10.8,-0.75,-2.1,-10.8,-1827.0,REJECTED
+for information,T1 ES th4.0 | F2 TP64 TR32,97,14,0.14,-3.64,-3.96,-7.1,-0.45,-1.1,-7.1,-1511.0,REJECTED

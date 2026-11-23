@@ -1,0 +1,4 @@
+{
+ "rule": "main grid, highest t with mean > 0, >= 3 of 5 blocks positive, >= 100 trades",
+ "selected": null
+}

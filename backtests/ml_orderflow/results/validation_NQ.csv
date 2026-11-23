@@ -1,0 +1,8 @@
+kind,setting,days,trades,trades_per_day,gross_ticks_per_trade,net_ticks_per_trade,usd_per_day,t,opposite_side_usd_per_day,same_trades_all_long_usd_per_day,max_drawdown_usd,verdict
+frozen selection,T4 NQ th8.0 | F6 T180,205,2750,13.41,0.01,-0.79,-53.1,-0.3,-322.5,19.8,-28185.0,REJECTED
+for information,T3 NQ th2 | F2 TP48 TR24,205,605,2.95,7.06,6.26,92.4,3.38,-338.3,-154.2,-1202.0,CONFIRMED
+for information,T3 MNQ th0 | F2 TP48 TR48,205,457,2.23,8.44,5.44,6.1,1.92,-30.1,-15.2,-205.0,A SURVEILLER
+for information,T3 MNQ th0 | F2 TP48 TR60,205,438,2.14,10.48,7.48,8.0,2.12,-29.4,-14.1,-186.0,CONFIRMED
+for information,T3 MNQ th0 | F1 TP48 SL24,205,456,2.22,7.55,4.55,5.1,2.23,-29.3,-14.3,-128.0,CONFIRMED
+for information,T3 NQ th2 | F1 TP48 SL24,205,587,2.86,7.3,6.5,93.1,2.87,-327.5,-162.8,-1681.0,CONFIRMED
+for information,T3 NQ th0 | F2 TP48 TR48,205,3693,18.01,2.18,1.38,124.6,1.7,-1010.4,-426.4,-5593.0,A SURVEILLER

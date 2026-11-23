@@ -1,0 +1,20 @@
+{
+ "rule": "main grid, highest t with mean > 0, >= 3 of 5 blocks positive, >= 300 trades",
+ "selected": {
+  "key": "T4 NQ th8 | F6 T180",
+  "grid": "main",
+  "cell": "T4 NQ",
+  "signal": "T4",
+  "contract": "NQ",
+  "theta": 8,
+  "exit": "F6 T180",
+  "trades": 4416,
+  "trades_per_day": 14.2,
+  "gross_ticks_per_trade": 1.511,
+  "net_ticks_per_trade": 0.711,
+  "usd_per_day": 50.7,
+  "t": 0.35,
+  "opposite_side_usd_per_day": -449.5,
+  "blocks_positive": 3
+ }
+}

@@ -1,0 +1,15 @@
+market,check,compared,mismatches
+NQ,A: F1 and F6 vs path table (all events),0,0
+NQ,"B: hand loop, F1_fixed",4320,0
+NQ,"B: hand loop, F2_tp_trail",4320,0
+NQ,"B: hand loop, F3_trail",720,0
+NQ,"B: hand loop, F4_step",1440,0
+NQ,"B: hand loop, F5_breakeven",4320,0
+NQ,"B: hand loop, F6_time",480,0
+ES,A: F1 and F6 vs path table (all events),0,0
+ES,"B: hand loop, F1_fixed",4320,0
+ES,"B: hand loop, F2_tp_trail",4320,0
+ES,"B: hand loop, F3_trail",720,0
+ES,"B: hand loop, F4_step",1440,0
+ES,"B: hand loop, F5_breakeven",4320,0
+ES,"B: hand loop, F6_time",480,0

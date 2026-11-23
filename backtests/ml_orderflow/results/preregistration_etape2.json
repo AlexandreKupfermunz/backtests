@@ -1,0 +1,120 @@
+{
+ "written": "2026-11-24 ~10:15 UTC, before any exit label or model result is computed. Validation and hold-out still unseen.",
+ "exits": {
+  "grid_ticks": {
+   "NQ": [
+    12,
+    16,
+    24,
+    32,
+    48,
+    60
+   ],
+   "ES": [
+    3,
+    4,
+    6,
+    8,
+    12,
+    16
+   ]
+  },
+  "families": {
+   "F1_fixed": "TP in grid x SL in grid (36)",
+   "F2_tp_trail": "TP in grid x trailing distance in grid, trailing from the start (36)",
+   "F3_trail": "trailing distance in grid, no TP (6)",
+   "F4_step": "initial stop d in grid, stop moves up by 'step' each time the best price gains 'step', step in {round(d/2), d}, no TP (12)",
+   "F5_breakeven": "TP in grid x SL in grid, stop moved to the entry price once the best price reaches entry + round(TP/2) (36)",
+   "F6_time": "market exit at 30, 60, 120, 180 s, no TP, no stop (4)"
+  },
+  "all_families": "time cap 180 s (exit at the open of the first bar at or after T0 + 180 s, 1 tick slippage)",
+  "bar_order_rule": "in each bar: 1) stop with the level set by the previous bars, 2) TP (must trade 1 tick through), 3) only then update trailing / step / breakeven with the bar's best price. Stop first if both.",
+  "fills": "same as step 1 (entry open + 1 tick, stop min(stop, open) - 1 tick, TP at the level)"
+ },
+ "model": {
+  "targets_main": {
+   "T1": {
+    "NQ": "F1 TP 24 / SL 24",
+    "ES": "F1 TP 6 / SL 6"
+   },
+   "T2": {
+    "NQ": "F3 trailing 24",
+    "ES": "F3 trailing 6"
+   },
+   "T3": {
+    "NQ": "F2 TP 48 / trailing 24",
+    "ES": "F2 TP 12 / trailing 6"
+   },
+   "T4": "F6 time exit 180 s"
+  },
+  "models": "one LightGBM regression per target and per side (long, short): 8 per market. Target = gross ticks, winsorized at the 1st / 99th percentile of the training data. Sample weights: each day has the same total weight.",
+  "params": {
+   "objective": "regression (L2)",
+   "n_estimators": 250,
+   "learning_rate": 0.03,
+   "num_leaves": 31,
+   "min_data_in_leaf": 2000,
+   "feature_fraction": 0.7,
+   "bagging_fraction": 0.7,
+   "bagging_freq": 1,
+   "lambda_l2": 10,
+   "max_bin": 63,
+   "seed": 1
+  },
+  "features": "all 137 of step 1",
+  "walk_forward": "discovery kept days split in 6 consecutive blocks of equal number of days; expanding window; blocks 2..6 are tested; the last day before each test block is removed from training (embargo, larger than the 180 s purge)"
+ },
+ "trading_rule": {
+  "signal": "for one target: trade if max(pred_long, pred_short) - commission > theta; side = the larger prediction",
+  "theta_ticks": {
+   "NQ": [
+    0,
+    2,
+    4,
+    8
+   ],
+   "ES": [
+    0,
+    0.5,
+    1,
+    2
+   ]
+  },
+  "one_position_at_a_time": "an event is skipped if the previous trade of that day is not closed yet",
+  "contracts": {
+   "NQ": [
+    "NQ",
+    "MNQ"
+   ],
+   "ES": [
+    "ES",
+    "MES"
+   ]
+  },
+  "main_grid": "4 targets x 4 theta x 2 contracts = 32 settings per market, each traded with its own target exit",
+  "extended_grid": "4 signals x 4 theta x 130 exits x 2 contracts = 4160 settings per market (signal from one target, any exit)"
+ },
+ "statistics": {
+  "unit": "net $ per day (sum of trades of the day), t over days",
+  "chance_test": "2000 draws; in each draw, a coin per day flips the side of every trade of that day (P&L taken from the opposite side label, same schedule). Compare best t and number of settings with t > 2 to the draws. Done separately for main and extended grid.",
+  "bh": "Benjamini-Hochberg 10 % on the cells (target x contract for main grid; family x contract for extended)",
+  "dsr": "Deflated Sharpe of the best setting with the number of settings tried",
+  "selection": "per market, main grid: highest t among settings with mean > 0, at least 3 of 5 test blocks positive and at least 300 trades. One setting per market at most.",
+  "validation": "retrain on all discovery days, predict validation, apply the frozen setting once. CONFIRMED if mean > 0, t > 2 and better than the same events with the opposite side. Hold-out opened only if CONFIRMED.",
+  "verdicts": "CONFIRMED, A SURVEILLER (mean > 0 but t <= 2), REJECTED"
+ },
+ "amendments": [
+  {
+   "date": "2026-11-24 ~10:45 UTC",
+   "status": "for information only, written after seeing that the ES model never predicts a positive net result (main grid: 0 profitable settings), before looking at any ranking result",
+   "what": "calibration: for each model, events of blocks 2..6 sorted by prediction; realized gross ticks of that side by decile and for the top 1 % and top 0.1 % (thresholds computed on the predictions of the PREVIOUS test blocks only, so blocks 3..6). Compared with the costs."
+  },
+  {
+   "date": "2026-11-24 ~11:30 UTC",
+   "status": "main test redone, written before computing any result of the redo",
+   "why": "robustness (m14) showed that the T3 gains of discovery and validation vanish with 1 ms of delay (+6 -> -11 ticks per trade). The entry at the open of the bar that follows the event is not reachable: that bar opens in the same millisecond as the signal. Step 2 v1 is kept for the record but its entry rule is invalid.",
+   "change": "entry = open of the first bar at or after T0 + 100 ms (and never before the entry bar), + 1 tick. Time cap 180 s from that entry; the position is busy from T0. Everything else unchanged: same 130 exits, same targets, same models and parameters, same features (gap_p0 kept: o[j0] is known at T0, we just cannot trade at it), same blocks, same grids, same chance test, same selection rule, same validation and verdicts. Hold-out opened only if the frozen selection is CONFIRMED in validation.",
+   "robustness_planned": "delays 50, 250, 500, 1000 ms and extra slippage 1, 2, 4 ticks on the selected setting(s), for information"
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+kind,setting,days,trades,trades_per_day,gross_ticks_per_trade,net_ticks_per_trade,usd_per_day,t,opposite_side_usd_per_day,same_trades_all_long_usd_per_day,max_drawdown_usd,verdict
+frozen selection,T4 NQ th4.0 | F6 T3600,205,2107,10.28,2.35,1.55,79.5,0.21,-367.3,97.2,-61385.0,A SURVEILLER
+for information,T1 NQ th8.0 | F6 T3600,205,550,2.68,-15.28,-16.08,-215.8,-1.12,140.6,-216.2,-60285.0,REJECTED
+for information,T1 NQ th8.0 | F4 SL240 STEP240,205,649,3.17,-9.43,-10.23,-161.9,-1.17,-135.8,-232.5,-49362.0,REJECTED
+for information,T3 NQ th0.0 | F6 T3600,205,1709,8.34,-7.1,-7.9,-329.2,-0.96,95.8,138.9,-103583.0,REJECTED

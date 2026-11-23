@@ -1,0 +1,136 @@
+{
+ "main": {
+  "settings": 32,
+  "best_t": 0.22,
+  "best_setting": "T4 NQ th8 | F6 T180",
+  "chance_median_best_t": 0.0,
+  "p_best_t": 0.265,
+  "n_t_above_2": 0,
+  "chance_median_n_t_above_2": 0.0,
+  "p_count": 1.0,
+  "positive_settings": 1,
+  "cells": {
+   "T1 MNQ": {
+    "p": 1.0,
+    "p_bh": 1.0,
+    "passes_bh": false
+   },
+   "T1 NQ": {
+    "p": 1.0,
+    "p_bh": 1.0,
+    "passes_bh": false
+   },
+   "T2 MNQ": {
+    "p": 1.0,
+    "p_bh": 1.0,
+    "passes_bh": false
+   },
+   "T2 NQ": {
+    "p": 1.0,
+    "p_bh": 1.0,
+    "passes_bh": false
+   },
+   "T3 MNQ": {
+    "p": 1.0,
+    "p_bh": 1.0,
+    "passes_bh": false
+   },
+   "T3 NQ": {
+    "p": 1.0,
+    "p_bh": 1.0,
+    "passes_bh": false
+   },
+   "T4 MNQ": {
+    "p": 0.0395,
+    "p_bh": 0.288,
+    "passes_bh": false
+   },
+   "T4 NQ": {
+    "p": 0.072,
+    "p_bh": 0.288,
+    "passes_bh": false
+   }
+  },
+  "dsr_best": 0.009882211386253248,
+  "daily_sr_best": 0.012543378095072319,
+  "sr0": 0.14014781396156312,
+  "tested_days": 310
+ },
+ "extended": {
+  "settings": 4160,
+  "best_t": 2.29,
+  "best_setting": "T2 NQ th0 | F5 TP32 SL32 BE16",
+  "chance_median_best_t": 1.2823903989296412,
+  "p_best_t": 0.096,
+  "n_t_above_2": 3,
+  "chance_median_n_t_above_2": 0.0,
+  "p_count": 0.0985,
+  "positive_settings": 70,
+  "cells": {
+   "F1_fixed MNQ": {
+    "p": 1.0,
+    "p_bh": 1.0,
+    "passes_bh": false
+   },
+   "F1_fixed NQ": {
+    "p": 0.2135,
+    "p_bh": 0.5124,
+    "passes_bh": false
+   },
+   "F2_tp_trail MNQ": {
+    "p": 1.0,
+    "p_bh": 1.0,
+    "passes_bh": false
+   },
+   "F2_tp_trail NQ": {
+    "p": 0.0515,
+    "p_bh": 0.29,
+    "passes_bh": false
+   },
+   "F3_trail MNQ": {
+    "p": 1.0,
+    "p_bh": 1.0,
+    "passes_bh": false
+   },
+   "F3_trail NQ": {
+    "p": 0.0725,
+    "p_bh": 0.29,
+    "passes_bh": false
+   },
+   "F4_step MNQ": {
+    "p": 1.0,
+    "p_bh": 1.0,
+    "passes_bh": false
+   },
+   "F4_step NQ": {
+    "p": 0.115,
+    "p_bh": 0.34500000000000003,
+    "passes_bh": false
+   },
+   "F5_breakeven MNQ": {
+    "p": 1.0,
+    "p_bh": 1.0,
+    "passes_bh": false
+   },
+   "F5_breakeven NQ": {
+    "p": 0.067,
+    "p_bh": 0.29,
+    "passes_bh": false
+   },
+   "F6_time MNQ": {
+    "p": 1.0,
+    "p_bh": 1.0,
+    "passes_bh": false
+   },
+   "F6_time NQ": {
+    "p": 0.4385,
+    "p_bh": 0.8770000000000001,
+    "passes_bh": false
+   }
+  },
+  "dsr_best": 3.0656857839313706e-11,
+  "daily_sr_best": 0.13030565785189943,
+  "sr0": 0.45298742778038825,
+  "tested_days": 310
+ }
+}

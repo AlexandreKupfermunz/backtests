@@ -1,0 +1,209 @@
+market,model,group,events,pred_mean,realized_gross,t
+NQ,T1_long,decile 1,5373,-8.7,-1.74,-0.94
+NQ,T1_long,decile 2,5371,-5.33,-0.04,-0.02
+NQ,T1_long,decile 3,5371,-3.68,1.58,0.91
+NQ,T1_long,decile 4,5371,-2.37,0.09,0.05
+NQ,T1_long,decile 5,5372,-1.18,-1.6,-0.87
+NQ,T1_long,decile 6,5370,-0.04,1.19,0.64
+NQ,T1_long,decile 7,5370,1.18,-1.24,-0.64
+NQ,T1_long,decile 8,5372,2.56,-3.82,-2.32
+NQ,T1_long,decile 9,5370,4.29,-1.18,-0.58
+NQ,T1_long,decile 10,5373,7.8,-4.0,-2.1
+NQ,T1_long,top 1.0 %,229,14.26,-11.72,-1.67
+NQ,T1_long,top 0.1 %,18,18.63,-17.01,-0.81
+NQ,T1_long,all,53713,-0.55,-1.03,-1.68
+NQ,T1_short,decile 1,5373,-11.83,-1.04,-0.54
+NQ,T1_short,decile 2,5371,-8.42,1.66,0.83
+NQ,T1_short,decile 3,5371,-6.7,-3.74,-2.06
+NQ,T1_short,decile 4,5371,-5.37,-5.76,-3.32
+NQ,T1_short,decile 5,5372,-4.19,-2.43,-1.41
+NQ,T1_short,decile 6,5370,-3.08,-3.65,-2.09
+NQ,T1_short,decile 7,5370,-1.94,-6.11,-3.45
+NQ,T1_short,decile 8,5372,-0.62,-2.01,-1.13
+NQ,T1_short,decile 9,5370,1.02,-5.31,-3.0
+NQ,T1_short,decile 10,5373,4.45,-0.96,-0.54
+NQ,T1_short,top 1.0 %,335,10.76,-10.76,-1.77
+NQ,T1_short,top 0.1 %,28,15.54,-3.98,-0.23
+NQ,T1_short,all,53713,-3.67,-3.51,-5.49
+NQ,T2_long,decile 1,5373,-11.6,1.9,0.77
+NQ,T2_long,decile 2,5371,-8.27,-0.48,-0.25
+NQ,T2_long,decile 3,5371,-6.54,-0.7,-0.4
+NQ,T2_long,decile 4,5371,-5.14,-1.21,-0.65
+NQ,T2_long,decile 5,5372,-3.86,-2.67,-1.67
+NQ,T2_long,decile 6,5370,-2.61,-3.05,-1.67
+NQ,T2_long,decile 7,5370,-1.31,-0.33,-0.17
+NQ,T2_long,decile 8,5372,0.16,-3.55,-2.21
+NQ,T2_long,decile 9,5370,2.05,0.59,0.31
+NQ,T2_long,decile 10,5373,5.92,-1.34,-0.69
+NQ,T2_long,top 1.0 %,346,13.35,1.3,0.19
+NQ,T2_long,top 0.1 %,56,16.97,-10.94,-1.1
+NQ,T2_long,all,53713,-3.12,-1.68,-2.38
+NQ,T2_short,decile 1,5373,-14.72,-8.18,-3.69
+NQ,T2_short,decile 2,5371,-10.7,-6.16,-3.4
+NQ,T2_short,decile 3,5371,-8.8,-9.87,-6.04
+NQ,T2_short,decile 4,5371,-7.31,-5.6,-3.55
+NQ,T2_short,decile 5,5372,-5.98,-2.5,-1.5
+NQ,T2_short,decile 6,5370,-4.68,-6.76,-4.64
+NQ,T2_short,decile 7,5370,-3.33,-3.39,-1.71
+NQ,T2_short,decile 8,5372,-1.84,-5.58,-3.72
+NQ,T2_short,decile 9,5370,0.08,-3.41,-1.95
+NQ,T2_short,decile 10,5373,4.33,-4.48,-2.46
+NQ,T2_short,top 1.0 %,141,13.86,-3.74,-0.41
+NQ,T2_short,top 0.1 %,12,17.68,-4.23,-0.3
+NQ,T2_short,all,53713,-5.29,-5.45,-7.89
+NQ,T3_long,decile 1,5373,-10.56,-1.02,-0.6
+NQ,T3_long,decile 2,5371,-7.21,0.63,0.36
+NQ,T3_long,decile 3,5371,-5.43,1.3,0.78
+NQ,T3_long,decile 4,5371,-4.04,-3.39,-2.3
+NQ,T3_long,decile 5,5372,-2.79,-3.81,-2.5
+NQ,T3_long,decile 6,5370,-1.56,-0.81,-0.47
+NQ,T3_long,decile 7,5370,-0.3,-2.36,-1.4
+NQ,T3_long,decile 8,5372,1.09,0.09,0.05
+NQ,T3_long,decile 9,5370,2.82,-0.26,-0.16
+NQ,T3_long,decile 10,5373,6.34,-2.11,-1.23
+NQ,T3_long,top 1.0 %,176,13.02,-1.49,-0.21
+NQ,T3_long,top 0.1 %,20,16.36,-48.99,-6.1
+NQ,T3_long,all,53713,-2.16,-1.45,-2.5
+NQ,T3_short,decile 1,5373,-12.86,-7.58,-3.83
+NQ,T3_short,decile 2,5371,-9.2,-6.28,-3.28
+NQ,T3_short,decile 3,5371,-7.41,-5.29,-3.03
+NQ,T3_short,decile 4,5371,-5.97,-3.43,-1.96
+NQ,T3_short,decile 5,5372,-4.69,-6.25,-4.28
+NQ,T3_short,decile 6,5370,-3.47,-3.22,-1.89
+NQ,T3_short,decile 7,5370,-2.21,-3.0,-1.88
+NQ,T3_short,decile 8,5372,-0.83,-2.93,-1.91
+NQ,T3_short,decile 9,5370,0.95,-5.29,-3.35
+NQ,T3_short,decile 10,5373,4.62,-6.06,-3.66
+NQ,T3_short,top 1.0 %,133,12.74,-13.12,-1.97
+NQ,T3_short,top 0.1 %,5,17.62,-19.4,-1.06
+NQ,T3_short,all,53713,-4.11,-4.82,-7.98
+NQ,T4_long,decile 1,5373,-75.2,51.95,2.69
+NQ,T4_long,decile 2,5371,-23.11,4.43,0.27
+NQ,T4_long,decile 3,5371,-1.87,1.12,0.08
+NQ,T4_long,decile 4,5371,13.57,0.77,0.05
+NQ,T4_long,decile 5,5372,27.01,1.13,0.08
+NQ,T4_long,decile 6,5370,39.89,-2.33,-0.22
+NQ,T4_long,decile 7,5370,54.11,-4.83,-0.4
+NQ,T4_long,decile 8,5372,71.88,-5.35,-0.35
+NQ,T4_long,decile 9,5370,94.76,-8.43,-0.44
+NQ,T4_long,decile 10,5373,134.0,-18.78,-0.69
+NQ,T4_long,top 1.0 %,1956,164.75,-34.84,-0.65
+NQ,T4_long,top 0.1 %,763,173.13,5.03,0.07
+NQ,T4_long,all,53713,33.5,12.07,1.36
+NQ,T4_short,decile 1,5373,-138.0,14.78,0.55
+NQ,T4_short,decile 2,5371,-98.77,4.41,0.23
+NQ,T4_short,decile 3,5371,-75.88,1.38,0.09
+NQ,T4_short,decile 4,5371,-58.11,0.85,0.07
+NQ,T4_short,decile 5,5372,-43.87,-1.64,-0.16
+NQ,T4_short,decile 6,5370,-31.02,-5.29,-0.39
+NQ,T4_short,decile 7,5370,-17.56,-4.72,-0.29
+NQ,T4_short,decile 8,5372,-2.14,-5.13,-0.35
+NQ,T4_short,decile 9,5370,19.12,-8.41,-0.52
+NQ,T4_short,decile 10,5373,71.2,-55.95,-2.9
+NQ,T4_short,top 1.0 %,542,142.3,-56.0,-1.31
+NQ,T4_short,top 0.1 %,129,179.56,-37.88,-0.37
+NQ,T4_short,all,53713,-37.5,-16.07,-1.81
+ES,T1_long,decile 1,5704,-3.99,-2.59,-3.41
+ES,T1_long,decile 2,5700,-2.74,-0.84,-1.3
+ES,T1_long,decile 3,5701,-2.14,-0.34,-0.5
+ES,T1_long,decile 4,5700,-1.68,-0.83,-1.35
+ES,T1_long,decile 5,5702,-1.27,-2.24,-3.69
+ES,T1_long,decile 6,5700,-0.86,-1.52,-2.37
+ES,T1_long,decile 7,5700,-0.42,-1.73,-2.7
+ES,T1_long,decile 8,5701,0.08,-2.84,-4.47
+ES,T1_long,decile 9,5700,0.75,-2.3,-3.4
+ES,T1_long,decile 10,5703,2.26,-1.04,-1.46
+ES,T1_long,top 1.0 %,558,4.48,-3.0,-1.68
+ES,T1_long,top 0.1 %,72,5.91,-0.74,-0.18
+ES,T1_long,all,57011,-1.0,-1.67,-5.94
+ES,T1_short,decile 1,5704,-6.12,-3.05,-4.52
+ES,T1_short,decile 2,5700,-4.65,-2.64,-3.96
+ES,T1_short,decile 3,5701,-3.99,-2.08,-3.24
+ES,T1_short,decile 4,5700,-3.49,-1.82,-2.88
+ES,T1_short,decile 5,5702,-3.05,-1.5,-2.3
+ES,T1_short,decile 6,5700,-2.65,-2.81,-4.48
+ES,T1_short,decile 7,5700,-2.23,-2.93,-4.84
+ES,T1_short,decile 8,5701,-1.77,-3.58,-5.67
+ES,T1_short,decile 9,5700,-1.16,-2.57,-3.97
+ES,T1_short,decile 10,5703,0.11,-2.31,-3.11
+ES,T1_short,top 1.0 %,179,3.05,-5.61,-2.1
+ES,T1_short,top 0.1 %,16,4.73,-11.73,-1.7
+ES,T1_short,all,57011,-2.9,-2.4,-8.74
+ES,T2_long,decile 1,5704,-5.05,-1.22,-1.52
+ES,T2_long,decile 2,5700,-4.04,-1.07,-1.61
+ES,T2_long,decile 3,5701,-3.54,-2.11,-3.39
+ES,T2_long,decile 4,5700,-3.12,-2.3,-3.67
+ES,T2_long,decile 5,5702,-2.74,-2.75,-4.2
+ES,T2_long,decile 6,5700,-2.36,-1.79,-3.06
+ES,T2_long,decile 7,5700,-1.97,-3.02,-4.78
+ES,T2_long,decile 8,5701,-1.52,-2.71,-4.89
+ES,T2_long,decile 9,5700,-0.91,-1.63,-2.85
+ES,T2_long,decile 10,5703,0.36,-2.25,-3.55
+ES,T2_long,top 1.0 %,50,3.16,-5.86,-2.0
+ES,T2_long,top 0.1 %,0,,,
+ES,T2_long,all,57011,-2.49,-2.3,-8.29
+ES,T2_short,decile 1,5704,-6.23,-3.19,-5.63
+ES,T2_short,decile 2,5700,-5.26,-2.78,-4.87
+ES,T2_short,decile 3,5701,-4.81,-2.83,-3.86
+ES,T2_short,decile 4,5700,-4.45,-2.3,-3.25
+ES,T2_short,decile 5,5702,-4.14,-2.7,-4.33
+ES,T2_short,decile 6,5700,-3.84,-3.54,-6.5
+ES,T2_short,decile 7,5700,-3.52,-2.75,-4.85
+ES,T2_short,decile 8,5701,-3.14,-2.86,-4.94
+ES,T2_short,decile 9,5700,-2.64,-3.54,-6.76
+ES,T2_short,decile 10,5703,-1.44,-2.84,-3.64
+ES,T2_short,top 1.0 %,385,1.31,-3.22,-1.0
+ES,T2_short,top 0.1 %,39,3.32,-6.68,-1.56
+ES,T2_short,all,57011,-3.95,-3.0,-10.96
+ES,T3_long,decile 1,5704,-4.6,-1.4,-2.15
+ES,T3_long,decile 2,5700,-3.57,-1.4,-2.31
+ES,T3_long,decile 3,5701,-3.04,-1.77,-3.05
+ES,T3_long,decile 4,5700,-2.64,-2.9,-5.17
+ES,T3_long,decile 5,5702,-2.28,-2.41,-4.17
+ES,T3_long,decile 6,5700,-1.93,-2.42,-4.25
+ES,T3_long,decile 7,5700,-1.56,-2.48,-4.14
+ES,T3_long,decile 8,5701,-1.15,-2.63,-5.05
+ES,T3_long,decile 9,5700,-0.59,-1.94,-3.5
+ES,T3_long,decile 10,5703,0.56,-2.99,-4.88
+ES,T3_long,top 1.0 %,92,3.02,-3.47,-1.32
+ES,T3_long,top 0.1 %,3,4.28,-19.75,-79.0
+ES,T3_long,all,57011,-2.08,-2.26,-8.91
+ES,T3_short,decile 1,5704,-5.83,-1.63,-2.62
+ES,T3_short,decile 2,5700,-4.76,-1.94,-3.22
+ES,T3_short,decile 3,5701,-4.27,-3.14,-6.03
+ES,T3_short,decile 4,5700,-3.91,-2.65,-4.76
+ES,T3_short,decile 5,5702,-3.59,-2.64,-4.14
+ES,T3_short,decile 6,5700,-3.27,-3.23,-5.94
+ES,T3_short,decile 7,5700,-2.93,-2.65,-4.62
+ES,T3_short,decile 8,5701,-2.54,-2.59,-4.22
+ES,T3_short,decile 9,5700,-2.02,-2.84,-4.82
+ES,T3_short,decile 10,5703,-0.86,-3.64,-5.0
+ES,T3_short,top 1.0 %,394,1.81,-3.59,-1.88
+ES,T3_short,top 0.1 %,75,3.67,-0.69,-0.16
+ES,T3_short,all,57011,-3.4,-2.77,-10.75
+ES,T4_long,decile 1,5704,-19.14,5.19,0.85
+ES,T4_long,decile 2,5700,-10.76,0.34,0.09
+ES,T4_long,decile 3,5701,-6.7,-0.39,-0.13
+ES,T4_long,decile 4,5700,-3.56,0.96,0.29
+ES,T4_long,decile 5,5702,-1.02,-2.47,-0.71
+ES,T4_long,decile 6,5700,1.74,-2.82,-1.18
+ES,T4_long,decile 7,5700,4.84,-1.68,-0.6
+ES,T4_long,decile 8,5701,8.46,1.13,0.35
+ES,T4_long,decile 9,5700,12.66,-1.86,-0.5
+ES,T4_long,decile 10,5703,21.5,1.77,0.29
+ES,T4_long,top 1.0 %,1199,28.12,-16.92,-1.2
+ES,T4_long,top 0.1 %,363,34.26,-35.51,-1.92
+ES,T4_long,all,57011,0.8,-0.03,-0.01
+ES,T4_short,decile 1,5704,-25.5,-5.77,-0.95
+ES,T4_short,decile 2,5700,-16.66,-2.13,-0.57
+ES,T4_short,decile 3,5701,-12.46,-5.14,-1.57
+ES,T4_short,decile 4,5700,-8.84,-2.33,-0.83
+ES,T4_short,decile 5,5702,-5.74,-1.13,-0.47
+ES,T4_short,decile 6,5700,-2.98,-1.52,-0.44
+ES,T4_short,decile 7,5700,-0.44,-4.98,-1.49
+ES,T4_short,decile 8,5701,2.7,-3.58,-1.17
+ES,T4_short,decile 9,5700,6.76,-4.34,-1.18
+ES,T4_short,decile 10,5703,15.14,-9.18,-1.51
+ES,T4_short,top 1.0 %,1300,23.25,-10.72,-0.47
+ES,T4_short,top 0.1 %,99,37.09,-3.76,-0.24
+ES,T4_short,all,57011,-4.8,-3.97,-1.84

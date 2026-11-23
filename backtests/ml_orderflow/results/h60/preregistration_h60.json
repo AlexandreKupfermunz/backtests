@@ -1,0 +1,31 @@
+{
+ "written": "2026-11-24 ~11:45 UTC, before any result of the 60-minute version. Same data, same calendar, same kept days as the 3-minute study.",
+ "why": "3-minute trades: costs (~3 ticks NQ) larger than any information found. Longer trades make the fixed tick cost small compared with the move.",
+ "horizon": {"max_hold_s": 3600, "entry_delay_ms": 100, "events_from": "03:10", "last_entry": "14:55", "flat": "15:55",
+             "bars_kept_from": "02:00 (60 min of lookback for the first events)"},
+ "events": {"method": "same symmetric CUSUM on the close", "rule": "smallest h with median events per discovery day <= 100"},
+ "features": {
+  "rule": "same formulas as the 3-minute study, longer windows (asked by Alexandre)",
+  "bar_windows": [20, 100, 500, 1500],
+  "time_windows_s": [300, 900, 1800, 3600],
+  "divergence_windows": [100, 500],
+  "other": "baselines, levels, time, other market unchanged (other market with the same time windows)"
+ },
+ "exits": {
+  "grid_ticks": {"NQ": [40, 60, 80, 120, 160, 240], "ES": [10, 16, 24, 32, 48, 64]},
+  "families": "same 6 families (130 exits); F6 time exits at 15, 30, 45, 60 min; all with cap 60 min",
+  "fills": "same rules; entry = first bar at or after T0 + 100 ms, never before the entry bar"
+ },
+ "model": {
+  "targets": {"T1": {"NQ": "F1 TP80 SL80", "ES": "F1 TP24 SL24"}, "T2": {"NQ": "F3 TR80", "ES": "F3 TR24"},
+              "T3": {"NQ": "F2 TP160 TR80", "ES": "F2 TP48 TR24"}, "T4": "F6 T3600"},
+  "params": "same as the 3-minute study except min_child_samples = 300 (about 15 times fewer events)",
+  "walk_forward": "same 6 blocks, 1 day of embargo (> 60 min purge)"
+ },
+ "trading_rule": {"theta_ticks": {"NQ": [0, 4, 8, 16], "ES": [0, 1, 2, 4]}, "one_position_at_a_time": true,
+                  "main_grid": "4 targets x 4 theta x 2 contracts = 32", "extended_grid": "4 x 4 x 130 x 2 = 4160"},
+ "statistics": "same chance test (2000 draws, coin per day), BH 10 %, Deflated Sharpe, same selection rule (main grid, mean > 0, >= 3 of 5 blocks positive, >= 300 trades... lowered to >= 100 trades because of the 60-minute holds)",
+ "delay_test_before_validation": "lesson of the 3-minute study: the selected setting (and the 3 best extended settings, for information) are re-simulated in discovery with the order 1 s, 5 s and 30 s after the event. If the selected setting loses more than half of its mean with 1 s, it is flagged FRAGILE in the report (validation still run once).",
+ "validation": "once, frozen setting, same verdicts. Hold-out only if CONFIRMED.",
+ "next": "after this study: the open box strategy with the model as a filter (meta-labeling), to be preregistered separately"
+}
