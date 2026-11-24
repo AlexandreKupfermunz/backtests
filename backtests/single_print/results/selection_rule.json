@@ -1,0 +1,7 @@
+{
+  "min_trades": 200,
+  "min_t": 2.5,
+  "min_blocks_positive": 3,
+  "must_beat_placebo": true,
+  "max_selected": 10
+}
