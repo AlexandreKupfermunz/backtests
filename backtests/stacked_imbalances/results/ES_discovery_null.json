@@ -1,0 +1,14 @@
+{
+ "evaluable": 73271,
+ "share_positive": 0.015081000668750255,
+ "median_mean": -0.7622587638870135,
+ "real_n_t2": 1,
+ "null_n_t2_median": 12.0,
+ "null_n_t2_p95": 112.94999999999968,
+ "p_n_t2": 0.78,
+ "real_best_t": 2.0959186931749794,
+ "null_best_t_median": 2.465231691521419,
+ "p_best_t": 0.71,
+ "draws": 200,
+ "mirror_beats_real_share": 0.8718865581198564
+}

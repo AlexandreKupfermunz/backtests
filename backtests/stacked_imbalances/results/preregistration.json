@@ -1,0 +1,41 @@
+{
+ "written_at": "2026-11-25T00:40+01:00",
+ "rule": "Ecrit AVANT de regarder tout PnL (seuls le nombre de piles, les taux d'armement / remplissage et un controle du moteur TP10/SL10 ont ete regardes). Tout changement = amendement date.",
+ "question": "Le '3 a la suite' du prof : quand le prix revient sur une pile de 2 / 3 / 4 imbalances diagonales (seuil x) qui n'a pas encore reagi, et que la volatilite n'est pas trop grande, un ordre limite contrarian (vente sur une pile vendeuse quand le prix remonte, achat sur une pile acheteuse quand il redescend) donne-t-il un avantage apres couts ?",
+ "data": "Footprints de volume_gap : NQ reconstruit depuis les barres de 4 ticks (M2), lignes de 1 point comme le graphique d'Alexandre ; ES depuis des barres de 1 tick (presque le vrai footprint), lignes de 1 tick. NQ 681 jours, ES 515 jours.",
+ "calendar": {
+  "discovery": [
+   "2024-02-26",
+   "2025-08-25"
+  ],
+  "validation": [
+   "2025-08-26",
+   "2026-06-23"
+  ],
+  "holdout": [
+   "2026-06-24",
+   "2026-11-18"
+  ],
+  "holdout_rule": "jamais ouvert."
+ },
+ "definition": {
+  "imbalance": "diagonale : vente a la ligne p si bid(p) >= x ask(p + 1 ligne), achat si ask(p) >= x bid(p - 1 ligne), volume >= 5. x = 300, 400, 500 %.",
+  "stack": "suite maximale de lignes consecutives avec le meme type d'imbalance dans une bougie de t = 1, 2, 3, 5 min ; k = au moins 2, 3, 4 lignes. Bougie de la pile entre 08:00 et 15:30 (New York).",
+  "sens": "pile vendeuse -> on VEND quand le prix revient par le bas ; pile acheteuse -> on ACHETE quand le prix revient par le haut (contrarian au retour).",
+  "armement": "le niveau est arme quand une barre se tient entierement a plus de 2 points (NQ ; 0,5 point ES) du bord proche. Vie maximale du niveau : 120 min apres la cloture de la bougie, 15:50 au plus tard.",
+  "invalidation": "zone d'approche = a moins de D points du bord proche (D = 1 ou 2 points NQ, x 0,25 pour l'ES). react : le prix entre dans la zone sans remplir l'ordre puis repart de 3 points (NQ) -> niveau mort. dwell : le prix reste 60 s d'affilee dans la zone sans remplir -> mort. Modes : none, react D1, react D2, react+dwell D1, react+dwell D2.",
+  "volatilite": "mesuree au remplissage : (a) points parcourus dans les 3 min avant le remplissage ; (b) ATR 14 des bougies de 1 min / mediane des 20 jours precedents. Filtres : aucun ; a <= mediane ; a <= 33e centile ; b <= mediane ; b <= 33e centile (centiles calcules sur tous les remplissages de decouverte du marche)."
+ },
+ "entries": "5 ordres limites : front (1 ligne avant le bord proche), near (bord proche), mid, far (bord loin), beyond (1 ligne apres le bord loin). Expiration 30 ou 120 min apres la cloture de la bougie de la pile. Rempli si le prix traverse d'1 tick.",
+ "exits": "stop 'zone' = au-dela du bord loin (ou de l'entree si elle est deja au-dela) + max(2 ticks, 25 % de la hauteur de la pile), TP 1 / 1,5 / 2 / 3 R et 2 R avec sortie a 30 min ; fixes TP/SL 5/5, 10/5, 10/10, 20/10, 20/20, 40/20 points NQ (x 0,25 ES). Flat 15:55. 11 sorties. Stop + 1 tick, stop d'abord, la barre d'entree peut toucher le stop pas l'objectif.",
+ "costs": "MNQ 0,75 point de commission aller-retour, MES 0,30 point, + glissements. PnL en points pour 1 micro.",
+ "grid": "t (4) x x (3) x k (3) x invalidation (5) x expiration (2) x entree (5) x sortie (11) x filtre de volatilite (5) = 99 000 reglages par marche. Les trades d'un reglage peuvent se chevaucher dans la grille ; une position a la fois en validation.",
+ "prof_reference": "fixe a l'avance et rapporte quel que soit le resultat : t = 1, x = 400 %, k >= 3, react+dwell D1, expiration 120 min, les 5 entrees x 11 sorties, sans filtre et avec ATR <= mediane. Decouverte et validation, une position a la fois, avec le trade miroir.",
+ "statistics": {
+  "evaluable": "au moins 30 trades en decouverte",
+  "cells": "cellule = t x entree = 20 par marche",
+  "null": "200 tirages, graine 7 ; une piece par jour de decouverte : si pile, tous les trades du jour prennent le miroir. p cellule = part des tirages ou le meilleur t de la cellule >= reel ; BH q = 0,10. Global : nombre de reglages avec t > 2.",
+  "selection": "dans les 3 cellules au p le plus bas, le reglage au meilleur t avec au moins 50 trades de decouverte ; gele avant d'ouvrir la validation.",
+  "verdict": "CONFIRME seulement si la cellule passe BH ET validation moyenne > 0 avec t > 2, une position a la fois. Sinon A SURVEILLER (t > 2 en validation) ou REJETE."
+ }
+}
