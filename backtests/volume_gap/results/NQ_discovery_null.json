@@ -1,0 +1,12 @@
+{
+ "evaluable": 847776,
+ "real_n_t2": 4179,
+ "null_n_t2_median": 3051.0,
+ "null_n_t2_p95": 9970.549999999987,
+ "p_n_t2": 0.32,
+ "real_best_t": 4.717409610748291,
+ "null_best_t_median": 4.040772438049316,
+ "null_best_t_p95": 5.274436831474302,
+ "p_best_t": 0.165,
+ "draws": 200
+}
