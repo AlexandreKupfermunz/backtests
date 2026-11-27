@@ -1,0 +1,209 @@
+{
+ "written_at": "2026-11-27T15:43:20",
+ "written_before": "p04 (aucun P&L calculé sur les vraies données à ce moment)",
+ "hypotheses": {
+  "H0_strategie": "Pour chaque compte, stratégie et bracket, le P&L moyen par trade n'est pas meilleur que celui du même trade avec un sens tiré au sort.",
+  "H1_strategie": "Le P&L moyen par trade est meilleur que le hasard (test unilatéral).",
+  "attente": "Edge proche de zéro (RAPPORT_BOX_US_OPEN : pas d'edge sur la box 09:00-09:30).",
+  "regles": "L'EV positive éventuelle vient des règles Lucid (flux B et C), pas de la stratégie."
+ },
+ "accounts": {
+  "NQ_US": {
+   "number": 1,
+   "symbol": "NQ",
+   "label": "NQ (New York)",
+   "open_tz": "America/New_York",
+   "open": "09:30",
+   "cut_tz": "America/New_York",
+   "cut": "15:55",
+   "calendar": "NY",
+   "split": true,
+   "lucid": true
+  },
+  "NQ_ASIA": {
+   "number": 2,
+   "symbol": "NQ",
+   "label": "NQ Chine (Shanghai)",
+   "open_tz": "Asia/Shanghai",
+   "open": "09:30",
+   "cut_tz": "Europe/Brussels",
+   "cut": "08:45",
+   "calendar": "ASIA",
+   "split": true,
+   "lucid": true
+  },
+  "GC_US": {
+   "number": 3,
+   "symbol": "GC",
+   "label": "GC (Comex New York)",
+   "open_tz": "America/New_York",
+   "open": "08:20",
+   "cut_tz": "America/New_York",
+   "cut": "15:55",
+   "calendar": "NY",
+   "split": true,
+   "lucid": true
+  },
+  "CL_US": {
+   "number": 4,
+   "symbol": "CL",
+   "label": "CL (NYMEX New York)",
+   "open_tz": "America/New_York",
+   "open": "09:00",
+   "cut_tz": "America/New_York",
+   "cut": "15:55",
+   "calendar": "NY",
+   "split": false,
+   "lucid": true
+  },
+  "GC_ASIA": {
+   "number": 5,
+   "symbol": "GC",
+   "label": "GC Asie (Shanghai)",
+   "open_tz": "Asia/Shanghai",
+   "open": "09:00",
+   "cut_tz": "Europe/Brussels",
+   "cut": "08:45",
+   "calendar": "ASIA",
+   "split": true,
+   "lucid": true
+  },
+  "ES_US": {
+   "number": 0,
+   "symbol": "ES",
+   "label": "ES (référence)",
+   "open_tz": "America/New_York",
+   "open": "09:30",
+   "cut_tz": "America/New_York",
+   "cut": "15:55",
+   "calendar": "NY",
+   "split": true,
+   "lucid": false
+  }
+ },
+ "strategies": {
+  "A": {
+   "label": "pre-open box 30 min",
+   "level_start": -30,
+   "level_end": 0,
+   "first_candle": 0
+  },
+  "B": {
+   "label": "opening range 15 min",
+   "level_start": 0,
+   "level_end": 15,
+   "first_candle": 15
+  }
+ },
+ "candle_minutes": 5,
+ "entry_limit_minutes": 120,
+ "execution": "entrée open bougie suivante +1 tick ; stop/objectif même barre 1 s = stop ; stop possible dans la barre d'entrée, objectif à partir de la suivante ; stop rempli au pire du stop et de l'open (gap) +1 tick ; objectif limite sans slippage ; coupure au close +1 tick ; demi-séances coupées 5 min avant la fin ; fériés US exclus.",
+ "grid": {
+  "brackets": {
+   "eval": {
+    "stop": 2000.0,
+    "target": 1200.0,
+    "kind": "mini",
+    "sizes": [
+     1,
+     2,
+     4
+    ]
+   },
+   "phase1": {
+    "stop": 1950.0,
+    "target": 5100.0,
+    "kind": "mini",
+    "sizes": [
+     1,
+     2,
+     4
+    ]
+   },
+   "phase2": {
+    "stop": 300.0,
+    "target": 300.0,
+    "kind": "micro",
+    "sizes": [
+     1,
+     2,
+     4
+    ]
+   }
+  },
+  "strategies": [
+   "A",
+   "B"
+  ],
+  "edge_accounts": [
+   "NQ_US",
+   "NQ_ASIA",
+   "GC_US",
+   "GC_ASIA"
+  ],
+  "control_accounts": [
+   "ES_US"
+  ],
+  "n_tests_main_family": 72,
+  "CL": "pas de test d'edge (environ 114 séances) : volatilité, non résolus, Monte Carlo seulement"
+ },
+ "size_selection_rule": "Pour chaque compte et bracket : la taille dont la distance du stop en points est la plus proche de 0.50 x le range médian de la fenêtre en découverte. Règle sans P&L. Même taille pour A et B. Écrite dans selection.json.",
+ "split": {
+  "n_days": 687,
+  "discovery_start": "2024-03-04",
+  "discovery_end": "2025-07-16",
+  "validation_end": "2026-05-11",
+  "holdout_start": "2026-05-12",
+  "holdout_end": "2026-11-25",
+  "n_discovery": 343,
+  "n_validation": 206,
+  "n_holdout": 138
+ },
+ "split_rule": "NQ, ES, GC (US et Asie) : 50 % découverte, 30 % validation, 20 % hold-out (dates les plus récentes, jours de trading NY). Comptes Asie : même dates (date Shanghai). Hold-out jamais calculé dans cette mission. CL : toutes ses dates, sans découpage.",
+ "tests": {
+  "fair_win_rate": "(stop + coûts) / (stop + objectif), sur les trades résolus",
+  "pnl_per_trade": "moyenne en $ avec t-stat (non résolus inclus, coupés au close)",
+  "mirror": "même trade, sens inversé",
+  "random": "2000 tirages, même heure d'entrée, sens tiré au sort (graine 20261127) ; p unilatéral = part des tirages >= moyenne réelle",
+  "multiple_testing": "Benjamini-Hochberg sur les p du test du hasard, alpha = 0.10, famille = 72 tests (4 comptes x 2 stratégies x 3 brackets x 3 tailles)"
+ },
+ "success_criteria": {
+  "edge_decouverte": "q_BH < 0,10 ET moyenne > 0 ET miroir < 0",
+  "edge_confirme": "edge en découverte ET, en validation avec la taille gelée : moyenne > 0 et p du hasard < 0,05",
+  "strategie_utile_pour_lucid": "EV par éval du flux A > EV du flux B de plus de 2 erreurs standard Monte Carlo, ET edge confirmé",
+  "meilleure_strategie": "celle qui a le plus de cellules 'edge confirmé' ; si aucune : 'aucune'"
+ },
+ "monte_carlo": {
+  "accounts_per_case": 20000,
+  "block_days": 5,
+  "seed": 20261127,
+  "flux_A": "signal réel, jours de validation (CL : tous ses jours)",
+  "flux_B": "même heure d'entrée, sens tiré au sort, coûts gardés, jours découverte + validation",
+  "flux_C": "comme B mais sans commission ni slippage",
+  "policy": "section 7 du plan ; le stop $ = budget de risque - slippage stop - commissions",
+  "lucid_constants": {
+   "EVAL_CONSISTENCY": 0.4,
+   "EVAL_DAILY_TARGET_CAP": 1200.0,
+   "EVAL_PRICE": 88.9,
+   "EVAL_TARGET_PROFIT": 3000.0,
+   "FUNDED_PHASE1_TARGET_PROFIT": 5100.0,
+   "LOCK_FLOOR_PROFIT": 100.0,
+   "LOCK_TRIGGER_PROFIT": 2100.0,
+   "MAX_EVAL_DAYS": 250,
+   "MAX_FUNDED_DAYS": 750,
+   "MAX_PAYOUTS": 5,
+   "PAYOUT_CAP": 2000.0,
+   "PAYOUT_MIN": 500.0,
+   "PAYOUT_SHARE": 0.5,
+   "PHASE2_MIN_VALID_DAYS": 5,
+   "PHASE2_STOP": 300.0,
+   "PHASE2_TARGET": 300.0,
+   "PHASE2_VALID_DAY_PROFIT": 150.0,
+   "RISK_BUFFER": 50.0,
+   "RISK_CAP": 2000.0,
+   "START_BALANCE": 50000.0,
+   "TRADER_SPLIT": 0.9,
+   "TRAILING_DRAWDOWN": 2000.0
+  }
+ }
+}

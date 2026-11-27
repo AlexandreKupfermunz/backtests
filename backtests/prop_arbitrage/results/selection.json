@@ -1,0 +1,131 @@
+{
+ "rule": "stop (points) le plus proche de 0.50 x range m\u00e9dian de la fen\u00eatre (d\u00e9couverte)",
+ "accounts": {
+  "NQ_US": {
+   "median_window_range_points": 253.0,
+   "goal_stop_points": 126.5,
+   "brackets": {
+    "eval": {
+     "kind": "mini",
+     "count": 1,
+     "stop_points": 100.0
+    },
+    "phase1": {
+     "kind": "mini",
+     "count": 1,
+     "stop_points": 97.5
+    },
+    "phase2": {
+     "kind": "micro",
+     "count": 1,
+     "stop_points": 150.0
+    }
+   }
+  },
+  "NQ_ASIA": {
+   "median_window_range_points": 70.75,
+   "goal_stop_points": 35.375,
+   "brackets": {
+    "eval": {
+     "kind": "mini",
+     "count": 4,
+     "stop_points": 25.0
+    },
+    "phase1": {
+     "kind": "mini",
+     "count": 4,
+     "stop_points": 24.375
+    },
+    "phase2": {
+     "kind": "micro",
+     "count": 4,
+     "stop_points": 37.5
+    }
+   }
+  },
+  "GC_US": {
+   "median_window_range_points": 26.6,
+   "goal_stop_points": 13.3,
+   "brackets": {
+    "eval": {
+     "kind": "mini",
+     "count": 2,
+     "stop_points": 10.0
+    },
+    "phase1": {
+     "kind": "mini",
+     "count": 2,
+     "stop_points": 9.75
+    },
+    "phase2": {
+     "kind": "micro",
+     "count": 2,
+     "stop_points": 15.0
+    }
+   }
+  },
+  "CL_US": {
+   "median_window_range_points": 2.43,
+   "goal_stop_points": 1.215,
+   "brackets": {
+    "eval": {
+     "kind": "mini",
+     "count": 2,
+     "stop_points": 1.0
+    },
+    "phase1": {
+     "kind": "mini",
+     "count": 2,
+     "stop_points": 0.975
+    },
+    "phase2": {
+     "kind": "micro",
+     "count": 2,
+     "stop_points": 1.5
+    }
+   }
+  },
+  "GC_ASIA": {
+   "median_window_range_points": 15.75,
+   "goal_stop_points": 7.875,
+   "brackets": {
+    "eval": {
+     "kind": "mini",
+     "count": 2,
+     "stop_points": 10.0
+    },
+    "phase1": {
+     "kind": "mini",
+     "count": 2,
+     "stop_points": 9.75
+    },
+    "phase2": {
+     "kind": "micro",
+     "count": 4,
+     "stop_points": 7.5
+    }
+   }
+  },
+  "ES_US": {
+   "median_window_range_points": 51.25,
+   "goal_stop_points": 25.625,
+   "brackets": {
+    "eval": {
+     "kind": "mini",
+     "count": 2,
+     "stop_points": 20.0
+    },
+    "phase1": {
+     "kind": "mini",
+     "count": 2,
+     "stop_points": 19.5
+    },
+    "phase2": {
+     "kind": "micro",
+     "count": 2,
+     "stop_points": 30.0
+    }
+   }
+  }
+ }
+}

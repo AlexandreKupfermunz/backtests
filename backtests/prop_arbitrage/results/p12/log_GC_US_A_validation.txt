@@ -1,0 +1,1 @@
+GC_US A_validation P(éval)=0.3045  193 variantes en 47 s

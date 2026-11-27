@@ -1,0 +1,48 @@
+NQ_US    B_validation  micro_300_300     EV= 205.0 ± 8.5  P(payout)=0.062  payouts si P2=2.96  $ si P2=  4278
+NQ_US    B_validation  mini_refill_1100  EV= 178.2 ± 8.9  P(payout)=0.057  payouts si P2=2.16  $ si P2=  3888
+NQ_US    B_validation  mini_refill_600   EV= 211.4 ± 9.6  P(payout)=0.061  payouts si P2=2.43  $ si P2=  4372
+NQ_US    B_validation  micro_refill_300  EV= 208.4 ± 8.8  P(payout)=0.063  payouts si P2=2.74  $ si P2=  4327
+NQ_US    B_discovery   micro_300_300     EV= 242.1 ± 8.9  P(payout)=0.071  payouts si P2=2.96  $ si P2=  4265
+NQ_US    B_discovery   mini_refill_1100  EV= 234.4 ± 9.9  P(payout)=0.066  payouts si P2=2.31  $ si P2=  4166
+NQ_US    B_discovery   mini_refill_600   EV= 221.1 ± 9.5  P(payout)=0.067  payouts si P2=2.22  $ si P2=  3995
+NQ_US    B_discovery   micro_refill_300  EV= 228.7 ± 8.9  P(payout)=0.070  payouts si P2=2.61  $ si P2=  4093
+NQ_US    A_validation  micro_300_300     EV= 242.6 ±10.2  P(payout)=0.052  payouts si P2=4.48  $ si P2=  6419
+NQ_US    A_validation  mini_refill_1100  EV= 146.7 ± 8.8  P(payout)=0.045  payouts si P2=2.53  $ si P2=  4562
+NQ_US    A_validation  mini_refill_600   EV= 225.5 ±10.7  P(payout)=0.049  payouts si P2=3.38  $ si P2=  6088
+NQ_US    A_validation  micro_refill_300  EV= 277.7 ±11.4  P(payout)=0.052  payouts si P2=4.49  $ si P2=  7099
+NQ_ASIA  B_validation  micro_300_300     EV= 237.5 ± 8.7  P(payout)=0.074  payouts si P2=2.58  $ si P2=  3806
+NQ_ASIA  B_validation  mini_refill_1100  EV= 241.8 ± 9.8  P(payout)=0.072  payouts si P2=2.14  $ si P2=  3856
+NQ_ASIA  B_validation  mini_refill_600   EV= 172.7 ± 8.1  P(payout)=0.069  payouts si P2=1.70  $ si P2=  3051
+NQ_ASIA  B_validation  micro_refill_300  EV= 305.7 ±10.6  P(payout)=0.079  payouts si P2=2.75  $ si P2=  4602
+NQ_ASIA  B_discovery   micro_300_300     EV= 154.5 ± 7.6  P(payout)=0.055  payouts si P2=2.64  $ si P2=  3845
+NQ_ASIA  B_discovery   mini_refill_1100  EV= 124.6 ± 7.7  P(payout)=0.051  payouts si P2=1.87  $ si P2=  3372
+NQ_ASIA  B_discovery   mini_refill_600   EV=  96.3 ± 6.8  P(payout)=0.050  payouts si P2=1.63  $ si P2=  2926
+NQ_ASIA  B_discovery   micro_refill_300  EV= 154.3 ± 7.9  P(payout)=0.055  payouts si P2=2.36  $ si P2=  3842
+NQ_ASIA  A_validation  micro_300_300     EV= 278.9 ± 9.4  P(payout)=0.079  payouts si P2=2.99  $ si P2=  4297
+NQ_ASIA  A_validation  mini_refill_1100  EV= 277.7 ±10.5  P(payout)=0.075  payouts si P2=2.38  $ si P2=  4283
+NQ_ASIA  A_validation  mini_refill_600   EV= 248.0 ± 9.9  P(payout)=0.074  payouts si P2=2.19  $ si P2=  3936
+NQ_ASIA  A_validation  micro_refill_300  EV= 467.9 ±13.7  P(payout)=0.084  payouts si P2=3.96  $ si P2=  6505
+GC_US    B_validation  micro_300_300     EV= 157.7 ± 7.7  P(payout)=0.055  payouts si P2=2.53  $ si P2=  3756
+GC_US    B_validation  mini_refill_1100  EV= 133.6 ± 7.8  P(payout)=0.053  payouts si P2=1.88  $ si P2=  3389
+GC_US    B_validation  mini_refill_600   EV= 148.2 ± 8.1  P(payout)=0.055  payouts si P2=2.01  $ si P2=  3612
+GC_US    B_validation  micro_refill_300  EV= 204.9 ± 9.3  P(payout)=0.060  payouts si P2=2.56  $ si P2=  4475
+GC_US    B_discovery   micro_300_300     EV= 133.1 ± 7.2  P(payout)=0.051  payouts si P2=2.53  $ si P2=  3728
+GC_US    B_discovery   mini_refill_1100  EV= 122.2 ± 7.7  P(payout)=0.049  payouts si P2=1.97  $ si P2=  3546
+GC_US    B_discovery   mini_refill_600   EV=  91.6 ± 6.7  P(payout)=0.048  payouts si P2=1.68  $ si P2=  3032
+GC_US    B_discovery   micro_refill_300  EV= 103.7 ± 6.7  P(payout)=0.048  payouts si P2=2.02  $ si P2=  3234
+GC_US    A_validation  micro_300_300     EV= 183.8 ± 8.0  P(payout)=0.063  payouts si P2=2.47  $ si P2=  3656
+GC_US    A_validation  mini_refill_1100  EV= 179.5 ± 8.7  P(payout)=0.060  payouts si P2=2.00  $ si P2=  3599
+GC_US    A_validation  mini_refill_600   EV= 208.6 ± 9.4  P(payout)=0.064  payouts si P2=2.22  $ si P2=  3988
+GC_US    A_validation  micro_refill_300  EV= 189.0 ± 8.5  P(payout)=0.066  payouts si P2=2.14  $ si P2=  3725
+GC_ASIA  B_validation  micro_300_300     EV= 100.6 ± 6.4  P(payout)=0.048  payouts si P2=1.86  $ si P2=  2869
+GC_ASIA  B_validation  mini_refill_1100  EV= 156.2 ± 8.4  P(payout)=0.055  payouts si P2=2.06  $ si P2=  3710
+GC_ASIA  B_validation  mini_refill_600   EV= 135.9 ± 7.7  P(payout)=0.056  payouts si P2=1.89  $ si P2=  3404
+GC_ASIA  B_validation  micro_refill_300  EV= 165.7 ± 8.5  P(payout)=0.057  payouts si P2=2.17  $ si P2=  3855
+GC_ASIA  B_discovery   micro_300_300     EV=  96.5 ± 6.4  P(payout)=0.047  payouts si P2=2.04  $ si P2=  3078
+GC_ASIA  B_discovery   mini_refill_1100  EV= 123.1 ± 7.7  P(payout)=0.049  payouts si P2=1.96  $ si P2=  3519
+GC_ASIA  B_discovery   mini_refill_600   EV= 118.5 ± 7.5  P(payout)=0.049  payouts si P2=1.91  $ si P2=  3442
+GC_ASIA  B_discovery   micro_refill_300  EV= 126.6 ± 7.3  P(payout)=0.051  payouts si P2=2.18  $ si P2=  3577
+GC_ASIA  A_validation  micro_300_300     EV=  42.8 ± 5.5  P(payout)=0.033  payouts si P2=1.98  $ si P2=  3030
+GC_ASIA  A_validation  mini_refill_1100  EV=  84.2 ± 7.2  P(payout)=0.037  payouts si P2=2.21  $ si P2=  3985
+GC_ASIA  A_validation  mini_refill_600   EV=  81.7 ± 7.1  P(payout)=0.038  payouts si P2=2.18  $ si P2=  3927
+GC_ASIA  A_validation  micro_refill_300  EV=  90.6 ± 7.2  P(payout)=0.040  payouts si P2=2.34  $ si P2=  4131

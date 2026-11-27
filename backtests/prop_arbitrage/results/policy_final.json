@@ -1,0 +1,141 @@
+{
+ "note": "Config retenue pour le bot : ancienne config (tailles pr\u00e9-enregistr\u00e9es de selection.json) + DLL. Le risque r\u00e9el est plafonn\u00e9 par min(solde - plancher - 50, risque, DLL - buffer). Choisie car la config optimis\u00e9e (policy_dll.json) ne fait pas mieux hors \u00e9chantillon (p10).",
+ "dll_enabled": true,
+ "daily_loss_limit": 1200.0,
+ "dll_buffer": 100.0,
+ "accounts": {
+  "NQ_US": {
+   "policy": {
+    "eval": {
+     "kind": "mini",
+     "count": 1,
+     "risk": 1100.0,
+     "target": 1200.0
+    },
+    "phase1": {
+     "kind": "mini",
+     "count": 1,
+     "risk": 1100.0,
+     "target": 10000.0
+    },
+    "phase2": {
+     "kind": "micro",
+     "count": 1,
+     "risk": 300.0,
+     "target": 300.0
+    }
+   }
+  },
+  "NQ_ASIA": {
+   "policy": {
+    "eval": {
+     "kind": "mini",
+     "count": 4,
+     "risk": 1100.0,
+     "target": 1200.0
+    },
+    "phase1": {
+     "kind": "mini",
+     "count": 4,
+     "risk": 1100.0,
+     "target": 10000.0
+    },
+    "phase2": {
+     "kind": "micro",
+     "count": 4,
+     "risk": 300.0,
+     "target": 300.0
+    }
+   }
+  },
+  "GC_US": {
+   "policy": {
+    "eval": {
+     "kind": "mini",
+     "count": 2,
+     "risk": 1100.0,
+     "target": 1200.0
+    },
+    "phase1": {
+     "kind": "mini",
+     "count": 2,
+     "risk": 1100.0,
+     "target": 10000.0
+    },
+    "phase2": {
+     "kind": "micro",
+     "count": 2,
+     "risk": 300.0,
+     "target": 300.0
+    }
+   }
+  },
+  "GC_ASIA": {
+   "policy": {
+    "eval": {
+     "kind": "mini",
+     "count": 2,
+     "risk": 1100.0,
+     "target": 1200.0
+    },
+    "phase1": {
+     "kind": "mini",
+     "count": 2,
+     "risk": 1100.0,
+     "target": 10000.0
+    },
+    "phase2": {
+     "kind": "micro",
+     "count": 4,
+     "risk": 300.0,
+     "target": 300.0
+    }
+   }
+  },
+  "ES_US": {
+   "policy": {
+    "eval": {
+     "kind": "mini",
+     "count": 2,
+     "risk": 1100.0,
+     "target": 1200.0
+    },
+    "phase1": {
+     "kind": "mini",
+     "count": 2,
+     "risk": 1100.0,
+     "target": 10000.0
+    },
+    "phase2": {
+     "kind": "micro",
+     "count": 2,
+     "risk": 300.0,
+     "target": 300.0
+    }
+   }
+  },
+  "CL_US": {
+   "policy": {
+    "eval": {
+     "kind": "mini",
+     "count": 2,
+     "risk": 1100.0,
+     "target": 1200.0
+    },
+    "phase1": {
+     "kind": "mini",
+     "count": 2,
+     "risk": 1100.0,
+     "target": 10000.0
+    },
+    "phase2": {
+     "kind": "micro",
+     "count": 2,
+     "risk": 300.0,
+     "target": 300.0
+    }
+   },
+   "warning": "Aucune donn\u00e9e CL avant le hold-out : config non test\u00e9e."
+  }
+ }
+}

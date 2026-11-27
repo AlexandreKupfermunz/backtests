@@ -1,0 +1,4 @@
+trades recodage indépendant : 343 ; trades lib : 343
+jours présents d'un seul côté : 0
+trades différents (sens, heure, résultat ou P&L) : 0
+P&L total indépendant 40924.50 ; lib 40924.50

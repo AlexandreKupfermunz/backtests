@@ -1,0 +1,832 @@
+{
+ "correlations": {
+  "A": {
+   "pnl": {
+    "NQ_US": {
+     "NQ_US": NaN,
+     "NQ_ASIA": -0.011,
+     "GC_US": -0.04,
+     "GC_ASIA": -0.076,
+     "ES_US": 0.377,
+     "CL_US": null
+    },
+    "NQ_ASIA": {
+     "NQ_US": -0.011,
+     "NQ_ASIA": NaN,
+     "GC_US": 0.045,
+     "GC_ASIA": -0.043,
+     "ES_US": -0.001,
+     "CL_US": null
+    },
+    "GC_US": {
+     "NQ_US": -0.04,
+     "NQ_ASIA": 0.045,
+     "GC_US": NaN,
+     "GC_ASIA": -0.003,
+     "ES_US": -0.043,
+     "CL_US": null
+    },
+    "GC_ASIA": {
+     "NQ_US": -0.076,
+     "NQ_ASIA": -0.043,
+     "GC_US": -0.003,
+     "GC_ASIA": NaN,
+     "ES_US": -0.006,
+     "CL_US": null
+    },
+    "ES_US": {
+     "NQ_US": 0.377,
+     "NQ_ASIA": -0.001,
+     "GC_US": -0.043,
+     "GC_ASIA": -0.006,
+     "ES_US": NaN,
+     "CL_US": null
+    },
+    "CL_US": {
+     "NQ_US": null,
+     "NQ_ASIA": null,
+     "GC_US": null,
+     "GC_ASIA": null,
+     "ES_US": null,
+     "CL_US": NaN
+    }
+   },
+   "win_loss": {
+    "NQ_US": {
+     "NQ_US": NaN,
+     "NQ_ASIA": -0.002,
+     "GC_US": -0.051,
+     "GC_ASIA": -0.068,
+     "ES_US": 0.365,
+     "CL_US": null
+    },
+    "NQ_ASIA": {
+     "NQ_US": -0.002,
+     "NQ_ASIA": NaN,
+     "GC_US": 0.038,
+     "GC_ASIA": -0.034,
+     "ES_US": -0.005,
+     "CL_US": null
+    },
+    "GC_US": {
+     "NQ_US": -0.051,
+     "NQ_ASIA": 0.038,
+     "GC_US": NaN,
+     "GC_ASIA": 0.015,
+     "ES_US": -0.027,
+     "CL_US": null
+    },
+    "GC_ASIA": {
+     "NQ_US": -0.068,
+     "NQ_ASIA": -0.034,
+     "GC_US": 0.015,
+     "GC_ASIA": NaN,
+     "ES_US": 0.019,
+     "CL_US": null
+    },
+    "ES_US": {
+     "NQ_US": 0.365,
+     "NQ_ASIA": -0.005,
+     "GC_US": -0.027,
+     "GC_ASIA": 0.019,
+     "ES_US": NaN,
+     "CL_US": null
+    },
+    "CL_US": {
+     "NQ_US": null,
+     "NQ_ASIA": null,
+     "GC_US": null,
+     "GC_ASIA": null,
+     "ES_US": null,
+     "CL_US": NaN
+    }
+   },
+   "common_days": {
+    "NQ_US": {
+     "NQ_US": 548,
+     "NQ_ASIA": 518,
+     "GC_US": 545,
+     "GC_ASIA": 537,
+     "ES_US": 547,
+     "CL_US": 0
+    },
+    "NQ_ASIA": {
+     "NQ_US": 518,
+     "NQ_ASIA": 532,
+     "GC_US": 517,
+     "GC_ASIA": 521,
+     "ES_US": 517,
+     "CL_US": 0
+    },
+    "GC_US": {
+     "NQ_US": 545,
+     "NQ_ASIA": 517,
+     "GC_US": 546,
+     "GC_ASIA": 535,
+     "ES_US": 544,
+     "CL_US": 0
+    },
+    "GC_ASIA": {
+     "NQ_US": 537,
+     "NQ_ASIA": 521,
+     "GC_US": 535,
+     "GC_ASIA": 553,
+     "ES_US": 536,
+     "CL_US": 0
+    },
+    "ES_US": {
+     "NQ_US": 547,
+     "NQ_ASIA": 517,
+     "GC_US": 544,
+     "GC_ASIA": 536,
+     "ES_US": 547,
+     "CL_US": 0
+    },
+    "CL_US": {
+     "NQ_US": 0,
+     "NQ_ASIA": 0,
+     "GC_US": 0,
+     "GC_ASIA": 0,
+     "ES_US": 0,
+     "CL_US": 113
+    }
+   }
+  },
+  "B": {
+   "pnl": {
+    "NQ_US": {
+     "NQ_US": NaN,
+     "NQ_ASIA": 0.008,
+     "GC_US": 0.003,
+     "GC_ASIA": -0.022,
+     "ES_US": 0.434,
+     "CL_US": null
+    },
+    "NQ_ASIA": {
+     "NQ_US": 0.008,
+     "NQ_ASIA": NaN,
+     "GC_US": -0.009,
+     "GC_ASIA": -0.006,
+     "ES_US": 0.0,
+     "CL_US": null
+    },
+    "GC_US": {
+     "NQ_US": 0.003,
+     "NQ_ASIA": -0.009,
+     "GC_US": NaN,
+     "GC_ASIA": 0.025,
+     "ES_US": 0.075,
+     "CL_US": null
+    },
+    "GC_ASIA": {
+     "NQ_US": -0.022,
+     "NQ_ASIA": -0.006,
+     "GC_US": 0.025,
+     "GC_ASIA": NaN,
+     "ES_US": 0.045,
+     "CL_US": null
+    },
+    "ES_US": {
+     "NQ_US": 0.434,
+     "NQ_ASIA": 0.0,
+     "GC_US": 0.075,
+     "GC_ASIA": 0.045,
+     "ES_US": NaN,
+     "CL_US": null
+    },
+    "CL_US": {
+     "NQ_US": null,
+     "NQ_ASIA": null,
+     "GC_US": null,
+     "GC_ASIA": null,
+     "ES_US": null,
+     "CL_US": NaN
+    }
+   },
+   "win_loss": {
+    "NQ_US": {
+     "NQ_US": NaN,
+     "NQ_ASIA": 0.013,
+     "GC_US": 0.01,
+     "GC_ASIA": -0.037,
+     "ES_US": 0.419,
+     "CL_US": null
+    },
+    "NQ_ASIA": {
+     "NQ_US": 0.013,
+     "NQ_ASIA": NaN,
+     "GC_US": -0.028,
+     "GC_ASIA": -0.011,
+     "ES_US": 0.006,
+     "CL_US": null
+    },
+    "GC_US": {
+     "NQ_US": 0.01,
+     "NQ_ASIA": -0.028,
+     "GC_US": NaN,
+     "GC_ASIA": 0.01,
+     "ES_US": 0.099,
+     "CL_US": null
+    },
+    "GC_ASIA": {
+     "NQ_US": -0.037,
+     "NQ_ASIA": -0.011,
+     "GC_US": 0.01,
+     "GC_ASIA": NaN,
+     "ES_US": 0.046,
+     "CL_US": null
+    },
+    "ES_US": {
+     "NQ_US": 0.419,
+     "NQ_ASIA": 0.006,
+     "GC_US": 0.099,
+     "GC_ASIA": 0.046,
+     "ES_US": NaN,
+     "CL_US": null
+    },
+    "CL_US": {
+     "NQ_US": null,
+     "NQ_ASIA": null,
+     "GC_US": null,
+     "GC_ASIA": null,
+     "ES_US": null,
+     "CL_US": NaN
+    }
+   },
+   "common_days": {
+    "NQ_US": {
+     "NQ_US": 538,
+     "NQ_ASIA": 515,
+     "GC_US": 529,
+     "GC_ASIA": 508,
+     "ES_US": 536,
+     "CL_US": 0
+    },
+    "NQ_ASIA": {
+     "NQ_US": 515,
+     "NQ_ASIA": 542,
+     "GC_US": 518,
+     "GC_ASIA": 510,
+     "ES_US": 523,
+     "CL_US": 0
+    },
+    "GC_US": {
+     "NQ_US": 529,
+     "NQ_ASIA": 518,
+     "GC_US": 540,
+     "GC_ASIA": 509,
+     "ES_US": 537,
+     "CL_US": 0
+    },
+    "GC_ASIA": {
+     "NQ_US": 508,
+     "NQ_ASIA": 510,
+     "GC_US": 509,
+     "GC_ASIA": 533,
+     "ES_US": 516,
+     "CL_US": 0
+    },
+    "ES_US": {
+     "NQ_US": 536,
+     "NQ_ASIA": 523,
+     "GC_US": 537,
+     "GC_ASIA": 516,
+     "ES_US": 546,
+     "CL_US": 0
+    },
+    "CL_US": {
+     "NQ_US": 0,
+     "NQ_ASIA": 0,
+     "GC_US": 0,
+     "GC_ASIA": 0,
+     "ES_US": 0,
+     "CL_US": 113
+    }
+   }
+  }
+ },
+ "anti_hedging": {
+  "NQ_US vs NQ_ASIA (A)": {
+   "trades_a": 548,
+   "trades_b": 532,
+   "violations": 0
+  },
+  "NQ_US vs NQ_ASIA (B)": {
+   "trades_a": 538,
+   "trades_b": 542,
+   "violations": 0
+  },
+  "GC_US vs GC_ASIA (A)": {
+   "trades_a": 546,
+   "trades_b": 553,
+   "violations": 0
+  },
+  "GC_US vs GC_ASIA (B)": {
+   "trades_a": 540,
+   "trades_b": 533,
+   "violations": 0
+  }
+ },
+ "joint": {
+  "strategy_A_flux_A": {
+   "ev_per_account": {
+    "NQ_US": 370.8,
+    "NQ_ASIA": 200.8,
+    "GC_US": 139.4,
+    "CL_US": -34.1,
+    "GC_ASIA": 131.1
+   },
+   "ev_total_5": 807.9727794062524,
+   "sd_total_5": 2604.0773497989867,
+   "p_total_negative": 0.7734,
+   "total_percentiles": {
+    "5": -444.5,
+    "25": -444.5,
+    "50": -444.5,
+    "75": -444.5,
+    "95": 6526.457031250001
+   },
+   "corr_net": {
+    "NQ_US": {
+     "NQ_US": 1.0,
+     "NQ_ASIA": 0.014,
+     "GC_US": -0.013,
+     "CL_US": -0.005,
+     "GC_ASIA": 0.006
+    },
+    "NQ_ASIA": {
+     "NQ_US": 0.014,
+     "NQ_ASIA": 1.0,
+     "GC_US": 0.147,
+     "CL_US": 0.007,
+     "GC_ASIA": 0.004
+    },
+    "GC_US": {
+     "NQ_US": -0.013,
+     "NQ_ASIA": 0.147,
+     "GC_US": 1.0,
+     "CL_US": -0.013,
+     "GC_ASIA": -0.05
+    },
+    "CL_US": {
+     "NQ_US": -0.005,
+     "NQ_ASIA": 0.007,
+     "GC_US": -0.013,
+     "CL_US": 1.0,
+     "GC_ASIA": 0.023
+    },
+    "GC_ASIA": {
+     "NQ_US": 0.006,
+     "NQ_ASIA": 0.004,
+     "GC_US": -0.05,
+     "CL_US": 0.023,
+     "GC_ASIA": 1.0
+    }
+   },
+   "corr_payout_flag": {
+    "NQ_US": {
+     "NQ_US": 1.0,
+     "NQ_ASIA": 0.011,
+     "GC_US": -0.014,
+     "CL_US": -0.004,
+     "GC_ASIA": 0.009
+    },
+    "NQ_ASIA": {
+     "NQ_US": 0.011,
+     "NQ_ASIA": 1.0,
+     "GC_US": 0.163,
+     "CL_US": 0.003,
+     "GC_ASIA": 0.0
+    },
+    "GC_US": {
+     "NQ_US": -0.014,
+     "NQ_ASIA": 0.163,
+     "GC_US": 1.0,
+     "CL_US": -0.01,
+     "GC_ASIA": -0.057
+    },
+    "CL_US": {
+     "NQ_US": -0.004,
+     "NQ_ASIA": 0.003,
+     "GC_US": -0.01,
+     "CL_US": 1.0,
+     "GC_ASIA": 0.017
+    },
+    "GC_ASIA": {
+     "NQ_US": 0.009,
+     "NQ_ASIA": 0.0,
+     "GC_US": -0.057,
+     "CL_US": 0.017,
+     "GC_ASIA": 1.0
+    }
+   },
+   "budgets": [
+    {
+     "evals": 10,
+     "cost": 889.0,
+     "p_no_payout_at_all": 0.5986199999999999,
+     "p_net_loss": 0.59862,
+     "mean_net": 1631.483677268755,
+     "median_net": -889.0,
+     "p05_net": -889.0,
+     "p95_net": 9453.259999999987
+    },
+    {
+     "evals": 20,
+     "cost": 1778.0,
+     "p_no_payout_at_all": 0.35666,
+     "p_net_loss": 0.35666,
+     "mean_net": 3238.66843909376,
+     "median_net": 2727.3100000001054,
+     "p05_net": -1778.0,
+     "p95_net": 13096.806250000029
+    },
+    {
+     "evals": 30,
+     "cost": 2667.0,
+     "p_no_payout_at_all": 0.21628000000000003,
+     "p_net_loss": 0.26529,
+     "mean_net": 4821.6942121875145,
+     "median_net": 3830.3250000000016,
+     "p05_net": -2667.0,
+     "p95_net": 16778.670281249997
+    }
+   ]
+  },
+  "strategy_A_flux_B": {
+   "ev_per_account": {
+    "NQ_US": 198.9,
+    "NQ_ASIA": 178.8,
+    "GC_US": 175.3,
+    "CL_US": 132.2,
+    "GC_ASIA": 127.6
+   },
+   "ev_total_5": 812.7752314375039,
+   "sd_total_5": 2450.138762294131,
+   "p_total_negative": 0.74665,
+   "total_percentiles": {
+    "5": -444.5,
+    "25": -444.5,
+    "50": -444.5,
+    "75": 1355.4999999999995,
+    "95": 5886.631000000007
+   },
+   "corr_net": {
+    "NQ_US": {
+     "NQ_US": 1.0,
+     "NQ_ASIA": -0.002,
+     "GC_US": 0.032,
+     "CL_US": -0.004,
+     "GC_ASIA": 0.005
+    },
+    "NQ_ASIA": {
+     "NQ_US": -0.002,
+     "NQ_ASIA": 1.0,
+     "GC_US": -0.001,
+     "CL_US": -0.003,
+     "GC_ASIA": -0.0
+    },
+    "GC_US": {
+     "NQ_US": 0.032,
+     "NQ_ASIA": -0.001,
+     "GC_US": 1.0,
+     "CL_US": 0.007,
+     "GC_ASIA": -0.011
+    },
+    "CL_US": {
+     "NQ_US": -0.004,
+     "NQ_ASIA": -0.003,
+     "GC_US": 0.007,
+     "CL_US": 1.0,
+     "GC_ASIA": 0.011
+    },
+    "GC_ASIA": {
+     "NQ_US": 0.005,
+     "NQ_ASIA": -0.0,
+     "GC_US": -0.011,
+     "CL_US": 0.011,
+     "GC_ASIA": 1.0
+    }
+   },
+   "corr_payout_flag": {
+    "NQ_US": {
+     "NQ_US": 1.0,
+     "NQ_ASIA": -0.004,
+     "GC_US": 0.036,
+     "CL_US": 0.002,
+     "GC_ASIA": 0.0
+    },
+    "NQ_ASIA": {
+     "NQ_US": -0.004,
+     "NQ_ASIA": 1.0,
+     "GC_US": -0.0,
+     "CL_US": -0.002,
+     "GC_ASIA": 0.004
+    },
+    "GC_US": {
+     "NQ_US": 0.036,
+     "NQ_ASIA": -0.0,
+     "GC_US": 1.0,
+     "CL_US": 0.009,
+     "GC_ASIA": -0.016
+    },
+    "CL_US": {
+     "NQ_US": 0.002,
+     "NQ_ASIA": -0.002,
+     "GC_US": 0.009,
+     "CL_US": 1.0,
+     "GC_ASIA": 0.008
+    },
+    "GC_ASIA": {
+     "NQ_US": 0.0,
+     "NQ_ASIA": 0.004,
+     "GC_US": -0.016,
+     "CL_US": 0.008,
+     "GC_ASIA": 1.0
+    }
+   },
+   "budgets": [
+    {
+     "evals": 10,
+     "cost": 889.0,
+     "p_no_payout_at_all": 0.55901,
+     "p_net_loss": 0.55901,
+     "mean_net": 1625.3353360437575,
+     "median_net": -889.0,
+     "p05_net": -889.0,
+     "p95_net": 8721.168500000069
+    },
+    {
+     "evals": 20,
+     "cost": 1778.0,
+     "p_no_payout_at_all": 0.31172,
+     "p_net_loss": 0.31172,
+     "mean_net": 3242.7223817687654,
+     "median_net": 2787.160000000081,
+     "p05_net": -1778.0,
+     "p95_net": 12594.519062499998
+    },
+    {
+     "evals": 30,
+     "cost": 2667.0,
+     "p_no_payout_at_all": 0.17206,
+     "p_net_loss": 0.22571,
+     "mean_net": 4907.524015893773,
+     "median_net": 3826.500000000001,
+     "p05_net": -2667.0,
+     "p95_net": 16073.717999999937
+    }
+   ]
+  },
+  "strategy_B_flux_A": {
+   "ev_per_account": {
+    "NQ_US": 352.9,
+    "NQ_ASIA": 213.1,
+    "GC_US": 170.2,
+    "CL_US": 7.0,
+    "GC_ASIA": 502.6
+   },
+   "ev_total_5": 1245.696227875,
+   "sd_total_5": 3038.822601560458,
+   "p_total_negative": 0.7149,
+   "total_percentiles": {
+    "5": -444.5,
+    "25": -444.5,
+    "50": -444.5,
+    "75": 2933.605000000056,
+    "95": 7272.727749999935
+   },
+   "corr_net": {
+    "NQ_US": {
+     "NQ_US": 1.0,
+     "NQ_ASIA": -0.074,
+     "GC_US": -0.014,
+     "CL_US": -0.004,
+     "GC_ASIA": 0.052
+    },
+    "NQ_ASIA": {
+     "NQ_US": -0.074,
+     "NQ_ASIA": 1.0,
+     "GC_US": -0.005,
+     "CL_US": 0.007,
+     "GC_ASIA": 0.143
+    },
+    "GC_US": {
+     "NQ_US": -0.014,
+     "NQ_ASIA": -0.005,
+     "GC_US": 1.0,
+     "CL_US": -0.001,
+     "GC_ASIA": 0.047
+    },
+    "CL_US": {
+     "NQ_US": -0.004,
+     "NQ_ASIA": 0.007,
+     "GC_US": -0.001,
+     "CL_US": 1.0,
+     "GC_ASIA": 0.006
+    },
+    "GC_ASIA": {
+     "NQ_US": 0.052,
+     "NQ_ASIA": 0.143,
+     "GC_US": 0.047,
+     "CL_US": 0.006,
+     "GC_ASIA": 1.0
+    }
+   },
+   "corr_payout_flag": {
+    "NQ_US": {
+     "NQ_US": 1.0,
+     "NQ_ASIA": -0.08,
+     "GC_US": -0.012,
+     "CL_US": -0.003,
+     "GC_ASIA": 0.052
+    },
+    "NQ_ASIA": {
+     "NQ_US": -0.08,
+     "NQ_ASIA": 1.0,
+     "GC_US": -0.002,
+     "CL_US": 0.001,
+     "GC_ASIA": 0.159
+    },
+    "GC_US": {
+     "NQ_US": -0.012,
+     "NQ_ASIA": -0.002,
+     "GC_US": 1.0,
+     "CL_US": 0.001,
+     "GC_ASIA": 0.051
+    },
+    "CL_US": {
+     "NQ_US": -0.003,
+     "NQ_ASIA": 0.001,
+     "GC_US": 0.001,
+     "CL_US": 1.0,
+     "GC_ASIA": 0.0
+    },
+    "GC_ASIA": {
+     "NQ_US": 0.052,
+     "NQ_ASIA": 0.159,
+     "GC_US": 0.051,
+     "CL_US": 0.0,
+     "GC_ASIA": 1.0
+    }
+   },
+   "budgets": [
+    {
+     "evals": 10,
+     "cost": 889.0,
+     "p_no_payout_at_all": 0.51145,
+     "p_net_loss": 0.51145,
+     "mean_net": 2482.929782750001,
+     "median_net": -889.0,
+     "p05_net": -889.0,
+     "p95_net": 11052.258499999936
+    },
+    {
+     "evals": 20,
+     "cost": 1778.0,
+     "p_no_payout_at_all": 0.26391,
+     "p_net_loss": 0.26391,
+     "mean_net": 4979.877969550001,
+     "median_net": 4016.2000000000016,
+     "p05_net": -1778.0,
+     "p95_net": 16459.978000000036
+    },
+    {
+     "evals": 30,
+     "cost": 2667.0,
+     "p_no_payout_at_all": 0.13285999999999998,
+     "p_net_loss": 0.16196,
+     "mean_net": 7469.797636612501,
+     "median_net": 6738.450000000128,
+     "p05_net": -2667.0,
+     "p95_net": 21142.086562499877
+    }
+   ]
+  },
+  "strategy_B_flux_B": {
+   "ev_per_account": {
+    "NQ_US": 217.2,
+    "NQ_ASIA": 153.3,
+    "GC_US": 164.5,
+    "CL_US": 126.3,
+    "GC_ASIA": 126.8
+   },
+   "ev_total_5": 788.1307451875039,
+   "sd_total_5": 2437.4197732598113,
+   "p_total_negative": 0.75225,
+   "total_percentiles": {
+    "5": -444.5,
+    "25": -444.5,
+    "50": -444.5,
+    "75": -444.5,
+    "95": 5896.000000000005
+   },
+   "corr_net": {
+    "NQ_US": {
+     "NQ_US": 1.0,
+     "NQ_ASIA": -0.013,
+     "GC_US": 0.005,
+     "CL_US": 0.004,
+     "GC_ASIA": 0.003
+    },
+    "NQ_ASIA": {
+     "NQ_US": -0.013,
+     "NQ_ASIA": 1.0,
+     "GC_US": 0.006,
+     "CL_US": 0.004,
+     "GC_ASIA": 0.02
+    },
+    "GC_US": {
+     "NQ_US": 0.005,
+     "NQ_ASIA": 0.006,
+     "GC_US": 1.0,
+     "CL_US": 0.01,
+     "GC_ASIA": 0.009
+    },
+    "CL_US": {
+     "NQ_US": 0.004,
+     "NQ_ASIA": 0.004,
+     "GC_US": 0.01,
+     "CL_US": 1.0,
+     "GC_ASIA": 0.011
+    },
+    "GC_ASIA": {
+     "NQ_US": 0.003,
+     "NQ_ASIA": 0.02,
+     "GC_US": 0.009,
+     "CL_US": 0.011,
+     "GC_ASIA": 1.0
+    }
+   },
+   "corr_payout_flag": {
+    "NQ_US": {
+     "NQ_US": 1.0,
+     "NQ_ASIA": -0.013,
+     "GC_US": 0.005,
+     "CL_US": 0.006,
+     "GC_ASIA": -0.004
+    },
+    "NQ_ASIA": {
+     "NQ_US": -0.013,
+     "NQ_ASIA": 1.0,
+     "GC_US": 0.004,
+     "CL_US": 0.007,
+     "GC_ASIA": 0.02
+    },
+    "GC_US": {
+     "NQ_US": 0.005,
+     "NQ_ASIA": 0.004,
+     "GC_US": 1.0,
+     "CL_US": 0.009,
+     "GC_ASIA": 0.018
+    },
+    "CL_US": {
+     "NQ_US": 0.006,
+     "NQ_ASIA": 0.007,
+     "GC_US": 0.009,
+     "CL_US": 1.0,
+     "GC_ASIA": 0.013
+    },
+    "GC_ASIA": {
+     "NQ_US": -0.004,
+     "NQ_ASIA": 0.02,
+     "GC_US": 0.018,
+     "CL_US": 0.013,
+     "GC_ASIA": 1.0
+    }
+   },
+   "budgets": [
+    {
+     "evals": 10,
+     "cost": 889.0,
+     "p_no_payout_at_all": 0.56609,
+     "p_net_loss": 0.56609,
+     "mean_net": 1562.5585834062576,
+     "median_net": -889.0,
+     "p05_net": -889.0,
+     "p95_net": 8644.726999999997
+    },
+    {
+     "evals": 20,
+     "cost": 1778.0,
+     "p_no_payout_at_all": 0.31981000000000004,
+     "p_net_loss": 0.31981,
+     "mean_net": 3144.989713056266,
+     "median_net": 2695.719999999967,
+     "p05_net": -1778.0,
+     "p95_net": 12398.231312499945
+    },
+    {
+     "evals": 30,
+     "cost": 2667.0,
+     "p_no_payout_at_all": 0.17944000000000004,
+     "p_net_loss": 0.23551,
+     "mean_net": 4736.382927843773,
+     "median_net": 3714.562500000002,
+     "p05_net": -2667.0,
+     "p95_net": 15794.281499999997
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,10 @@
+NQ_US B EV=213.8 ± 8.6 P(éval)=0.293 P(payout)=0.065
+NQ_US C EV=239.9 ± 9.0 P(éval)=0.302 P(payout)=0.070
+NQ_ASIA B EV=91.9 ± 6.5 P(éval)=0.262 P(payout)=0.042
+NQ_ASIA C EV=141.5 ± 7.5 P(éval)=0.275 P(payout)=0.050
+GC_US B EV=156.0 ± 7.6 P(éval)=0.279 P(payout)=0.055
+GC_US C EV=201.2 ± 8.4 P(éval)=0.291 P(payout)=0.062
+CL_US B EV=72.4 ± 6.1 P(éval)=0.267 P(payout)=0.038
+CL_US C EV=135.3 ± 7.3 P(éval)=0.289 P(payout)=0.049
+GC_ASIA B EV=133.9 ± 7.2 P(éval)=0.276 P(payout)=0.051
+GC_ASIA C EV=191.4 ± 8.3 P(éval)=0.293 P(payout)=0.060

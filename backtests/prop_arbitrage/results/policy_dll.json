@@ -1,0 +1,135 @@
+{
+ "method": "r\u00e8gle commune (risque, objectif) par \u00e9tape + taille par compte, d\u00e9couverte, flux B",
+ "dll_enabled": true,
+ "daily_loss_limit": 1200.0,
+ "dll_buffer": 100.0,
+ "rules": {
+  "eval": {
+   "risk": 1100.0,
+   "target": 1200.0,
+   "mean_score": 0.28259999999999996
+  },
+  "phase1": {
+   "risk": 1100.0,
+   "target": 5100.0,
+   "mean_score": 0.24465000000000003
+  },
+  "phase2": {
+   "risk": 600.0,
+   "target": 200.0,
+   "mean_score": 4691.786107500042
+  }
+ },
+ "accounts": {
+  "NQ_US": {
+   "policy": {
+    "eval": {
+     "kind": "mini",
+     "count": 1,
+     "risk": 1100.0,
+     "target": 1200.0
+    },
+    "phase1": {
+     "kind": "mini",
+     "count": 2,
+     "risk": 1100.0,
+     "target": 5100.0
+    },
+    "phase2": {
+     "kind": "micro",
+     "count": 6,
+     "risk": 600.0,
+     "target": 200.0
+    }
+   }
+  },
+  "NQ_ASIA": {
+   "policy": {
+    "eval": {
+     "kind": "mini",
+     "count": 2,
+     "risk": 1100.0,
+     "target": 1200.0
+    },
+    "phase1": {
+     "kind": "mini",
+     "count": 4,
+     "risk": 1100.0,
+     "target": 5100.0
+    },
+    "phase2": {
+     "kind": "micro",
+     "count": 2,
+     "risk": 600.0,
+     "target": 200.0
+    }
+   }
+  },
+  "GC_US": {
+   "policy": {
+    "eval": {
+     "kind": "mini",
+     "count": 1,
+     "risk": 1100.0,
+     "target": 1200.0
+    },
+    "phase1": {
+     "kind": "mini",
+     "count": 2,
+     "risk": 1100.0,
+     "target": 5100.0
+    },
+    "phase2": {
+     "kind": "micro",
+     "count": 2,
+     "risk": 600.0,
+     "target": 200.0
+    }
+   }
+  },
+  "GC_ASIA": {
+   "policy": {
+    "eval": {
+     "kind": "mini",
+     "count": 1,
+     "risk": 1100.0,
+     "target": 1200.0
+    },
+    "phase1": {
+     "kind": "mini",
+     "count": 4,
+     "risk": 1100.0,
+     "target": 5100.0
+    },
+    "phase2": {
+     "kind": "micro",
+     "count": 2,
+     "risk": 600.0,
+     "target": 200.0
+    }
+   }
+  },
+  "ES_US": {
+   "policy": {
+    "eval": {
+     "kind": "mini",
+     "count": 1,
+     "risk": 1100.0,
+     "target": 1200.0
+    },
+    "phase1": {
+     "kind": "mini",
+     "count": 4,
+     "risk": 1100.0,
+     "target": 5100.0
+    },
+    "phase2": {
+     "kind": "micro",
+     "count": 2,
+     "risk": 600.0,
+     "target": 200.0
+    }
+   }
+  }
+ }
+}

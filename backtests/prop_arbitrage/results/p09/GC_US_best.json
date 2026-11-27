@@ -1,0 +1,64 @@
+{
+ "account": "GC_US",
+ "pool": "discovery",
+ "flux": "B",
+ "n_pool_days": 343,
+ "dll_enabled": true,
+ "daily_loss_limit": 1200.0,
+ "dll_buffer": 100.0,
+ "stages": {
+  "eval": {
+   "best": {
+    "kind": "mini",
+    "count": 1,
+    "risk": 1100.0,
+    "target": 1200.0
+   },
+   "score": 0.2786,
+   "old_policy_score": 0.2496,
+   "n_configs": 120
+  },
+  "phase1": {
+   "best": {
+    "kind": "mini",
+    "count": 4,
+    "risk": 700.0,
+    "target": 5100.0
+   },
+   "score": 0.2251,
+   "old_policy_score": 0.22845,
+   "n_configs": 112
+  },
+  "phase2": {
+   "best": {
+    "kind": "micro",
+    "count": 2,
+    "risk": 600.0,
+    "target": 200.0
+   },
+   "score": 4725.73491500009,
+   "old_policy_score": 4194.46763375009,
+   "n_configs": 80
+  }
+ },
+ "policy": {
+  "eval": {
+   "kind": "mini",
+   "count": 1,
+   "risk": 1100.0,
+   "target": 1200.0
+  },
+  "phase1": {
+   "kind": "mini",
+   "count": 4,
+   "risk": 700.0,
+   "target": 5100.0
+  },
+  "phase2": {
+   "kind": "micro",
+   "count": 2,
+   "risk": 600.0,
+   "target": 200.0
+  }
+ }
+}

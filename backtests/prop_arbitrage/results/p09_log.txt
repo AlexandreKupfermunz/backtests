@@ -1,0 +1,15 @@
+NQ_US eval : mini x1 risque 1000 $ objectif 1200 $ -> 0.2999 (ancienne config avec DLL : 0.2969) 2 s
+NQ_US phase1 : mini x1 risque 500 $ objectif 5100 $ -> 0.2697 (ancienne config avec DLL : 0.2605) 1 s
+NQ_US phase2 : micro x2 risque 200 $ objectif 600 $ -> 5584.3956 (ancienne config avec DLL : 4722.1709) 11 s
+NQ_ASIA eval : mini x1 risque 600 $ objectif 800 $ -> 0.2833 (ancienne config avec DLL : 0.2666) 3 s
+NQ_ASIA phase1 : mini x4 risque 1100 $ objectif 5100 $ -> 0.2312 (ancienne config avec DLL : 0.2345) 2 s
+NQ_ASIA phase2 : micro x2 risque 300 $ objectif 400 $ -> 4730.7308 (ancienne config avec DLL : 4228.6028) 14 s
+GC_US eval : mini x1 risque 1100 $ objectif 1200 $ -> 0.2786 (ancienne config avec DLL : 0.2496) 3 s
+GC_US phase1 : mini x4 risque 700 $ objectif 5100 $ -> 0.2251 (ancienne config avec DLL : 0.2284) 1 s
+GC_US phase2 : micro x2 risque 600 $ objectif 200 $ -> 4725.7349 (ancienne config avec DLL : 4194.4676) 11 s
+GC_ASIA eval : mini x1 risque 800 $ objectif 1000 $ -> 0.2900 (ancienne config avec DLL : 0.2631) 3 s
+GC_ASIA phase1 : mini x4 risque 1100 $ objectif 5100 $ -> 0.2280 (ancienne config avec DLL : 0.2152) 2 s
+GC_ASIA phase2 : micro x4 risque 200 $ objectif 400 $ -> 4545.5171 (ancienne config avec DLL : 3432.0362) 12 s
+ES_US eval : mini x1 risque 800 $ objectif 1200 $ -> 0.2985 (ancienne config avec DLL : 0.2525) 3 s
+ES_US phase1 : mini x4 risque 1100 $ objectif 5100 $ -> 0.2595 (ancienne config avec DLL : 0.2395) 1 s
+ES_US phase2 : micro x2 risque 600 $ objectif 200 $ -> 4988.1313 (ancienne config avec DLL : 4361.2404) 11 s

@@ -1,0 +1,8 @@
+eval : risque 1100 $, objectif 1200 $ (score moyen 0.2826)
+phase1 : risque 1100 $, objectif 5100 $ (score moyen 0.2447)
+phase2 : risque 600 $, objectif 200 $ (score moyen 4691.7861)
+NQ_US : éval mini x1 risque 1100 $ objectif 1200 $ | phase 1 mini x2 risque 1100 $ objectif 5100 $ | phase 2 micro x6 risque 600 $ objectif 200 $
+NQ_ASIA : éval mini x2 risque 1100 $ objectif 1200 $ | phase 1 mini x4 risque 1100 $ objectif 5100 $ | phase 2 micro x2 risque 600 $ objectif 200 $
+GC_US : éval mini x1 risque 1100 $ objectif 1200 $ | phase 1 mini x2 risque 1100 $ objectif 5100 $ | phase 2 micro x2 risque 600 $ objectif 200 $
+GC_ASIA : éval mini x1 risque 1100 $ objectif 1200 $ | phase 1 mini x4 risque 1100 $ objectif 5100 $ | phase 2 micro x2 risque 600 $ objectif 200 $
+ES_US : éval mini x1 risque 1100 $ objectif 1200 $ | phase 1 mini x4 risque 1100 $ objectif 5100 $ | phase 2 micro x2 risque 600 $ objectif 200 $

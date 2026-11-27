@@ -1,0 +1,25 @@
+découpage : {'n_days': 687, 'discovery_start': '2024-03-04', 'discovery_end': '2025-07-16', 'validation_end': '2026-05-11', 'holdout_start': '2026-05-12', 'holdout_end': '2026-11-25', 'n_discovery': 343, 'n_validation': 206, 'n_holdout': 138}
+NQ_US : 549 jours utilisables
+  A : 548 signaux sur 549 jours (0.2 % sans trade)
+  B : 538 signaux sur 549 jours (2.0 % sans trade)
+  (1 s)
+NQ_ASIA : 565 jours utilisables
+  A : 532 signaux sur 565 jours (5.8 % sans trade)
+  B : 542 signaux sur 565 jours (4.1 % sans trade)
+  (1 s)
+GC_US : 549 jours utilisables
+  A : 546 signaux sur 549 jours (0.5 % sans trade)
+  B : 540 signaux sur 549 jours (1.6 % sans trade)
+  (1 s)
+CL_US : 114 jours utilisables
+  A : 113 signaux sur 114 jours (0.9 % sans trade)
+  B : 113 signaux sur 114 jours (0.9 % sans trade)
+  (0 s)
+GC_ASIA : 564 jours utilisables
+  A : 553 signaux sur 564 jours (2.0 % sans trade)
+  B : 533 signaux sur 564 jours (5.5 % sans trade)
+  (1 s)
+ES_US : 549 jours utilisables
+  A : 547 signaux sur 549 jours (0.4 % sans trade)
+  B : 546 signaux sur 549 jours (0.5 % sans trade)
+  (1 s)

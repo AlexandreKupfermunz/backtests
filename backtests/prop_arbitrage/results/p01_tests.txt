@@ -1,0 +1,40 @@
+OK   achat : stop d'abord (rapide)
+OK   achat : stop d'abord (lent)
+OK   achat : objectif d'abord (rapide)
+OK   achat : objectif d'abord (lent)
+OK   achat : stop et objectif dans la même barre = stop (rapide)
+OK   achat : stop et objectif dans la même barre = stop (lent)
+OK   achat : coupure forcée (rapide)
+OK   achat : coupure forcée (lent)
+OK   achat : objectif dans la barre d'entrée ignoré (rapide)
+OK   achat : objectif dans la barre d'entrée ignoré (lent)
+OK   achat : stop dans la barre d'entrée (rapide)
+OK   achat : stop dans la barre d'entrée (lent)
+OK   achat : gap sous le stop -> rempli à l'open (rapide)
+OK   achat : gap sous le stop -> rempli à l'open (lent)
+OK   vente : objectif d'abord (rapide)
+OK   vente : objectif d'abord (lent)
+OK   vente : stop d'abord (rapide)
+OK   vente : stop d'abord (lent)
+OK   sans coûts : stop exact
+OK   sans coûts : coupure
+OK   3 000 chemins aléatoires : rapide == lent
+OK   A : pas de cassure -> pas de trade
+OK   A : achat sur clôture au-dessus de la box
+OK   A : entrée à l'open de la bougie suivante
+OK   A : mèche sans clôture -> pas de trade
+OK   B : vente sur clôture sous le range
+OK   A : cassure après ouverture + 2 h -> pas de trade
+OK   plancher suit la plus haute clôture
+OK   plancher ne descend jamais
+OK   verrouillage à +100 dès clôture >= +2 100
+OK   plancher verrouillé reste à 50 100
+OK   risque max 2 000
+OK   objectif éval plafonné
+OK   objectif éval = ce qui manque
+OK   consistance OK
+OK   consistance KO
+OK   payout plafonné
+OK   payout sous le minimum
+
+TOUS LES TESTS PASSENT
