@@ -1,0 +1,35 @@
+{
+ "written": "2026-12-05, before any feature or label is computed. Validation looked at once at the end. Hold-out never opened.",
+ "question": "Do the buy-only and sell-only VWAPs, their difference (delta = VWAP_buy - VWAP_sell) and the change of that delta add information to predict the next 15 minutes of NQ, beyond simple features (returns, normalized volume delta, volatility, plain VWAP)?",
+ "data": "NQ_1S_1000D.txt (Sierra Chart 1 second bars, exported in Brussels time, converted to New York time). AskVolume = buy aggressor volume, BidVolume = sell aggressor volume.",
+ "calendar": {"discovery": ["2024-03-04", "2025-08-25"], "validation": ["2025-08-26", "2026-06-23"], "holdout": ["2026-06-24", "end"], "note": "same split as ml_orderflow"},
+ "day_filter": "weekday; first second <= 08:05; last second >= 15:59:00; no hole > 300 s between 09:30 and 16:00",
+ "grid": "one row per second 08:00:00-15:59:59 NY, close forward filled, volume 0 on empty seconds",
+ "price_used_for_vwap": "typical price of the second (high + low + close) / 3, same for buys and sells (intra-second order unknown)",
+ "decision_times": "T every minute from 10:00 to 15:44 (345 per day). Features use seconds < T only.",
+ "entry": "close of second T (1 second after the last observed second)",
+ "atr": "mean high-low range of the 8 previous 15-minute blocks [T-15(j+1) min, T-15j min), j = 0..7, in ticks",
+ "label": {
+   "horizon_s": 900,
+   "barriers": "P0 +/- k * ATR",
+   "rule": "first barrier touched by the high / low of seconds T+1 ... T+900; none touched = range",
+   "both_in_same_second": "ambiguous: counted, excluded from the main tests",
+   "k_choice": "k in {0.5, 0.75, 1.0, 1.25}: the k whose discovery range share is closest to 1/3. Uses labels only, no features."
+ },
+ "windows_min": [1, 5, 15, 60],
+ "feature_groups": {
+   "M0_baseline": "returns over w (in ATR), normalized volume delta (B-S)/(B+S) over w, range of last 15 min / ATR, volume of last 5 min / mean 5 min volume of last hour, ATR / price, minutes since 09:30, position in the range since 09:30",
+   "M1": "M0 + distance of the close to the plain VWAP over w (in ATR)",
+   "M2": "M1 + delta_norm_w = (VWAP_buy - VWAP_sell) / max(range_w, floor) and delta_atr_w = delta / (ATR * sqrt(w/15)); floor = 0.1 * ATR * sqrt(w/15); delta = 0 if B or S is 0",
+   "M3a_time": "M2 + delta_norm of the previous non-overlapping window [T-2w, T-w) and the change delta_norm(now) - delta_norm(previous)",
+   "M3b_horizons": "M2 + delta_norm_1 - delta_norm_5, delta_norm_5 - delta_norm_15, delta_norm_15 - delta_norm_60, delta_norm_1 - delta_norm_60",
+   "M3_all": "M2 + M3a + M3b"
+ },
+ "tests": {
+   "univariate": "Spearman with GLOBAL ranks between each feature and the forward return R = (close(T+900) - P0) / ATR; t from daily means. Also for the residual of delta_norm after OLS on M1 features.",
+   "nested_models": "LightGBM multiclass (bear / range / bull), fixed hyper-parameters (num_leaves 15, learning_rate 0.03, 400 trees, min_child_samples 400, feature_fraction 0.8, bagging 0.8, lambda_l2 10), 3 seeds averaged. Expanding walk-forward on discovery: 7 contiguous day blocks, train on blocks < i, test block i (i = 2..7), 1 day embargo. Metric: out-of-sample log-loss. Comparison: per-day mean log-loss difference between nested models, t-test over test days. Also a logistic regression (standardized features, C = 1) as a check.",
+   "decision_rule": "a group adds information if the per-day log-loss gain is positive with t >= 2 in the discovery walk-forward AND positive in at least 4 of 6 test blocks AND positive in the one-shot validation (train on all discovery, test on validation).",
+   "economic_check": "informative only: in each test block, trade the 10% of decision times with the largest |P(bull) - P(bear)| in that direction, exit at the barriers or at T+900, cost 3 ticks per round trip. No selection is made on this."
+ },
+ "expected_case_written_before_running": "Most likely: M1 small or no gain, M2 no significant gain, M3a and M3b no gain (case No / No). Reason: with 1 s bars, delta is mostly the covariance between price and order imbalance inside the window, which returns and normalized volume delta already describe; the earlier ml_orderflow project found only a small mean reversion after moves."
+}
