@@ -1,0 +1,254 @@
+{
+  "market": "ES",
+  "params": {
+    "ma_len": 16,
+    "breakout_len": 8,
+    "er_len": 20,
+    "er_min": 0.4,
+    "noise_days": 14,
+    "noise_gap_adjust": true,
+    "atr_len": 14,
+    "stop_atr": 2.0,
+    "trail_atr": 3.5,
+    "first_entry": "09:40",
+    "last_entry": "15:00",
+    "flat_time": "15:55",
+    "slippage_ticks": 1.0
+  },
+  "data_first": "2024-03-03 18:00:00",
+  "data_last": "2026-11-27 09:40:00",
+  "A_base": {
+    "trades": 430,
+    "total_R": 52.057724209557975,
+    "mean_R": 0.12106447490594878,
+    "t_stat": 1.390843194108758,
+    "profit_factor": 1.2218481225710769,
+    "win_rate": 0.3511627906976744,
+    "median_R": -0.6600224890425508,
+    "max_dd_R": 17.850662219430546,
+    "longest_losing_streak": 9,
+    "longest_no_new_high_days": 291,
+    "total_R_without_best_5pct": -75.85470178628755,
+    "pnl_usd_1_contract": 25979.59568087894,
+    "longs": 220,
+    "shorts": 210,
+    "total_R_longs": 16.369865390688034,
+    "total_R_shorts": 35.687858818869934,
+    "by_year": {
+      "2024": {
+        "trades": 128,
+        "R": 31.777460536534267
+      },
+      "2025": {
+        "trades": 161,
+        "R": -6.164322376048494
+      },
+      "2026": {
+        "trades": 141,
+        "R": 26.4445860490722
+      }
+    }
+  },
+  "all_candidates_mean_R": {
+    "long": -0.07040960871272971,
+    "short": -0.005914361157888877
+  },
+  "B_random_direction": {
+    "runs": 2000,
+    "median_R": 10.967041240750088,
+    "p95_R": 58.98062260170789,
+    "best_R": 104.40358768699014,
+    "share_runs_above_real": 0.082
+  },
+  "C_random_time_coin": {
+    "runs": 1000,
+    "trades_per_run_median": 430.0,
+    "mean_R_median": -0.03557819449457551,
+    "mean_R_p95": 0.08699969825683669,
+    "share_runs_above_real_mean": 0.015,
+    "real_mean_R": 0.12106447490594878
+  },
+  "D_random_time_trend_only": {
+    "runs": 1000,
+    "trades_per_run_median": 430.0,
+    "mean_R_median": -0.0035187149899527917,
+    "mean_R_p95": 0.11113240333560023,
+    "share_runs_above_real_mean": 0.034,
+    "real_mean_R": 0.12106447490594878
+  },
+  "E_grid": {
+    "combos": 80,
+    "profitable": 80,
+    "worst_R": 47.02051101232813,
+    "median_R": 52.010424411686216,
+    "best_R": 56.472591520258945,
+    "median_mean_R": 0.12039758839054865,
+    "t_above_2": 0
+  },
+  "F_costs_1pt_per_fill": {
+    "trades": 434,
+    "total_R": -2.122529486762048,
+    "mean_R": -0.0048906209372397424,
+    "t_stat": -0.057269053238770774,
+    "profit_factor": 0.9920546822525498,
+    "win_rate": 0.3294930875576037,
+    "median_R": -0.8490145861468892,
+    "max_dd_R": 41.5425422884129,
+    "longest_losing_streak": 11,
+    "longest_no_new_high_days": 845,
+    "total_R_without_best_5pct": -126.94568510296875,
+    "pnl_usd_1_contract": -4441.334659310429,
+    "longs": 221,
+    "shorts": 213,
+    "total_R_longs": -13.564869904992975,
+    "total_R_shorts": 11.442340418230936,
+    "by_year": {
+      "2024": {
+        "trades": 131,
+        "R": 9.338332835302658
+      },
+      "2025": {
+        "trades": 162,
+        "R": -25.61845980905169
+      },
+      "2026": {
+        "trades": 141,
+        "R": 14.157597486986988
+      }
+    }
+  },
+  "G_simple_exit": {
+    "trades": 419,
+    "total_R": 52.598829917850246,
+    "mean_R": 0.1255342002812655,
+    "t_stat": 1.251127244061125,
+    "profit_factor": 1.1959941302194153,
+    "win_rate": 0.3460620525059666,
+    "median_R": -1.016516413700596,
+    "max_dd_R": 21.589301100793747,
+    "longest_losing_streak": 8,
+    "longest_no_new_high_days": 412,
+    "total_R_without_best_5pct": -88.28111166530383,
+    "pnl_usd_1_contract": 22586.518740288197,
+    "longs": 216,
+    "shorts": 203,
+    "total_R_longs": 22.891100456042906,
+    "total_R_shorts": 29.707729461807332,
+    "by_year": {
+      "2024": {
+        "trades": 126,
+        "R": 29.09902476598603
+      },
+      "2025": {
+        "trades": 158,
+        "R": -3.99662168861637
+      },
+      "2026": {
+        "trades": 135,
+        "R": 27.49642684048058
+      }
+    }
+  },
+  "G2_simple_exit_costs_1pt": {
+    "trades": 424,
+    "total_R": 2.382338003127142,
+    "mean_R": 0.005618721705488543,
+    "t_stat": 0.05734700665098795,
+    "profit_factor": 1.0080217479146438,
+    "win_rate": 0.3278301886792453,
+    "median_R": -1.056776619700023,
+    "max_dd_R": 38.71891480911209,
+    "longest_losing_streak": 10,
+    "longest_no_new_high_days": 854,
+    "total_R_without_best_5pct": -137.7589926061706,
+    "pnl_usd_1_contract": -6221.657868220842,
+    "longs": 218,
+    "shorts": 206,
+    "total_R_longs": -6.630957140110158,
+    "total_R_shorts": 9.013295143237311,
+    "by_year": {
+      "2024": {
+        "trades": 129,
+        "R": 8.796092201599697
+      },
+      "2025": {
+        "trades": 159,
+        "R": -22.58292592002784
+      },
+      "2026": {
+        "trades": 136,
+        "R": 16.169171721555298
+      }
+    }
+  },
+  "H_no_gap_adjust": {
+    "trades": 568,
+    "total_R": 60.37766287699455,
+    "mean_R": 0.10629870224822983,
+    "t_stat": 1.3605037177801165,
+    "profit_factor": 1.1895297621294578,
+    "win_rate": 0.3415492957746479,
+    "median_R": -0.7104388125414509,
+    "max_dd_R": 24.178556325989554,
+    "longest_losing_streak": 14,
+    "longest_no_new_high_days": 401,
+    "total_R_without_best_5pct": -117.96991051694772,
+    "pnl_usd_1_contract": 26077.293850828115,
+    "longs": 284,
+    "shorts": 284,
+    "total_R_longs": 15.748978533346552,
+    "total_R_shorts": 44.628684343648004,
+    "by_year": {
+      "2024": {
+        "trades": 163,
+        "R": 41.202207906542675
+      },
+      "2025": {
+        "trades": 218,
+        "R": -1.8611676917227005
+      },
+      "2026": {
+        "trades": 187,
+        "R": 21.03662266217458
+      }
+    }
+  },
+  "I_rule_by_rule": {
+    "all_rules": {
+      "trades": 430,
+      "total_R": 52.057724209557975,
+      "mean_R": 0.12106447490594878,
+      "t_stat": 1.390843194108758,
+      "profit_factor": 1.2218481225710769
+    },
+    "without_trend": {
+      "trades": 430,
+      "total_R": 52.057724209557975,
+      "mean_R": 0.12106447490594878,
+      "t_stat": 1.390843194108758,
+      "profit_factor": 1.2218481225710769
+    },
+    "without_breakout": {
+      "trades": 509,
+      "total_R": 54.807981260504675,
+      "mean_R": 0.1076777627907754,
+      "t_stat": 1.3784577138421346,
+      "profit_factor": 1.201777150190291
+    },
+    "without_er": {
+      "trades": 698,
+      "total_R": 56.892577109463396,
+      "mean_R": 0.08150799012817106,
+      "t_stat": 1.2628203449303033,
+      "profit_factor": 1.154280010813213
+    },
+    "without_noise": {
+      "trades": 819,
+      "total_R": 36.149940243413475,
+      "mean_R": 0.04413912117632903,
+      "t_stat": 0.7048145869304955,
+      "profit_factor": 1.0779053417093867
+    }
+  },
+  "seconds": 11.4
+}

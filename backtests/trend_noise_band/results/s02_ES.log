@@ -1,0 +1,13 @@
+20:37:35 ES: 194103 bars, 45284 candidate entry bars
+20:37:36 outcome table: 90568 rows
+20:37:36 A base: 430 trades, 52.1R, PF 1.22
+20:37:36 B random direction: median 11.0R, p 0.0820
+20:37:37 C_random_time_coin: median mean R -0.036 vs real 0.121
+20:37:37 D_random_time_trend_only: median mean R -0.004 vs real 0.121
+20:37:46 E grid: {'combos': 80, 'profitable': 80, 'worst_R': 47.02051101232813, 'median_R': 52.010424411686216, 'best_R': 56.472591520258945, 'median_mean_R': 0.12039758839054865, 't_above_2': 0}
+20:37:46 F_costs_1pt_per_fill: 434 trades, -2.1R, PF 0.99, DD 41.5R
+20:37:46 G_simple_exit: 419 trades, 52.6R, PF 1.20, DD 21.6R
+20:37:46 G2_simple_exit_costs_1pt: 424 trades, 2.4R, PF 1.01, DD 38.7R
+20:37:46 H_no_gap_adjust: 568 trades, 60.4R, PF 1.19, DD 24.2R
+20:37:46 I ablation: {'all_rules': {'trades': 430, 'total_R': 52.057724209557975, 'mean_R': 0.12106447490594878, 't_stat': 1.390843194108758, 'profit_factor': 1.2218481225710769}, 'without_trend': {'trades': 430, 'total_R': 52.057724209557975, 'mean_R': 0.12106447490594878, 't_stat': 1.390843194108758, 'profit_factor': 1.2218481225710769}, 'without_breakout': {'trades': 509, 'total_R': 54.807981260504675, 'mean_R': 0.1076777627907754, 't_stat': 1.3784577138421346, 'profit_factor': 1.201777150190291}, 'without_er': {'trades': 698, 'total_R': 56.892577109463396, 'mean_R': 0.08150799012817106, 't_stat': 1.2628203449303033, 'profit_factor': 1.154280010813213}, 'without_noise': {'trades': 819, 'total_R': 36.149940243413475, 'mean_R': 0.04413912117632903, 't_stat': 0.7048145869304955, 'profit_factor': 1.0779053417093867}}
+20:37:46 done in 11.4 s

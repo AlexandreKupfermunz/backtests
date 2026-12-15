@@ -1,0 +1,13 @@
+subset,period,er,n,f15,f15_t,f30,f30_t,f60,f60_t
+all_bars,discovery,all,9560,-0.057,-3.01,-0.1071,-3.0,-0.1592,-2.34
+all_bars,discovery,er_low,4656,-0.0604,-2.38,-0.1115,-2.4,-0.1339,-1.59
+all_bars,discovery,er_high,4904,-0.0537,-1.98,-0.1029,-2.09,-0.1833,-2.17
+all_bars,validation,all,5189,-0.035,-1.3,-0.0984,-2.04,-0.1678,-1.94
+all_bars,validation,er_low,2544,-0.004,-0.12,0.0065,0.11,-0.0702,-0.67
+all_bars,validation,er_high,2645,-0.0648,-1.85,-0.1993,-3.27,-0.2616,-2.4
+after_955_quiet_days,discovery,all,7911,-0.0633,-3.08,-0.1251,-3.18,-0.172,-2.33
+after_955_quiet_days,discovery,er_low,3797,-0.0692,-2.47,-0.1403,-2.77,-0.1648,-1.79
+after_955_quiet_days,discovery,er_high,4114,-0.0579,-2.02,-0.1111,-2.05,-0.1785,-1.92
+after_955_quiet_days,validation,all,4196,-0.0361,-1.25,-0.0924,-1.72,-0.1275,-1.33
+after_955_quiet_days,validation,er_low,2045,0.0016,0.04,-0.0035,-0.06,-0.0346,-0.3
+after_955_quiet_days,validation,er_high,2151,-0.072,-1.98,-0.1769,-2.59,-0.2158,-1.79

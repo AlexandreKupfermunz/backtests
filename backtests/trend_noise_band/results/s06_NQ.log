@@ -1,0 +1,8 @@
+{
+  "main_trades": 2103,
+  "recode_trades": 2103,
+  "same_trades": 2103,
+  "max_abs_R_diff": 8.881784197001252e-16,
+  "main_total_R": 28.324316040098026,
+  "recode_total_R": 28.324316040098008
+}

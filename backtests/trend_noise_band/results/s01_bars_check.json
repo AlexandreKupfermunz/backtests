@@ -1,0 +1,18 @@
+{
+  "NQ": {
+    "bars": 194102,
+    "first": "2024-03-03 18:00:00",
+    "last": "2026-11-27 09:35:00",
+    "biggest_volume_jump_at": "09:30",
+    "jump_ratio": 4.62,
+    "seconds": 14.0
+  },
+  "ES": {
+    "bars": 194103,
+    "first": "2024-03-03 18:00:00",
+    "last": "2026-11-27 09:40:00",
+    "biggest_volume_jump_at": "09:30",
+    "jump_ratio": 4.4,
+    "seconds": 12.6
+  }
+}
