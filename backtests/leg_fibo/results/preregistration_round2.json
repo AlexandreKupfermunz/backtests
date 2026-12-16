@@ -1,0 +1,20 @@
+{
+ "written_at": "2026-12-16, apres le calcul des frequences (round2_frequency.csv) et AVANT tout PnL du tour 2. Les resultats du tour 1 sont connus, sur les memes periodes.",
+ "question": "La methode du prof : Fibonacci 62-79 % + value areas des 2 ou 3 jambes precedentes dans la zone + tendance plus longue. Sans le POC.",
+ "previous_legs": "les 3 derniers mouvements du zigzag (hausses ET baisses) termines avant le debut de la jambe actuelle, le meme jour depuis 07:00. Value area 70 % de chacun.",
+ "areas": "cover3 : au moins une value area des 3 dernieres jambes couvre au moins la moitie de la zone. two3 : au moins deux sur trois.",
+ "trend": "EMA20 montante et cloture au-dessus, sur bougies fermees de 30 min, 1 h, 4 h.",
+ "settings": [
+  {"tf": 1, "k": 3, "entry": "mid", "area": "cover3", "par_jour": "3.1 a 3.3"},
+  {"tf": 1, "k": 2, "entry": "mid", "area": "two3", "par_jour": "4.3 a 4.6"},
+  {"tf": 2, "k": 2, "entry": "mid", "area": "cover3", "par_jour": "3.6 a 3.8"},
+  {"tf": 1, "k": 2, "entry": "react", "area": "cover3", "par_jour": "2.6 a 2.8, un peu sous la bande, garde car la reaction est la regle d'origine d'Alexandre"}
+ ],
+ "total": "4 x 3 tendances = 12 reglages. Aucun autre ne peut etre confirme.",
+ "exits": "principale : stop sous L, objectif H. Secondaires, descriptives : objectif 38,2 % et 2R. Une position a la fois, couts du tour 1.",
+ "comparison": "meme reglage sans critere de value area, et seulement les jambes SANS value area dans la zone. Test sans sortie a 70,5 % (gain en % de la jambe).",
+ "luck": "2000 tirages, une piece par jour de decouverte (trades miroirs), meilleur t des 12.",
+ "verdict": "CONFIRME si p (meilleur t) < 0,05 en decouverte ET validation > 0 avec t > 2 ET mieux que sans value area sur les deux periodes. Sinon REJETE. ES = controle.",
+ "stop_rule": "si rien n'est confirme, la version automatique est abandonnee. Hold-out ouvert seulement pour un reglage CONFIRME.",
+ "expected": "rejete."
+}

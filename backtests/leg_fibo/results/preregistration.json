@@ -1,0 +1,39 @@
+{
+ "written_at": "2026-12-16 (Bruxelles), AVANT tout PnL. Tout changement = amendement date en bas.",
+ "question": "Acheter le retour a 62-79 % d'une jambe haussiere (tendance superieure haussiere), pres de son POC, donne-t-il un avantage apres couts ? Les filtres delta profile, TPO et order flow ajoutent-ils quelque chose ? Symetrique pour les shorts.",
+ "expected_before": "Rejete le plus probable : toutes les etudes precedentes de retour a un niveau (previous_range, volume_gap, single_print, mean reversion dans la bande) ont donne le hasard.",
+ "data": "NQ barres range 4 ticks bid/ask (footprint reconstruit M2, lignes de 1 point). ES barres range 1 tick (vrai footprint) = controle. Jours 07:00-16:00 New York.",
+ "calendar": "decouverte 2024-02-26 -> 2025-08-25, validation 2025-08-26 -> 2026-06-23, hold-out apres : jamais charge par le code.",
+ "leg": "zigzag barre par barre. Une jambe L -> H est confirmee quand le prix revient de k x ATR(14 bougies fermees de t min). Gardee si H - L >= k x ATR / 0,62. t = 1, 2, 3 min ; k = 2, 3, 5. Confirmation entre 08:00 et 15:30.",
+ "profile": "seulement les barres entre L et H. POC, value area 70 %, delta par ligne, TPO (bougies de t min par ligne).",
+ "htf": "none ; ema10 / ema15 : cloture > EMA20 montante sur bougies 24 h de 10 / 15 min ; str10 / str15 : plus haut plus haut ET plus bas plus haut sur 4 bougies contre les 4 d'avant. Bougies fermees seulement.",
+ "entries": {
+  "mid": "ordre limite a 70,5 %",
+  "poc": "ordre limite au POC de la jambe si le POC est dans 62-79 %",
+  "react": "reaction : apres le toucher de 62 %, dans les 15 bougies, bougie fermee avec son plus bas dans la zone, cloture > ouverture, cloture dans sa moitie haute, encore sous 50 % de retracement ; annule si cloture sous 79 % ou prix au-dela de 88,6 % ou au-dessus de H. Achat au marche 100 ms apres la cloture."
+ },
+ "filters": {
+  "vp": "none ; poc_zone (POC dans 62-79) ; poc_5 (POC a +/- 5 points de % de 70,5) ; va (70,5 % dans la value area) ; near (react : la bougie touche le POC et 70,5 %, a 3 % pres, POC dans la zone ; limites : POC dans la zone et dans la VA)",
+  "delta_profile": "none ; zone_buy (delta de la jambe dans la zone > 0) ; dpoc (ligne au plus gros delta acheteur dans la zone)",
+  "tpo": "none ; tpoc (POC TPO dans la zone) ; no_single (toutes les lignes de la zone ont >= 2 TPO) ; single (au moins une ligne a 1 TPO)",
+  "order_flow": "react seulement : none ; delta_pos (delta bougie > 0) ; absorb (delta bougie < 0 mais cloture haussiere) ; imb2 (>= 2 imbalances acheteuses empilees) ; volume (>= 1,5 x la moyenne des 20 bougies)"
+ },
+ "exits": "stop : sous L ; a 88,6 % ; serre (sous la bougie de reaction, ou sous 79 %), minimum 0,5 ATR. Objectif : 38,2 % ; H ; extension 27,2 % ; 61,8 % ; 1R ; 2R ; 3R. Flat 15:55. 21 sorties.",
+ "reference": "Le reglage d'Alexandre, fixe a l'avance et rapporte quoi qu'il arrive sur les deux periodes : t = 1 min, k = 3, htf ema15, entree react, vp near, sans autre filtre ; les 21 sorties, sortie principale = stop sous L, objectif H. Une position a la fois.",
+ "costs": "NQ : 3 ticks de commission (1,50 $ par MNQ) ; ES : 1,2 tick. 1 tick par ordre au marche ou stop. Limites remplies seulement si le prix les depasse d'1 tick.",
+ "statistics": {
+  "step_1_no_exit_test": "quand le prix touche un retracement r, voit-il H avant L ? Marche au hasard : P = 1 - r et gain moyen nul. Mesure : (sortie - niveau) / taille de la jambe, t groupe par jour, pour r = 0,30 a 0,90, avec et sans tendance, avec et sans POC proche. Ce test ne depend d'aucun choix de stop.",
+  "unit": "R net de couts par trade ; t = moyenne / erreur standard ; evaluable si >= 40 trades.",
+  "cells": "t x entree = 9 cellules",
+  "luck": "500 tirages, une piece par jour : pile = trades miroirs (meme heure, sens inverse, memes distances). p = part des tirages dont le meilleur t de la cellule >= reel ; BH q = 0,10 sur 9 cellules ; global = nombre de t > 2.",
+  "filters": "pour chaque filtre, part des reglages ameliores par rapport au meme reglage sans ce filtre, en decouverte et en validation.",
+  "selection": "meilleur t (>= 60 trades) des 3 meilleures cellules, gele, puis validation.",
+  "verdict": "CONFIRME si cellule BH en decouverte ET validation moyenne > 0 avec t > 2 ET bat la meme entree sans filtre. A SURVEILLER si t > 2 en validation seulement. Sinon REJETE."
+ },
+ "amendments": [
+  {
+   "date": "2026-12-16, apres les resultats",
+   "text": "Deux regles du moteur n'etaient pas ecrites : pas de trade si l'objectif est a moins de 4 ticks de l'entree ; stop minimum aussi de 4 ticks. j07 (voisins du reglage 2 min / TPO) a ete ecrit apres les resultats : descriptif seulement, ne change aucun verdict."
+  }
+ ]
+}

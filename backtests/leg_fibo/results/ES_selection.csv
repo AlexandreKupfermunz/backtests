@@ -1,0 +1,4 @@
+tf,k,entry,set,exit,uniq,n,R,t,n_val,R_val,t_val,htf,vp,dp,tpo,of
+2,3.0,poc,56,leg_ext27,False,77.0,0.3628551,1.6185093,29.0,-0.13280576,-0.4376589,none,near,dpoc,none,none
+3,3.0,poc,37,leg_1R,True,63.0,0.23928623,1.9727403,24.0,-0.24812032,-1.2130538,none,va,none,tpoc,none
+2,3.0,mid,166,leg_3R,True,70.0,0.44335642,2.0304275,28.0,-0.061205212,-0.20275435,ema15,va,dpoc,no_single,none

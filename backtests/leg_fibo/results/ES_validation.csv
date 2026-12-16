@@ -1,0 +1,13 @@
+tf,k,entry,exit,htf,vp,dp,tpo,of,periode,version,n,R,t,points
+2,3.0,poc,leg_ext27,none,near,dpoc,none,none,dec,selection,75,0.33819470127423606,1.5031972273374699,1.7666667
+2,3.0,poc,leg_ext27,none,near,dpoc,none,none,dec,sans filtre,187,0.0696084788218539,0.547820748991436,1.0930481
+2,3.0,poc,leg_ext27,none,near,dpoc,none,none,val,selection,29,-0.13280578522846617,-0.43765900077231673,-2.8431034
+2,3.0,poc,leg_ext27,none,near,dpoc,none,none,val,sans filtre,55,-0.1979182080789046,-0.9420999917354398,-2.9772727
+3,3.0,poc,leg_1R,none,va,none,tpoc,none,dec,selection,63,0.23928623433623994,1.9727402647092358,3.8865075
+3,3.0,poc,leg_1R,none,va,none,tpoc,none,dec,sans filtre,104,0.09681280190125108,0.9937264966379596,1.2673078
+3,3.0,poc,leg_1R,none,va,none,tpoc,none,val,selection,24,-0.24812035635113716,-1.2130539258284656,-1.3937502
+3,3.0,poc,leg_1R,none,va,none,tpoc,none,val,sans filtre,39,-0.2020591581479097,-1.2451686626534844,-0.49871805
+2,3.0,mid,leg_3R,ema15,va,dpoc,no_single,none,dec,selection,69,0.46513634261445724,2.110043451531549,3.1601446
+2,3.0,mid,leg_3R,ema15,va,dpoc,no_single,none,dec,sans filtre,873,-0.03312778848443151,-0.5744978473413889,0.20486845
+2,3.0,mid,leg_3R,ema15,va,dpoc,no_single,none,val,selection,28,-0.061205207237175534,-0.20275433039671625,-0.5678572
+2,3.0,mid,leg_3R,ema15,va,dpoc,no_single,none,val,sans filtre,235,-0.08636008686524757,-0.8083272078562714,-0.19787209
