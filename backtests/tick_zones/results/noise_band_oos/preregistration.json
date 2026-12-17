@@ -1,0 +1,9 @@
+{
+  "date": "2026-12-17 (ecrit avant tout calcul sur ces dates)",
+  "rules": "trend_noise_band BASE_PARAMS sans aucun changement (SMA 16, cassure 8, ER 0,40, noise band 14 jours avec gap, stop 2 ATR, trailing 3,5 ATR, entrees 09:40-15:00, flat 15:55, 1 tick par ordre, 4,50 $ aller-retour)",
+  "data": "NQ_20230904_20261217, barres 5 min construites depuis le 1T (heure de New York), prix reels ajustes en arriere par le saut a chaque roll (lundi de la semaine d'echeance)",
+  "fresh_period": "seances 2023-09-05 -> 2024-03-01 (avant le debut des donnees de l'etude d'origine, 2024-03-04). Les 14 premiers jours servent seulement a la noise band.",
+  "references": {"toutes_les_entrees": {"R_moyen": 0.323, "ecart_type": 1.771}, "entrees_0940_0955": {"R_moyen": 0.734, "ecart_type": 2.282}},
+  "verdict": "moins de 200 trades : pas de CONFIRME. COMPATIBLE si R moyen >= reference - 2 x ecart_type / racine(n), sinon INCOMPATIBLE. On rapporte aussi le test du sens au hasard (2 000 tirages) et longs / shorts.",
+  "sanity_check": "la meme chaine sur mars 2024 -> novembre 2026 doit redonner un resultat proche de +128R (difference attendue : prix reels au lieu de prix ajustes)"
+}

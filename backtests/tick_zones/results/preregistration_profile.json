@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-17, ecrit avant les calculs",
+  "profiles": "veille RTH 09:30-16:00. Volume profile (footprint 1T, POC, VA 70 %). TPO : periodes de 30 min, lignes de 5 points, POC TPO et VA TPO 70 %.",
+  "shapes": "position du POC dans la range : P si > 0,66, b si < 0,33, D sinon. Jour de tendance haussier : ouverture dans le quart bas et cloture dans le 15 % haut (miroir pour baissier). Calcule pour le POC volume et le POC TPO.",
+  "tests": {
+    "A": "reactions aux niveaux de la veille (POC, VAH, VAL, haut, bas) selon la forme, contre les placebos de la meme forme",
+    "B": "regle des 80 % (Dalton) : ouverture hors de la value area de la veille, puis 2 periodes de 30 min consecutives qui traitent dans la VA. Entree a la cloture de la 2e periode. Course : bord oppose de la VA contre la meme distance dans l'autre sens (hasard = 50 %). Trade : objectif bord oppose, stop meme distance, ou stop 1 tick hors de la VA. Versions VA volume et VA TPO.",
+    "C": "lendemain selon la forme : rendement ouverture -> cloture et gap ; P contre b en miroir"
+  },
+  "costs": "1 tick entree, 1 tick sortie sur stop / temps, 0,75 point commission",
+  "verdict": "positif seulement si meilleur que le placebo / miroir en decouverte ET en validation, t > 2 en decouverte"
+}

@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-17",
+  "data": "NQ_20230904_20261217 (1S, 1R, 1T Sierra Chart), prix reels du contrat (non ajustes, verifies contre Databento mars 2024), heure de New York",
+  "periods": {
+    "holdoutA": "2023-09-01 -> 2024-02-23 (jamais regarde par Claude ; attention : l'exercice niveaux_ronds d'Alexandre a deja regarde cette periode pour les niveaux ronds)",
+    "discovery": "2024-02-26 -> 2025-08-25",
+    "validation": "2025-08-26 -> 2026-06-23",
+    "holdoutB": "2026-06-24 -> 2026-12-17 (jamais ouvert)"
+  },
+  "event": "niveau arme quand la cloture d'une seconde est a >= 10 points ; evenement quand le prix le traverse d'au moins 1 tick ; RTH 09:30-15:30",
+  "trades": {
+    "fade": "limite au niveau (rempli puisque traverse d'1 tick)",
+    "break": "stop 1 tick au-dela + 1 tick de glissement",
+    "stops_points": [4, 8, 15],
+    "targets_points": [4, 8, 16, 32, 64],
+    "max_duration_min": 60,
+    "flat": "15:55",
+    "costs": "1 tick de glissement sur stop et sortie au temps, commission 0,75 point (1,50 $ par MNQ aller-retour)",
+    "same_second": "stop prioritaire sur l'objectif ; le trade commence a la seconde suivante"
+  },
+  "controls": "placebos : niveaux decales (-41, -17, +17, +41 points ; ou 13/37/63/87 modulo 100 pour les ronds), memes regles",
+  "selection": "candidat en decouverte si gain net > 0, t par jour > 2, ecart avec le placebo t > 2, et BH (q = 0,10) sur les p-valeurs de l'ecart dans la famille",
+  "verdicts": "CONFIRME en validation si gain net > 0, t > 2 et ecart placebo > 0 ; A SURVEILLER si gain net > 0 et 1 < t < 2 ; REJETE sinon. Hold-out ouvert une seule fois a la fin, seulement pour un CONFIRME.",
+  "families": ["1 prix ronds", "2 veille / overnight / POC nus", "3 absorption 1T (intraday)", "4 options mars 2024 (descriptif, trop court)", "5 prediction des gros mouvements (convexite)"]
+}
