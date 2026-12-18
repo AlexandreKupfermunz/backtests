@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+
+# macOS
+.DS_Store
+
+# Big or rebuildable files: never in git
+data_cache/
+_to_delete/
+_transfer/
+_archive/
+*.parquet
+*.npz
+*.npy
+*.pkl
+*.bin
+*.zip
+*.tgz
+*.dbn.zst
+
+# Build outputs (C++ tools and Sierra Chart bots)
+build/
+dist/
+backtests/tick_zones/tools/convert_1t
+backtests/tick_zones/tools/level_engine
+*.o
+*.dll
+*.exe

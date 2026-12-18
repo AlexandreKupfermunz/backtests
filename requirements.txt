@@ -1,0 +1,10 @@
+numpy>=2.0
+pandas>=2.2
+numba>=0.60
+pyarrow>=15
+matplotlib>=3.8
+scipy>=1.11
+scikit-learn>=1.4
+lightgbm>=4.0
+# optional: only for tick_zones/scripts/options_levels.py and straddle_check.py
+databento>=0.40
